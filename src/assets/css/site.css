@@ -68,3 +68,14 @@ a { color: #2A2724; } a:hover { color: #B01E14; }
 
 /* Small phones: shrink the logo so the WhatsApp + Menu buttons fit */
 @media (max-width: 480px) { .site-logo { width: 168px !important; height: 28px !important; } }
+
+/* Guest review cards on the homepage */
+.review { position: relative; background: #FFFDF8; border: 1px solid #E2D9CA; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 6px 20px rgba(42,39,36,.06); }
+.review__top { position: absolute; top: 28px; right: 28px; }
+.review__stars { color: #B01E14; letter-spacing: 2px; font-size: 16px; }
+.review__title { order: -1; margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #B01E14; max-width: calc(100% - 100px); }
+.review__quote { margin: 0; font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 22px; line-height: 1.4; }
+.review__quote::before { content: "“" / ""; display: block; height: 62px; margin-left: -6px; font-style: normal; font-size: 120px; line-height: 1; color: #B01E14; }
+.review__author { display: flex; align-items: center; gap: 12px; margin-top: auto; padding-top: 16px; border-top: 1px solid #E2D9CA; font-size: 15px; }
+.review__author > div { display: flex; flex-direction: column; gap: 2px; }
+.review__avatar { flex: 0 0 44px; height: 44px; border-radius: 999px; background: #B01E14; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', Georgia, serif; font-size: 20px; color: #FFFDF8; }
