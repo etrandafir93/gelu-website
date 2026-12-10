@@ -1,0 +1,1314 @@
+{
+ "pins": [
+  {
+   "id": "bucharest",
+   "name": "Bucharest",
+   "region": "Wallachia",
+   "x": 617.8,
+   "y": 590.9,
+   "left": 61.78,
+   "top": 81.67,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/peoples-house-1980s.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "The People's House being built in the 1980s, in black and white",
+   "text": "Where most trips start and end: the old town, little Stavropoleos, and the People's House Ceaușescu built over old neighbourhoods.",
+   "trips": [
+    3,
+    4,
+    6,
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/citadels-of-transylvania-3-days/",
+     "label": "3 days"
+    },
+    {
+     "href": "/tours/transfagarasan-transylvania-4-days/",
+     "label": "4 days"
+    },
+    {
+     "href": "/tours/one-week-full-of-transylvania-6-days/",
+     "label": "6 days"
+    },
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [
+    {
+     "label": "Communism & 1989",
+     "href": "/romania-explained/communism-1989/"
+    },
+    {
+     "label": "A walk in Bucharest, from a guest's review",
+     "href": "/guest-stories/"
+    }
+   ],
+   "hasLinks": true,
+   "major": true
+  },
+  {
+   "id": "targoviste",
+   "name": "Târgoviște",
+   "region": "Wallachia",
+   "x": 550.8,
+   "y": 515.5,
+   "left": 55.08,
+   "top": 71.25,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "",
+   "hasImg": false,
+   "noImg": true,
+   "alt": "",
+   "text": "Where Nicolae and Elena Ceaușescu were tried and executed on 25 December 1989. Today a small museum — once opened for two of my guests with one phone call.",
+   "trips": [],
+   "tripLinks": [],
+   "hasTrips": false,
+   "links": [
+    {
+     "label": "Communism & 1989",
+     "href": "/romania-explained/communism-1989/"
+    },
+    {
+     "label": "Jane's story",
+     "href": "/guest-stories/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "arges",
+   "name": "Curtea de Argeș",
+   "region": "Wallachia",
+   "x": 469.1,
+   "y": 483.9,
+   "left": 46.91,
+   "top": 66.88,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/curtea-de-arges.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "The gilded interior of Curtea de Argeș Monastery",
+   "text": "The monastery where Romania's kings and queens are buried, and a 14th-century princely church.",
+   "trips": [
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [],
+   "hasLinks": false,
+   "major": false
+  },
+  {
+   "id": "cozia",
+   "name": "Cozia Monastery",
+   "region": "Olt Valley",
+   "x": 429.3,
+   "y": 456.7,
+   "left": 42.93,
+   "top": 63.13,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "",
+   "hasImg": false,
+   "noImg": true,
+   "alt": "",
+   "text": "Founded in 1388 by Mircea the Elder — Vlad the Impaler's grandfather. Where the real Dracula story begins.",
+   "trips": [
+    3,
+    6,
+    7
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/citadels-of-transylvania-3-days/",
+     "label": "3 days"
+    },
+    {
+     "href": "/tours/one-week-full-of-transylvania-6-days/",
+     "label": "6 days"
+    },
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [],
+   "hasLinks": false,
+   "major": false
+  },
+  {
+   "id": "transf",
+   "name": "Transfăgărășan & Bâlea Lake",
+   "region": "Făgăraș mountains",
+   "x": 462.8,
+   "y": 414.5,
+   "left": 46.28,
+   "top": 57.3,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/transfagarasan-road.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "The Transfăgărășan road winding below the Făgăraș peaks",
+   "text": "Romania's most famous road, over the highest mountains, past glacial Bâlea Lake at 2,034 m. Usually open summer to autumn.",
+   "trips": [
+    4,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/transfagarasan-transylvania-4-days/",
+     "label": "4 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [],
+   "hasLinks": false,
+   "major": false
+  },
+  {
+   "id": "sibiu",
+   "name": "Sibiu & Cisnădioara",
+   "region": "Transylvania",
+   "x": 413.6,
+   "y": 384.4,
+   "left": 41.36,
+   "top": 53.13,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/sibiu.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Sibiu's old town and the spire of the Evangelical Cathedral",
+   "text": "The Council Tower, the Bridge of Liars and the three squares — and, up the hill nearby, the Romanesque church of Cisnădioara.",
+   "trips": [
+    3,
+    4,
+    6,
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/citadels-of-transylvania-3-days/",
+     "label": "3 days"
+    },
+    {
+     "href": "/tours/transfagarasan-transylvania-4-days/",
+     "label": "4 days"
+    },
+    {
+     "href": "/tours/one-week-full-of-transylvania-6-days/",
+     "label": "6 days"
+    },
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [
+    {
+     "label": "At the heart of Sibiu: the Evangelical Cathedral",
+     "href": "/blog/"
+    },
+    {
+     "label": "Cisnădioara: a setting for a medieval plot",
+     "href": "/blog/cisnadioara-church-sibiu/"
+    }
+   ],
+   "hasLinks": true,
+   "major": true
+  },
+  {
+   "id": "hunedoara",
+   "name": "Corvin Castle",
+   "region": "Hunedoara",
+   "x": 282.7,
+   "y": 391.9,
+   "left": 28.27,
+   "top": 54.17,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "",
+   "hasImg": false,
+   "noImg": true,
+   "alt": "",
+   "text": "The castle of John Hunyadi, the commander who stopped the Ottomans at Belgrade in 1456.",
+   "trips": [
+    6
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/one-week-full-of-transylvania-6-days/",
+     "label": "6 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [
+    {
+     "label": "The Hunyadi–Corvin Castle",
+     "href": "/blog/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "alba",
+   "name": "Alba Iulia",
+   "region": "Transylvania",
+   "x": 352.9,
+   "y": 343.7,
+   "left": 35.29,
+   "top": 47.5,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/alba-iulia.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Alba Iulia's cathedrals behind the fortress walls",
+   "text": "The star-shaped fortress, Hunyadi's tomb in St Michael's Cathedral, and the cathedral where Romania's king was crowned.",
+   "trips": [
+    6,
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/one-week-full-of-transylvania-6-days/",
+     "label": "6 days"
+    },
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [
+    {
+     "label": "Alba Iulia — the Alba Carolina fortress",
+     "href": "/blog/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "rimetea",
+   "name": "Rimetea",
+   "region": "Trascău mountains",
+   "x": 352.9,
+   "y": 286.4,
+   "left": 35.29,
+   "top": 39.59,
+   "kind": "stay",
+   "kindLabel": "Place to stay",
+   "img": "",
+   "hasImg": false,
+   "noImg": true,
+   "alt": "",
+   "text": "A white-and-green village: whitewashed houses, green shutters and Hungarian-style carved gates. A magical place to stay.",
+   "trips": [],
+   "tripLinks": [],
+   "hasTrips": false,
+   "links": [],
+   "hasLinks": false,
+   "major": false
+  },
+  {
+   "id": "turda",
+   "name": "Turda & Casa Rațiu",
+   "region": "Transylvania",
+   "x": 374.9,
+   "y": 268.3,
+   "left": 37.49,
+   "top": 37.09,
+   "kind": "stay",
+   "kindLabel": "Place to stay",
+   "img": "/assets/img/casa-ratiu.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "The warm sitting room of Casa Rațiu",
+   "text": "The salt mine — and Casa Rațiu, home of the family of Ion Rațiu, now a guesthouse you can stay in.",
+   "trips": [
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [
+    {
+     "label": "Ion Rațiu, the best president Romanians never had",
+     "href": "/blog/"
+    },
+    {
+     "label": "Communism & 1989",
+     "href": "/romania-explained/communism-1989/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "cluj",
+   "name": "Cluj-Napoca",
+   "region": "Transylvania",
+   "x": 355,
+   "y": 238.2,
+   "left": 35.5,
+   "top": 32.92,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/cluj.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "King Matthias's statue in front of St Michael's Church in Cluj",
+   "text": "A booming university city, and the house where King Matthias was born. A great place to start.",
+   "trips": [
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [
+    {
+     "label": "Cluj: a great place to start",
+     "href": "/blog/"
+    }
+   ],
+   "hasLinks": true,
+   "major": true
+  },
+  {
+   "id": "oradea",
+   "name": "Oradea",
+   "region": "Crișana",
+   "x": 180.1,
+   "y": 196,
+   "left": 18.01,
+   "top": 27.09,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "",
+   "hasImg": false,
+   "noImg": true,
+   "alt": "",
+   "text": "Romania's capital of Art Nouveau, and the Sion Neolog Synagogue.",
+   "trips": [
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [],
+   "hasLinks": false,
+   "major": false
+  },
+  {
+   "id": "sighisoara",
+   "name": "Sighișoara",
+   "region": "Transylvania",
+   "x": 480.6,
+   "y": 321.1,
+   "left": 48.06,
+   "top": 44.38,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/sighisoara-night.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Sighișoara's clock tower at night",
+   "text": "The living citadel where Vlad the Impaler was born. Best in the evening.",
+   "trips": [
+    3,
+    4,
+    6,
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/citadels-of-transylvania-3-days/",
+     "label": "3 days"
+    },
+    {
+     "href": "/tours/transfagarasan-transylvania-4-days/",
+     "label": "4 days"
+    },
+    {
+     "href": "/tours/one-week-full-of-transylvania-6-days/",
+     "label": "6 days"
+    },
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [
+    {
+     "label": "Sighișoara, the living citadel",
+     "href": "/blog/"
+    }
+   ],
+   "hasLinks": true,
+   "major": true
+  },
+  {
+   "id": "biertan",
+   "name": "Biertan & Mălâncrav",
+   "region": "Saxon villages",
+   "x": 456.5,
+   "y": 334.6,
+   "left": 45.65,
+   "top": 46.25,
+   "kind": "people",
+   "kindLabel": "People & experiences",
+   "img": "/assets/img/biertan.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Biertan and its fortified church among green hills",
+   "text": "Biertan's fortified church, seat of the Lutheran bishops — and in Mălâncrav, medieval frescoes and lunch cooked by a village lady.",
+   "trips": [
+    3,
+    4,
+    6,
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/citadels-of-transylvania-3-days/",
+     "label": "3 days"
+    },
+    {
+     "href": "/tours/transfagarasan-transylvania-4-days/",
+     "label": "4 days"
+    },
+    {
+     "href": "/tours/one-week-full-of-transylvania-6-days/",
+     "label": "6 days"
+    },
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [
+    {
+     "label": "Three days on the Via Transilvanica, to Biertan",
+     "href": "/blog/"
+    },
+    {
+     "label": "“Talk to my son” — a Roma coppersmith nearby",
+     "href": "/blog/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "saschiz",
+   "name": "Saschiz",
+   "region": "Saxon villages",
+   "x": 498.4,
+   "y": 325.6,
+   "left": 49.84,
+   "top": 45,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/saschiz-dawn.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Saschiz at dawn, mist over the village and its church tower",
+   "text": "A UNESCO fortified church, and a hilltop fortress above the village.",
+   "trips": [
+    4,
+    6,
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/transfagarasan-transylvania-4-days/",
+     "label": "4 days"
+    },
+    {
+     "href": "/tours/one-week-full-of-transylvania-6-days/",
+     "label": "6 days"
+    },
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [],
+   "hasLinks": false,
+   "major": false
+  },
+  {
+   "id": "viscri",
+   "name": "Viscri",
+   "region": "Saxon villages",
+   "x": 512,
+   "y": 345.2,
+   "left": 51.2,
+   "top": 47.71,
+   "kind": "people",
+   "kindLabel": "People & experiences",
+   "img": "/assets/img/viscri-blue-gate.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "The blue gate of an old Saxon house in Viscri",
+   "text": "Lunch at Mariana's old Saxon house, and the UNESCO fortified church. Villages like it were on Ceaușescu's demolition list; Prince Charles later restored a house here.",
+   "trips": [
+    4,
+    6,
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/transfagarasan-transylvania-4-days/",
+     "label": "4 days"
+    },
+    {
+     "href": "/tours/one-week-full-of-transylvania-6-days/",
+     "label": "6 days"
+    },
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [
+    {
+     "label": "Prince Charles stood up to comrade Ceaușescu",
+     "href": "/blog/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "brasov",
+   "name": "Brașov",
+   "region": "Transylvania",
+   "x": 566.5,
+   "y": 407,
+   "left": 56.65,
+   "top": 56.25,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/brasov-from-above.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Brașov's old town from above in autumn",
+   "text": "The Black Church, the bastions, Rope Street and ice cream on the Council Square.",
+   "trips": [
+    3,
+    4,
+    6,
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/citadels-of-transylvania-3-days/",
+     "label": "3 days"
+    },
+    {
+     "href": "/tours/transfagarasan-transylvania-4-days/",
+     "label": "4 days"
+    },
+    {
+     "href": "/tours/one-week-full-of-transylvania-6-days/",
+     "label": "6 days"
+    },
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [],
+   "hasLinks": false,
+   "major": true
+  },
+  {
+   "id": "prejmer",
+   "name": "Prejmer",
+   "region": "Saxon villages",
+   "x": 583.2,
+   "y": 396.4,
+   "left": 58.32,
+   "top": 54.8,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/prejmer.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "The white walls and tower of Prejmer fortified church",
+   "text": "A UNESCO fortified church, walled in to shelter the whole village.",
+   "trips": [
+    6
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/one-week-full-of-transylvania-6-days/",
+     "label": "6 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [],
+   "hasLinks": false,
+   "major": false
+  },
+  {
+   "id": "bran",
+   "name": "Bran",
+   "region": "Bran Pass",
+   "x": 541.4,
+   "y": 426.6,
+   "left": 54.14,
+   "top": 58.96,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/bran-pass.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Autumn hills below the Piatra Craiului ridge",
+   "text": "Bran Castle, the Dracula legend sorted out, and the pass between Piatra Craiului and Bucegi.",
+   "trips": [
+    3,
+    4,
+    6,
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/citadels-of-transylvania-3-days/",
+     "label": "3 days"
+    },
+    {
+     "href": "/tours/transfagarasan-transylvania-4-days/",
+     "label": "4 days"
+    },
+    {
+     "href": "/tours/one-week-full-of-transylvania-6-days/",
+     "label": "6 days"
+    },
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [
+    {
+     "label": "The Bran Castle",
+     "href": "/blog/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "sinaia",
+   "name": "Peleș Castle",
+   "region": "Sinaia",
+   "x": 559.2,
+   "y": 450.7,
+   "left": 55.92,
+   "top": 62.3,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/peles.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Peleș Castle among pine forest in Sinaia",
+   "text": "The flamboyant castle of Romania's first king, Carol I.",
+   "trips": [
+    3,
+    4,
+    6,
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/citadels-of-transylvania-3-days/",
+     "label": "3 days"
+    },
+    {
+     "href": "/tours/transfagarasan-transylvania-4-days/",
+     "label": "4 days"
+    },
+    {
+     "href": "/tours/one-week-full-of-transylvania-6-days/",
+     "label": "6 days"
+    },
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [
+    {
+     "label": "Peleș, a showcase of royal Romania",
+     "href": "/blog/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "breb",
+   "name": "Breb",
+   "region": "Maramureș",
+   "x": 387.4,
+   "y": 90.4,
+   "left": 38.74,
+   "top": 12.5,
+   "kind": "stay",
+   "kindLabel": "Place to stay",
+   "img": "/assets/img/breb-haystacks.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Walking past haystacks in Breb",
+   "text": "Two nights in a wooden house, in a village no main road goes through. Dinner with shepherds, a horse cart, or a wood craftsman.",
+   "trips": [
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [],
+   "hasLinks": false,
+   "major": true
+  },
+  {
+   "id": "surdesti",
+   "name": "Șurdești",
+   "region": "Maramureș",
+   "x": 377,
+   "y": 114.6,
+   "left": 37.7,
+   "top": 15.83,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/surdesti.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "The tall wooden spire of Șurdești church",
+   "text": "Until recently, the tallest wooden church in the world — with a 12-star crowned woman painted inside.",
+   "trips": [
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [
+    {
+     "label": "The 12-star crowned woman of the Revelation",
+     "href": "/blog/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "sapanta",
+   "name": "Săpânța & Desești",
+   "region": "Maramureș",
+   "x": 365.4,
+   "y": 57.3,
+   "left": 36.54,
+   "top": 7.92,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/merry-cemetery.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "A painted cross at the Merry Cemetery",
+   "text": "The Merry Cemetery's painted crosses — I'll translate them for you — and the joyful paintings of Desești wooden church.",
+   "trips": [
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [
+    {
+     "label": "The Desești paintings are joyful and simple",
+     "href": "/blog/desesti-wooden-church-painting-maramures/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "sighet",
+   "name": "Sighet",
+   "region": "Maramureș",
+   "x": 386.4,
+   "y": 63.3,
+   "left": 38.64,
+   "top": 8.75,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/sighet-memorial.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Sculpture at the Sighet Memorial",
+   "text": "The communist prison for Romania's elite, now a memorial — and the Elie Wiesel Memorial House.",
+   "trips": [
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [
+    {
+     "label": "The Sighet Memorial",
+     "href": "/blog/"
+    },
+    {
+     "label": "Communism & 1989",
+     "href": "/romania-explained/communism-1989/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "ieud",
+   "name": "Ieud",
+   "region": "Maramureș",
+   "x": 422,
+   "y": 101,
+   "left": 42.2,
+   "top": 13.96,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/ieud.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Women praying at a wooden church in Ieud",
+   "text": "Two wooden churches; the one in the valley is called 'the Wooden Cathedral'.",
+   "trips": [
+    7,
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/maramures-saxon-heartland-7-days/",
+     "label": "7 days"
+    },
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [],
+   "hasLinks": false,
+   "major": false
+  },
+  {
+   "id": "moldovita",
+   "name": "Moldovița & the Mocănița",
+   "region": "Bukovina",
+   "x": 558.1,
+   "y": 101,
+   "left": 55.81,
+   "top": 13.96,
+   "kind": "people",
+   "kindLabel": "People & experiences",
+   "img": "/assets/img/mocanita-steam-train.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "The Mocănița steam train in Bukovina",
+   "text": "Lady Coca's painted eggs, Moldovița's painted church, and the steam train up to Argel.",
+   "trips": [
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [],
+   "hasLinks": false,
+   "major": false
+  },
+  {
+   "id": "sucevita",
+   "name": "Sucevița",
+   "region": "Bukovina",
+   "x": 577,
+   "y": 85.9,
+   "left": 57.7,
+   "top": 11.88,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/sucevita.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "The Ladder of Virtues fresco at Sucevița",
+   "text": "A walled monastery and its painted Ladder of Virtues.",
+   "trips": [
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [],
+   "hasLinks": false,
+   "major": false
+  },
+  {
+   "id": "voronet",
+   "name": "Voroneț & Gura Humorului",
+   "region": "Bukovina",
+   "x": 595.8,
+   "y": 120.6,
+   "left": 59.58,
+   "top": 16.67,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/voronet.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Voroneț's blue painted church behind roses",
+   "text": "The famous blue of Voroneț, two nights in wooden cottages, and Bukovina's Jewish cemeteries.",
+   "trips": [
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [
+    {
+     "label": "A Jewish cemetery and the “doctor of the poor”",
+     "href": "/blog/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "piatra",
+   "name": "Piatra Neamț & Bicaz",
+   "region": "Moldavia",
+   "x": 646.1,
+   "y": 214,
+   "left": 64.61,
+   "top": 29.59,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "",
+   "hasImg": false,
+   "noImg": true,
+   "alt": "",
+   "text": "The Baal Shem Tov wooden synagogue, then the Bicaz Gorge and the Red Lake.",
+   "trips": [
+    14
+   ],
+   "tripLinks": [
+    {
+     "href": "/tours/transylvania-maramures-bukovina-14-days/",
+     "label": "14 days"
+    }
+   ],
+   "hasTrips": true,
+   "links": [],
+   "hasLinks": false,
+   "major": false
+  },
+  {
+   "id": "delta",
+   "name": "Crișan, Danube Delta",
+   "region": "Danube Delta",
+   "x": 962.3,
+   "y": 479.3,
+   "left": 96.23,
+   "top": 66.25,
+   "kind": "people",
+   "kindLabel": "People & experiences",
+   "img": "/assets/img/john-boat-guide.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "John at the helm of his boat",
+   "text": "John and Elena's guesthouse, boat trips through the reeds, and the dunes of Letea. Not in a trip idea yet — ask me to add it.",
+   "trips": [],
+   "tripLinks": [],
+   "hasTrips": false,
+   "links": [
+    {
+     "label": "Friends with the best boat guide in the Delta",
+     "href": "/blog/private-boat-guide-danube-delta/"
+    }
+   ],
+   "hasLinks": true,
+   "major": true
+  }
+ ],
+ "routes": {
+  "3": [
+   "bucharest",
+   "cozia",
+   "sibiu",
+   "biertan",
+   "sighisoara",
+   "brasov",
+   "bran",
+   "sinaia",
+   "bucharest"
+  ],
+  "4": [
+   "bucharest",
+   "transf",
+   "sibiu",
+   "biertan",
+   "sighisoara",
+   "saschiz",
+   "viscri",
+   "brasov",
+   "bran",
+   "sinaia",
+   "bucharest"
+  ],
+  "6": [
+   "bucharest",
+   "cozia",
+   "sibiu",
+   "hunedoara",
+   "alba",
+   "sibiu",
+   "biertan",
+   "sighisoara",
+   "saschiz",
+   "viscri",
+   "prejmer",
+   "brasov",
+   "bran",
+   "sinaia",
+   "bucharest"
+  ],
+  "7": [
+   "bucharest",
+   "cozia",
+   "sibiu",
+   "alba",
+   "turda",
+   "cluj",
+   "surdesti",
+   "breb",
+   "sapanta",
+   "sighet",
+   "breb",
+   "ieud",
+   "biertan",
+   "sighisoara",
+   "saschiz",
+   "viscri",
+   "brasov",
+   "bran",
+   "sinaia",
+   "bucharest"
+  ],
+  "14": [
+   "bucharest",
+   "arges",
+   "transf",
+   "sibiu",
+   "alba",
+   "turda",
+   "cluj",
+   "oradea",
+   "surdesti",
+   "breb",
+   "sapanta",
+   "sighet",
+   "breb",
+   "ieud",
+   "voronet",
+   "moldovita",
+   "sucevita",
+   "voronet",
+   "piatra",
+   "sighisoara",
+   "biertan",
+   "sighisoara",
+   "viscri",
+   "brasov",
+   "bran",
+   "sinaia",
+   "bucharest"
+  ]
+ },
+ "routeInfo": {
+  "3": {
+   "label": "3 days",
+   "href": "/tours/citadels-of-transylvania-3-days/",
+   "title": "Citadels of Transylvania"
+  },
+  "4": {
+   "label": "4 days",
+   "href": "/tours/transfagarasan-transylvania-4-days/",
+   "title": "On the Transfăgărășan to the heart of Transylvania"
+  },
+  "6": {
+   "label": "6 days",
+   "href": "/tours/one-week-full-of-transylvania-6-days/",
+   "title": "One Week Full of Transylvania"
+  },
+  "7": {
+   "label": "7 days",
+   "href": "/tours/maramures-saxon-heartland-7-days/",
+   "title": "Rural Maramureș & the Saxon Heartland"
+  },
+  "14": {
+   "label": "14 days",
+   "href": "/tours/transylvania-maramures-bukovina-14-days/",
+   "title": "Transylvania, Maramureș & Bukovina"
+  }
+ },
+ "defaultRoute": 6
+}

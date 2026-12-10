@@ -1,0 +1,16 @@
+{
+  "name": "gelu-website",
+  "version": "1.0.0",
+  "description": "transylvaniantours.com — static site built with Eleventy",
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy",
+    "import:wordpress": "node scripts/import-wordpress.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "turndown": "^7.2.5"
+  },
+  "private": true,
+  "type": "module"
+}

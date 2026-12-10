@@ -1,0 +1,10 @@
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px">
+{%- for post in collections.postsEn | head(3) %}
+<article style="display: flex; flex-direction: column; gap: 12px">
+{% if post.data.image %}<img src="{{ post.data.image }}" alt="{{ post.data.imageAlt }}" loading="lazy" style="width: 100%; aspect-ratio: 960 / 750; border-radius: 4px; display: block; object-fit: cover">{% else %}<div class="img-placeholder" style="aspect-ratio: 960 / 750">{{ post.data.place or post.data.title }}</div>{% endif %}
+<span style="font-size: 14px; color: #6B645C">{{ post.data.categories | join(" · ") }}</span>
+<h3 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 24px; line-height: 1.2"><a href="{{ post.url }}" style="color: #2A2724; text-decoration: none">{{ post.data.title }}</a></h3>
+{% if post.data.excerpt %}<p style="margin: 0; color: #4A443E">{{ post.data.excerpt }}</p>{% endif %}
+</article>
+{%- endfor %}
+</div>

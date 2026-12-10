@@ -1,0 +1,19 @@
+---
+title: The title of the story
+date: 2027-01-15
+categories: [People, Maramureș]
+image: /assets/img/blog/my-photo.jpg
+imageAlt: Describe what's in the photo, for people who can't see it
+imageCaption: A short handwritten-style caption (optional)
+excerpt: One or two sentences that appear on the blog page and in Google.
+# lang: fr          # uncomment for a post in French
+# draft: true       # uncomment to hide the post until it's ready
+---
+
+Write the story here. A blank line starts a new paragraph.
+
+## A subheading
+
+![What the photo shows](/assets/img/blog/another-photo.jpg "Optional caption under the photo")
+
+> A quote that stands out.

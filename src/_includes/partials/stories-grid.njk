@@ -1,0 +1,24 @@
+<section data-filter-group style="max-width: 1200px; width: 100%; box-sizing: border-box; margin: 0 auto; padding-left: clamp(20px, 4vw, 48px); padding-right: clamp(20px, 4vw, 48px); padding-top: clamp(48px, 6vw, 88px); padding-bottom: clamp(48px, 6vw, 88px); display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: clamp(26px, 2.8vw, 36px)">What matters to you?</h2>
+<div role="group" aria-label="Filter stories by theme" style="display: flex; flex-wrap: wrap; gap: 10px">
+{%- for tag in stories.tags %}
+{%- set n = stories.items | withTag(tag[0]) | length %}
+<button type="button" class="chip" data-filter="{{ tag[0] }}" aria-pressed="{{ 'true' if tag[0] == 'all' else 'false' }}">{{ tag[1] }} · {{ n }}</button>
+{%- endfor %}
+</div>
+<p style="margin: 0; font-size: 15px; color: #6B645C" aria-live="polite">Showing <span data-filter-count>{{ stories.items | length }}</span> of {{ stories.items | length }} stories</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; align-items: start">
+{%- for s in stories.items %}
+<article data-tags="{{ s.tags | join(' ') }}" style="background: #FFFDF8; border: 1px solid #E2D9CA; border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.04em; color: #B01E14">{{ s.tagText }}</span>
+<h3 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 21px; line-height: 1.25">{{ s.hl }}</h3>
+<blockquote style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530">{{ s.text }}</blockquote>
+<div style="display: flex; flex-direction: column; gap: 2px; font-size: 15px; padding-top: 10px; border-top: 1px solid #E2D9CA"><span style="font-weight: 600">{{ s.name }}</span><span style="font-size: 14px; color: #6B645C">{{ s.meta }} · {{ s.src }}</span></div>
+{% if s.trip %}<a href="{{ s.trip }}" style="align-self: flex-start; color: #2A2724; font-size: 15px; font-weight: 600; text-underline-offset: 3px">Closest trip idea: {{ s.tripLabel }}</a>{% endif %}
+</article>
+{%- endfor %}
+</div>
+<a href="{{ site.tripadvisor }}" style="align-self: flex-start; color: #B01E14; font-weight: 600; font-size: 18px; text-underline-offset: 4px">Read all 57 reviews on Tripadvisor</a>
+</section>

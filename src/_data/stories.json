@@ -1,0 +1,409 @@
+{
+ "tags": [
+  [
+   "all",
+   "All stories"
+  ],
+  [
+   "doors",
+   "Doors opened"
+  ],
+  [
+   "food",
+   "Food & homes"
+  ],
+  [
+   "history",
+   "History first-hand"
+  ],
+  [
+   "care",
+   "Looked after"
+  ],
+  [
+   "friend",
+   "Like a friend"
+  ],
+  [
+   "pace",
+   "At your pace"
+  ],
+  [
+   "foot",
+   "On foot"
+  ]
+ ],
+ "items": [
+  {
+   "name": "Jane S",
+   "meta": "Houston, US · Maramureș & Transylvania · 2026",
+   "ta": true,
+   "src": "Tripadvisor",
+   "tags": [
+    "doors",
+    "food",
+    "history",
+    "care"
+   ],
+   "tagText": "Doors opened · Food & homes · History first-hand · Looked after",
+   "hl": "Two women opened the museum just for us",
+   "text": "“We really wanted to see the place where the Ceaușescus were tried and executed, but it was closed the only day we could go. Gelu made a phone call, and two women opened the museum just for us! […] One day I was sick and Gelu consulted his pharmacist daughter, then showed up at our hotel room with medicine and instructions.”",
+   "trip": "/romania-explained/communism-1989/",
+   "tripLabel": "Communism & 1989",
+   "hasTrip": true
+  },
+  {
+   "name": "krystyna680",
+   "meta": "London, UK · Transylvania · 2026",
+   "ta": true,
+   "src": "Tripadvisor",
+   "tags": [
+    "food",
+    "friend"
+   ],
+   "tagText": "Food & homes · Like a friend",
+   "hl": "Colleagues are still cooking Marianna's meatball soup",
+   "text": "“Some of my favourite memories are of sitting around the kitchen table, sharing a home-cooked meal and talking to local people about their lives and traditions. Colleagues in Spain and Boston are already trying to recreate Marianna's meatball soup and Gette's sarmale back home, which says a lot.”",
+   "trip": "/tours/transfagarasan-transylvania-4-days/",
+   "tripLabel": "4 days · Transfăgărășan",
+   "hasTrip": true
+  },
+  {
+   "name": "KL L",
+   "meta": "Transylvania & Maramureș · 2025",
+   "ta": true,
+   "src": "Tripadvisor",
+   "tags": [
+    "history"
+   ],
+   "tagText": "History first-hand",
+   "hl": "History from someone who was there",
+   "text": "“He even shared his personal experience on the street protest during government changing time, that really brought the country history to life to us!! […] He took the effort to explain or translate those script on the stones to allow us to appreciate the special culture there.”",
+   "trip": "/romania-explained/communism-1989/",
+   "tripLabel": "Communism & 1989",
+   "hasTrip": true
+  },
+  {
+   "name": "Bonnie Goldman",
+   "meta": "Arizona, US · 2022",
+   "ta": false,
+   "src": "Letter to Gelu",
+   "tags": [
+    "care",
+    "pace"
+   ],
+   "tagText": "Looked after · At your pace",
+   "hl": "A hurt ankle, and a whole trip rebuilt",
+   "text": "“Three days into the trip I hurt my ankle and was limited as to what I could do. Once I was ready to move forward he completely revised the trip plans to accommodate me. Gelu and his amazing driver assisted me, literally, every step of the way. They turned what could have been a disaster into a fabulous trip.”",
+   "trip": "",
+   "tripLabel": "",
+   "hasTrip": false
+  },
+  {
+   "name": "RussKr1",
+   "meta": "San Diego, US · Bukovina & Danube Delta · 2026",
+   "ta": true,
+   "src": "Tripadvisor",
+   "tags": [
+    "friend"
+   ],
+   "tagText": "Like a friend",
+   "hl": "Our second trip with Gelu",
+   "text": "“Traveling with Gelu feels less like being on a tour and more like exploring Romania with a knowledgeable and caring friend. After two wonderful trips with him, we are already looking forward to discovering new parts of Romania together.”",
+   "trip": "",
+   "tripLabel": "",
+   "hasTrip": false
+  },
+  {
+   "name": "Charlotte",
+   "meta": "Padua, Italy · Via Transilvanica · 2021",
+   "ta": false,
+   "src": "Letter to Gelu",
+   "tags": [
+    "foot",
+    "food"
+   ],
+   "tagText": "On foot · Food & homes",
+   "hl": "Camping in a shepherd's garden, and a priest's",
+   "text": "“My partner and I spent two nights/ three days with Gelu, trekking on a personalised route along the #ViaTransilvanica from Sighisoara to Biertan. […] camping in a shepherd & local priest's gardens and hearing about the local history (in Gelu's perfect English) along the way.”",
+   "trip": "",
+   "tripLabel": "",
+   "hasTrip": false
+  },
+  {
+   "name": "Jennifer",
+   "meta": "New York, US · 2021",
+   "ta": false,
+   "src": "Letter to Gelu",
+   "tags": [
+    "care"
+   ],
+   "tagText": "Looked after",
+   "hl": "Fourteen days of quarantine, and a visit every day",
+   "text": "“The last day of the trip I tested positive for Covid and had to quarantine in my Bucharest hotel room for an additional 14 days. Although I was no longer under his supervision, Gelu checked in with me every day, dropping off food, supplies. He even made sure I got to the airport to return home.”",
+   "trip": "",
+   "tripLabel": "",
+   "hasTrip": false
+  },
+  {
+   "name": "Phillip J",
+   "meta": "Transylvania · 2026",
+   "ta": true,
+   "src": "Tripadvisor",
+   "tags": [
+    "pace",
+    "care"
+   ],
+   "tagText": "At your pace · Looked after",
+   "hl": "Five days, planned around limited mobility",
+   "text": "“This was a 5 day tailored tour to accommodate a family member with mobility issues who enjoyed the tour as much as all of us. […] Thank you Gelu for your care, knowledge and humor as you took us through your beautiful country.”",
+   "trip": "/tours/transfagarasan-transylvania-4-days/",
+   "tripLabel": "4 days · Transfăgărășan",
+   "hasTrip": true
+  },
+  {
+   "name": "debpaper",
+   "meta": "Bucharest · 2026",
+   "ta": true,
+   "src": "Tripadvisor",
+   "tags": [
+    "doors"
+   ],
+   "tagText": "Doors opened",
+   "hl": "Of course, Gelu knew one of the volunteers",
+   "text": "“Another highlight was Stavropoleos, a beautiful little church built in 1724. Amazing date to us Midwesterners. Of course, Gelu knew one of the volunteers in the church.”",
+   "trip": "",
+   "tripLabel": "",
+   "hasTrip": false
+  },
+  {
+   "name": "Joseph M",
+   "meta": "Transylvania · 2026",
+   "ta": true,
+   "src": "Tripadvisor",
+   "tags": [
+    "food"
+   ],
+   "tagText": "Food & homes",
+   "hl": "Lunch in a local's home — and a bear",
+   "text": "“Beautiful mountain views, visit to Peles & Bran Castles, lunch in a local's home, cable car ride (Where we saw a bear), and excellent overnight accommodations in Brasov & Sibiu.”",
+   "trip": "/tours/citadels-of-transylvania-3-days/",
+   "tripLabel": "3 days · Citadels",
+   "hasTrip": true
+  },
+  {
+   "name": "Julie",
+   "meta": "Upstate New York, US · 2021",
+   "ta": false,
+   "src": "Letter to Gelu",
+   "tags": [
+    "history",
+    "friend"
+   ],
+   "tagText": "History first-hand · Like a friend",
+   "hl": "The personal stories were our favourite",
+   "text": "“Doug and I were so impressed with your guiding style and attention to detail. The personal stories were our favorite and we appreciate your honesty in sharing your life story with us.”",
+   "trip": "",
+   "tripLabel": "",
+   "hasTrip": false
+  },
+  {
+   "name": "Michael G",
+   "meta": "Romania · 2026",
+   "ta": true,
+   "src": "Tripadvisor",
+   "tags": [
+    "care",
+    "food"
+   ],
+   "tagText": "Looked after · Food & homes",
+   "hl": "A missed flight, a rearranged trip",
+   "text": "“Instead of arriving at about 2pm, we got to Bucharest at 11pm. Gelu had to cancel one reservation and add a day to another. […] We ate with people in their homes, had picnics by lazy bubbling streams, and dined at white tablecloth restaurants.”",
+   "trip": "",
+   "tripLabel": "",
+   "hasTrip": false
+  },
+  {
+   "name": "Cherity",
+   "meta": "US · 2020",
+   "ta": false,
+   "src": "Letter to Gelu",
+   "tags": [
+    "food"
+   ],
+   "tagText": "Food & homes",
+   "hl": "Our favourite part was Breb",
+   "text": "“My favorite part of the trip was our stay in Breb Village. We felt so welcomed and at home.”",
+   "trip": "/tours/maramures-saxon-heartland-7-days/",
+   "tripLabel": "7 days · Maramureș & the Saxon Heartland",
+   "hasTrip": true
+  },
+  {
+   "name": "Caroline",
+   "meta": "Chicago, US · 2022",
+   "ta": false,
+   "src": "Letter to Gelu",
+   "tags": [
+    "friend",
+    "food"
+   ],
+   "tagText": "Like a friend · Food & homes",
+   "hl": "Touring with a friend, not a tour guide",
+   "text": "“During the trip, it felt like we were touring with a friend vs a Tour Guide that we just met. […] Gelu showed us not only the sites but ensured we had experiences and interactions with locals.”",
+   "trip": "",
+   "tripLabel": "",
+   "hasTrip": false
+  },
+  {
+   "name": "Sara & Shlomo Guterman",
+   "meta": "Rehovot, Israel · Transylvania, Maramureș & Bukovina · 2025",
+   "ta": false,
+   "src": "Letter to Gelu",
+   "tags": [
+    "pace"
+   ],
+   "tagText": "At your pace",
+   "hl": "Twelve days, with patience, humour and warmth",
+   "text": "“Thank you for planning and guiding such a wonderful 12-day trip through Transylvania, Maramureș, and Bukovina. Your professionalism, vast knowledge, and engaging style—always with patience, humor, and warmth—made the journey unforgettable.”",
+   "trip": "/tours/transylvania-maramures-bukovina-14-days/",
+   "tripLabel": "14 days · Transylvania, Maramureș & Bukovina",
+   "hasTrip": true
+  },
+  {
+   "name": "Skirma",
+   "meta": "Lithuania · Transylvania · 2020",
+   "ta": false,
+   "src": "Letter to Gelu",
+   "tags": [
+    "history"
+   ],
+   "tagText": "History first-hand",
+   "hl": "Past and modern history, and current affairs",
+   "text": "“We saw a beautiful countryside, learned about its past and modern history, discussed current affairs and had a relaxing and enjoyable experience.”",
+   "trip": "/tours/citadels-of-transylvania-3-days/",
+   "tripLabel": "3 days · Citadels",
+   "hasTrip": true
+  },
+  {
+   "name": "Grazia P",
+   "meta": "Bucharest, Brașov & Sibiu · 2026",
+   "ta": true,
+   "src": "Tripadvisor",
+   "tags": [
+    "care"
+   ],
+   "tagText": "Looked after",
+   "hl": "His kindness and patience are unrivalled",
+   "text": "“He always made sure we were well taken care of, his kindness and patience are unrivalled. I learnt so much about Romania. Most grateful to Gelu for his tales and expertise.”",
+   "trip": "",
+   "tripLabel": "",
+   "hasTrip": false
+  },
+  {
+   "name": "Kelly",
+   "meta": "US · Transylvania · 2024",
+   "ta": false,
+   "src": "Letter to Gelu",
+   "tags": [
+    "pace"
+   ],
+   "tagText": "At your pace",
+   "hl": "A family, three days, two guides",
+   "text": "“Our family just finished a three-day tour with Gelu and Vlad. We love Romania! More exactly, we loved experiencing Romania with two wonderful guides.”",
+   "trip": "/tours/citadels-of-transylvania-3-days/",
+   "tripLabel": "3 days · Citadels",
+   "hasTrip": true
+  },
+  {
+   "name": "Karin",
+   "meta": "US · 2020",
+   "ta": false,
+   "src": "Letter to Gelu",
+   "tags": [
+    "history"
+   ],
+   "tagText": "History first-hand",
+   "hl": "Politics, nature, history — and photos",
+   "text": "“Gelu's perspective on all things Romanian - politics, nature, history and his informative story-telling, was a treat all throughout our week. Plus, his excellent eye for a good camera shot (and photography skills for our pictures) were bar none.”",
+   "trip": "",
+   "tripLabel": "",
+   "hasTrip": false
+  },
+  {
+   "name": "Cristina",
+   "meta": "Ukkel, Belgium · 2022",
+   "ta": false,
+   "src": "Letter to Gelu",
+   "tags": [
+    "friend"
+   ],
+   "tagText": "Like a friend",
+   "hl": "“A trip among friends rather than with a tour guide”",
+   "text": "“Encore une fois merci à Gelu et à Vlad, le chauffeur, pour ce voyage magnifique devenu un tour entre amis plutôt qu'avec un guide touristique.”",
+   "trip": "",
+   "tripLabel": "",
+   "hasTrip": false
+  },
+  {
+   "name": "Anca",
+   "meta": "Canada · Transylvania · 2020",
+   "ta": false,
+   "src": "Letter to Gelu",
+   "tags": [
+    "pace"
+   ],
+   "tagText": "At your pace",
+   "hl": "An extended family, six days",
+   "text": "“We have brought our extended family to Romania and included a 6 day Transylvanian tour, having Gelu as our guide. We had a fabulous time, he was very knowledgeable, entertaining and helped us built wonderful memories.”",
+   "trip": "/tours/one-week-full-of-transylvania-6-days/",
+   "tripLabel": "6 days · One Week Full of Transylvania",
+   "hasTrip": true
+  },
+  {
+   "name": "Pamela & David",
+   "meta": "US · 2024",
+   "ta": false,
+   "src": "Letter to Gelu",
+   "tags": [
+    "pace",
+    "friend"
+   ],
+   "tagText": "At your pace · Like a friend",
+   "hl": "A trip tailored just for two",
+   "text": "“Gelu is one of those rare individuals who possess kindness, thoughtfulness, intelligence, knowledge and creativity. He tailored a trip just for my husband and me.”",
+   "trip": "",
+   "tripLabel": "",
+   "hasTrip": false
+  },
+  {
+   "name": "Peggy & Jerry",
+   "meta": "US · Transylvania · 2018",
+   "ta": false,
+   "src": "Letter to Gelu",
+   "tags": [
+    "history"
+   ],
+   "tagText": "History first-hand",
+   "hl": "Three days that brought the country alive",
+   "text": "“Your knowledge of history, religion and culture have brought your country alive. We now can see the beauty of Romania through new eyes. We will always remember our 3 days exploring with you!”",
+   "trip": "/tours/citadels-of-transylvania-3-days/",
+   "tripLabel": "3 days · Citadels",
+   "hasTrip": true
+  },
+  {
+   "name": "Esther K.",
+   "meta": "Hong Kong · Sighișoara & Maramureș · 2025",
+   "ta": false,
+   "src": "Letter to Gelu",
+   "tags": [
+    "history"
+   ],
+   "tagText": "History first-hand",
+   "hl": "Not just a trip to any European country",
+   "text": "“A great trip to Sighisoara & Maramures with Gelu our guide who's so passionate about Transylvanian culture & traditions. It ended up not just a trip to any European country but a truly special experience.”",
+   "trip": "",
+   "tripLabel": "",
+   "hasTrip": false
+  }
+ ]
+}

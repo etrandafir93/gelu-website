@@ -1,0 +1,7 @@
+<article data-tags="{{ post.data.categories | slugList }}" style="display: flex; flex-direction: column; gap: 10px">
+{% if post.data.image %}<img src="{{ post.data.image }}" alt="{{ post.data.imageAlt }}" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block">{% else %}<div class="img-placeholder" style="aspect-ratio: 4 / 3">{{ post.data.place or "Notebook" }}</div>{% endif %}
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.04em; color: #B01E14">{{ post.data.categories | join(" · ") }}</span>
+<h3 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 21px; line-height: 1.25"><a href="{{ post.url }}" style="color: #2A2724; text-decoration: none">{{ post.data.title }}</a></h3>
+{% if post.data.excerpt %}<p style="margin: 0; font-size: 15px; color: #4A443E">{{ post.data.excerpt }}</p>{% endif %}
+<time datetime="{{ post.date | isoDate }}" style="font-size: 14px; color: #6B645C">{{ post.date | readableDate(post.data.lang) }}</time>
+</article>
