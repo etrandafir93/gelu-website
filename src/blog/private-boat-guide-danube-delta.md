@@ -2,6 +2,7 @@
 title: Friends with the best boat guide in the Danube Delta
 date: 2026-11-30
 categories: [People, Danube Delta]
+oldPath: /private-boat-guide-danube-delta/
 image: /assets/img/danube-boat-guide.jpg
 imageAlt: John at the wheel of his boat on the Danube Delta
 imageCaption: John at the helm. He slows down for every bird.

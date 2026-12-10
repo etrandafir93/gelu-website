@@ -5,11 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ title }}</title>
 <meta name="description" content="{{ description }}">
-<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+{# While the old WordPress site is still live, search engines should treat it as the original.
+   oldPath is the matching address there; pages without one get no canonical. #}
+{% if oldPath %}<link rel="canonical" href="{{ site.url }}{{ oldPath }}">{% endif %}
 <meta property="og:type" content="{{ ogType or 'website' }}">
 <meta property="og:title" content="{{ title }}">
 <meta property="og:description" content="{{ description }}">
-<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+{% if oldPath %}<meta property="og:url" content="{{ site.url }}{{ oldPath }}">{% endif %}
 {% if ogImage %}<meta property="og:image" content="{{ site.url }}{{ ogImage }}">{% endif %}
 <link rel="icon" href="/assets/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">

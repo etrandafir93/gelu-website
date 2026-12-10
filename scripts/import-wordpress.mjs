@@ -9,6 +9,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import TurndownService from "turndown";
+import domino from "@mixmark-io/domino";
 
 const SITE = process.env.WP_SITE || "https://transylvaniantours.com";
 const OUT = "src/blog";
@@ -62,6 +63,31 @@ async function saveImage(url, slug, i) {
   } catch { return url; }
 }
 
+// Many posts were made with the old theme's page builder, so the API returns them
+// empty. For those, read the text, photos and videos from the public page instead.
+const BUILDER_BLOCKS = /\bcolumn_(column|image|image_gallery|video|flat_box|feature_box|photo_box)\b/;
+
+async function fromBuilder(url) {
+  const res = await fetch(url);
+  if (!res.ok) return "";
+  const root = domino.createDocument(await res.text()).querySelector(".mfn-builder-content");
+  if (!root) return "";
+  return [...root.querySelectorAll(".mcb-column")]
+    // .hide-desktop blocks repeat the same story for phones.
+    .filter((block) => BUILDER_BLOCKS.test(block.getAttribute("class")) && !block.closest(".hide-desktop"))
+    .filter((block) => !/Follow\s*us\s*on\s*(Facebook|Twitter)/i.test(block.textContent))
+    .map((block) => {
+      for (const el of block.querySelectorAll("img, iframe")) {
+        const lazy = el.getAttribute("data-src");
+        if (lazy) el.setAttribute("src", lazy);
+      }
+      // The theme's class names would trip the JUNK filter below.
+      for (const el of block.querySelectorAll("[class]")) el.removeAttribute("class");
+      return block.innerHTML;
+    })
+    .join("\n");
+}
+
 const yaml = (v) => JSON.stringify(v);
 
 async function main() {
@@ -71,7 +97,7 @@ async function main() {
 
   let posts = []; let page = 1, pages = 1;
   do {
-    const r = await api(`posts?per_page=20&page=${page}&_fields=id,slug,date,title,excerpt,content,featured_media,categories`);
+    const r = await api(`posts?per_page=20&page=${page}&_fields=id,slug,link,date,title,excerpt,content,featured_media,categories`);
     posts = posts.concat(r.json); pages = r.total; page++;
   } while (page <= pages);
   console.log(`Found ${posts.length} posts`);
@@ -88,7 +114,8 @@ async function main() {
     }
     image = await saveImage(image, p.slug, 0);
 
-    let md = td.turndown(p.content.rendered)
+    const html = td.turndown(p.content.rendered).trim() ? p.content.rendered : await fromBuilder(p.link);
+    let md = td.turndown(html)
       .replace(/^.*(Posted on Tripadvisor|Verified by Trustindex|Based on \d+ reviews).*$/gim, "")
       .replace(/\n{3,}/g, "\n\n").trim();
     if (DOWNLOAD) {
