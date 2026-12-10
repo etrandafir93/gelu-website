@@ -4,7 +4,7 @@ date: 2024-10-04
 categories: ["History and Religion","Maramures"]
 image: "/assets/img/blog/jewish-deportation-maramures.jpg"
 imageAlt: "jewish deportation maramures village ellie wiesel museum"
-excerpt: "tripadvisor no-repeat;left top;;auto vertical A small family business, we offer the best experiences of Transylvania, this Romanian and European region so rich in history and cultural …"
+excerpt: ""
 wordpressId: 7411
 ---
 tripadvisor  

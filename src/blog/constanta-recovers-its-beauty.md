@@ -4,7 +4,7 @@ date: 2024-10-11
 categories: ["History and Religion"]
 image: "/assets/img/blog/constanta-recovers-its-beauty.jpg"
 imageAlt: "Constanta black sea port tomis"
-excerpt: "tripadvisor no-repeat;left top;;auto vertical A small family business, we offer the best experiences of Transylvania, this Romanian and European region so rich in history and cultural …"
+excerpt: ""
 wordpressId: 7431
 ---
 tripadvisor  

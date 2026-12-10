@@ -4,7 +4,7 @@ date: 2024-10-23
 categories: ["Fortified churches","History and Religion","People of Transylvania"]
 image: "/assets/img/blog/prince-charles-ceausescu-villages-systematisation.jpg"
 imageAlt: "Romanian villages: Prince Charles stood up to comrade Ceausescu"
-excerpt: "tripadvisor no-repeat;left top;;auto vertical A small family business, we offer the best experiences of Transylvania, this Romanian and European region so rich in history and cultural …"
+excerpt: ""
 wordpressId: 7454
 ---
 tripadvisor  

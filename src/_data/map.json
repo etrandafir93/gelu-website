@@ -47,6 +47,14 @@
    "hasTrips": true,
    "links": [
     {
+     "label": "Stavropoleos: the jewel within the heart of the city",
+     "href": "/blog/stavropoleos-monastery/"
+    },
+    {
+     "label": "Nov. 8, 1945 – first massive anticommunist protest in Europe",
+     "href": "/blog/anticommunist-protest-bucharest/"
+    },
+    {
      "label": "Communism & 1989",
      "href": "/romania-explained/communism-1989/"
     },
@@ -114,8 +122,21 @@
     }
    ],
    "hasTrips": true,
-   "links": [],
-   "hasLinks": false,
+   "links": [
+    {
+     "label": "The Royal Town – Curtea de Arges",
+     "href": "/blog/the-royal-town-curtea-de-arges/"
+    },
+    {
+     "label": "The Potters’ Church, a Moldavian presence in Wallachia’s ancient capital",
+     "href": "/blog/potters-church-curtea-de-arges/"
+    },
+    {
+     "label": "Curtea de Arges, la ville royale",
+     "href": "/blog/curtea-de-arges-la-ville-royale/"
+    }
+   ],
+   "hasLinks": true,
    "major": false
   },
   {
@@ -187,8 +208,21 @@
     }
    ],
    "hasTrips": true,
-   "links": [],
-   "hasLinks": false,
+   "links": [
+    {
+     "label": "Transfagarasan. Crossing “The Alps of Transylvania”",
+     "href": "/blog/transfagarasan/"
+    },
+    {
+     "label": "Fagaras mountains, the Alps of Transylvania",
+     "href": "/blog/fagaras-mountains-the-alps-of-transylvania/"
+    },
+    {
+     "label": "Fagaras Mountains – Vânătarea lui Buteanu peak",
+     "href": "/blog/fagaras-mountains-vanatarea-lui-buteanu-peak/"
+    }
+   ],
+   "hasLinks": true,
    "major": false
   },
   {
@@ -238,12 +272,20 @@
    "hasTrips": true,
    "links": [
     {
-     "label": "At the heart of Sibiu: the Evangelical Cathedral",
-     "href": "/blog/"
+     "label": "Serene, charming and deeply rooted in history, Sibiu is Transylvania’s most beautiful city",
+     "href": "/blog/sibiu/"
     },
     {
-     "label": "Cisnădioara: a setting for a medieval plot",
+     "label": "At the heart of Sibiu: the Evangelical Cathedral of the Saxons",
+     "href": "/blog/at-the-heart-of-sibiu-the-evangelical-cathedral-of-the-saxons/"
+    },
+    {
+     "label": "A great setting for a medieval plot: Cisnadioara church",
      "href": "/blog/cisnadioara-church-sibiu/"
+    },
+    {
+     "label": "A great 3-day private tour in Transylvania, just after the Sibiu summit",
+     "href": "/blog/3-day-private-tour-after-the-sibiu-summit/"
     }
    ],
    "hasLinks": true,
@@ -276,8 +318,12 @@
    "hasTrips": true,
    "links": [
     {
-     "label": "The Hunyadi–Corvin Castle",
-     "href": "/blog/"
+     "label": "The Hunyadi – Corvin Castle",
+     "href": "/blog/hunyadi-corvin-castle/"
+    },
+    {
+     "label": "The Raven, the Ring, the King: Legends of John Hunyadi",
+     "href": "/blog/john-hunyadi-corvin-ring-legend/"
     }
    ],
    "hasLinks": true,
@@ -320,8 +366,12 @@
    "hasTrips": true,
    "links": [
     {
-     "label": "Alba Iulia — the Alba Carolina fortress",
-     "href": "/blog/"
+     "label": "Alba Iulia – Alba Carolina Fortress",
+     "href": "/blog/alba-iulia-alba-carolina-fortress/"
+    },
+    {
+     "label": "The Noon Bell and the Feast of Transfiguration – John Hunyadi’s legacies of his victory over the Turks in Belgrade, 1456",
+     "href": "/blog/noon-bell-transfiguration-hunyadi-belgrade/"
     }
    ],
    "hasLinks": true,
@@ -345,8 +395,17 @@
    "trips": [],
    "tripLinks": [],
    "hasTrips": false,
-   "links": [],
-   "hasLinks": false,
+   "links": [
+    {
+     "label": "Come to Rimetea, a hidden gem of Transylvania, a stunning white-green wonder!",
+     "href": "/blog/rimetea-village-transylvania/"
+    },
+    {
+     "label": "Come and check out Transylvania’s amazing culture, history and hiking trails",
+     "href": "/blog/hiking-transylvania-rimetea-sighisoara-biertan/"
+    }
+   ],
+   "hasLinks": true,
    "major": false
   },
   {
@@ -381,8 +440,12 @@
    "hasTrips": true,
    "links": [
     {
-     "label": "Ion Rațiu, the best president Romanians never had",
-     "href": "/blog/"
+     "label": "CASA RAȚIU (Turda)",
+     "href": "/blog/casa-ratiu-turda/"
+    },
+    {
+     "label": "Ion RATIU was the best PRESIDENT Romanians never had",
+     "href": "/blog/ion-ratiu/"
     },
     {
      "label": "Communism & 1989",
@@ -424,8 +487,12 @@
    "hasTrips": true,
    "links": [
     {
-     "label": "Cluj: a great place to start",
-     "href": "/blog/"
+     "label": "Cluj: great place to start your best Transylvanian adventure!",
+     "href": "/blog/cluj/"
+    },
+    {
+     "label": "Cluj est un excellent point de départ en Transylvanie",
+     "href": "/blog/cluj-est-un-excellent-point-de-depart-en-transylvanie/"
     }
    ],
    "hasLinks": true,
@@ -507,8 +574,12 @@
    "hasTrips": true,
    "links": [
     {
-     "label": "Sighișoara, the living citadel",
-     "href": "/blog/"
+     "label": "Sighisoara, the living citadel",
+     "href": "/blog/sighisoara/"
+    },
+    {
+     "label": "Hiking on Via Transilvanica",
+     "href": "/blog/three-days-on-tent-on-via-transilvanica/"
     }
    ],
    "hasLinks": true,
@@ -561,12 +632,20 @@
    "hasTrips": true,
    "links": [
     {
-     "label": "Three days on the Via Transilvanica, to Biertan",
-     "href": "/blog/"
+     "label": "Biertan fortified church",
+     "href": "/blog/biertan/"
     },
     {
-     "label": "“Talk to my son” — a Roma coppersmith nearby",
-     "href": "/blog/"
+     "label": "Malancrav, a lively village",
+     "href": "/blog/malancrav-church-village-transylvania/"
+    },
+    {
+     "label": "Malancrav’s Medieval Church Frescoes",
+     "href": "/blog/malancravs-medieval-church-frescoes/"
+    },
+    {
+     "label": "Farewell, Herr Johann Schaas of Richis!",
+     "href": "/blog/farewell-herr-johann-schaas-of-richis/"
     }
    ],
    "hasLinks": true,
@@ -658,8 +737,16 @@
    "hasTrips": true,
    "links": [
     {
-     "label": "Prince Charles stood up to comrade Ceaușescu",
-     "href": "/blog/"
+     "label": "Viscri became the famous of Transylvania; it captivated Prince Charles",
+     "href": "/blog/viscri/"
+    },
+    {
+     "label": "A moving Viscri inscription reflects a life shaped by prayer",
+     "href": "/blog/viscri-house-inscription/"
+    },
+    {
+     "label": "Romanian villages: Prince Charles stood up to comrade Ceausescu",
+     "href": "/blog/prince-charles-ceausescu-villages-systematisation/"
     }
    ],
    "hasLinks": true,
@@ -710,8 +797,13 @@
     }
    ],
    "hasTrips": true,
-   "links": [],
-   "hasLinks": false,
+   "links": [
+    {
+     "label": "Brasov is the city I love most",
+     "href": "/blog/brasov-kronstadt/"
+    }
+   ],
+   "hasLinks": true,
    "major": true
   },
   {
@@ -739,8 +831,13 @@
     }
    ],
    "hasTrips": true,
-   "links": [],
-   "hasLinks": false,
+   "links": [
+    {
+     "label": "In the footsteps of the Teutonic Knights – Prejmer fortress",
+     "href": "/blog/prejmer-teutonic/"
+    }
+   ],
+   "hasLinks": true,
    "major": false
   },
   {
@@ -791,7 +888,15 @@
    "links": [
     {
      "label": "The Bran Castle",
-     "href": "/blog/"
+     "href": "/blog/bran/"
+    },
+    {
+     "label": "Welcome to Romanian dreamland – the amazing views above Dracula Castle",
+     "href": "/blog/amazing-views-above-bran-dracula-castle/"
+    },
+    {
+     "label": "The Curious Chamois of Piatra Craiului",
+     "href": "/blog/chamois-romania-piatra-craiului/"
     }
    ],
    "hasLinks": true,
@@ -844,8 +949,28 @@
    "hasTrips": true,
    "links": [
     {
-     "label": "Peleș, a showcase of royal Romania",
-     "href": "/blog/"
+     "label": "Peles Castle is a stunning showcase of the beauty of royal Romania!",
+     "href": "/blog/peles-castle/"
+    },
+    {
+     "label": "Cantacuzino Castle – built when the rich competed with the king",
+     "href": "/blog/cantacuzino-castle-built-when-the-rich-competed-with-the-king/"
+    },
+    {
+     "label": "Bucegi Mountains",
+     "href": "/blog/bucegi-mountains/"
+    },
+    {
+     "label": "VIDEO. A plea for travelling by train on Prahova Valley",
+     "href": "/blog/prahova-valley-by-train/"
+    },
+    {
+     "label": "A new life for one of the most beautiful huts in the Carpathians, Caraiman",
+     "href": "/blog/a-new-life-for-one-of-the-most-beautiful-huts-in-the-carpathians-caraiman/"
+    },
+    {
+     "label": "Wonderful Story! A Chamois Saved by Rescuers in Carpathian Mountains",
+     "href": "/blog/carpathian-chamois-saved-rescuers-bucegi/"
     }
    ],
    "hasLinks": true,
@@ -881,8 +1006,33 @@
     }
    ],
    "hasTrips": true,
-   "links": [],
-   "hasLinks": false,
+   "links": [
+    {
+     "label": "BREB Village is the perfect place to stay in Maramures!",
+     "href": "/blog/breb-village-maramures/"
+    },
+    {
+     "label": "Vasile is the living memory of Breb village",
+     "href": "/blog/vasile-is-the-living-memory-of-breb-village/"
+    },
+    {
+     "label": "Rendez-vous à Breb pour découvrir la vie rurale de Maramures",
+     "href": "/blog/village-breb-maramures/"
+    },
+    {
+     "label": "Rural Maramures",
+     "href": "/blog/rural-maramures/"
+    },
+    {
+     "label": "Come and discover the world of the Maramures peasants!",
+     "href": "/blog/life-in-maramures/"
+    },
+    {
+     "label": "Easter Sunday in Maramures",
+     "href": "/blog/sunday-easter-in-maramures/"
+    }
+   ],
+   "hasLinks": true,
    "major": true
   },
   {
@@ -917,8 +1067,20 @@
    "hasTrips": true,
    "links": [
     {
-     "label": "The 12-star crowned woman of the Revelation",
-     "href": "/blog/"
+     "label": "The incredibile Surdesti church: 300 years of carpentry craftsmanship",
+     "href": "/blog/surdesti-wooden-church-maramures/"
+    },
+    {
+     "label": "Celebrate the hardest-working farmer – ”Udatoriul” from Surdesti (Maramures)",
+     "href": "/blog/celebrate-the-hardest-working-farmer-udatoriul-from-surdesti-maramures/"
+    },
+    {
+     "label": "What makes the wooden church of Rogoz, Maramures, so special?",
+     "href": "/blog/rogoz-wooden-church/"
+    },
+    {
+     "label": "The guardian angel guides man to the Day of Judgment",
+     "href": "/blog/rogoz-wooden-church-painting-guardian-angel/"
     }
    ],
    "hasLinks": true,
@@ -956,8 +1118,20 @@
    "hasTrips": true,
    "links": [
     {
-     "label": "The Desești paintings are joyful and simple",
+     "label": "Merry Cemetery",
+     "href": "/blog/merry-cemetery-sapanta-maramures/"
+    },
+    {
+     "label": "Merry Cemetery – the funniest epitaph",
+     "href": "/blog/epitaph-merry-cemetery/"
+    },
+    {
+     "label": "The Desesti wooden church’s paintings are joyful and simple",
      "href": "/blog/desesti-wooden-church-painting-maramures/"
+    },
+    {
+     "label": "Visit the Desesti wooden church to feast your eyes",
+     "href": "/blog/wooden-church-desesti-maramures/"
     }
    ],
    "hasLinks": true,
@@ -996,7 +1170,19 @@
    "links": [
     {
      "label": "The Sighet Memorial",
-     "href": "/blog/"
+     "href": "/blog/sighet-memorial/"
+    },
+    {
+     "label": "Jewish deportation from Maramures witnessed by a local pastor",
+     "href": "/blog/jewish-deportation-maramures/"
+    },
+    {
+     "label": "VIDEO: The traumatic memories of the deportation of Jews from Maramures",
+     "href": "/blog/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/"
+    },
+    {
+     "label": "Ilie Lazar, the Romanian legendary hero of Maramures",
+     "href": "/blog/ilie-lazar-maramures/"
     },
     {
      "label": "Communism & 1989",
@@ -1036,8 +1222,21 @@
     }
    ],
    "hasTrips": true,
-   "links": [],
-   "hasLinks": false,
+   "links": [
+    {
+     "label": "Ieud – the Wooden Cathedral of Maramures",
+     "href": "/blog/ieud-wooden-church/"
+    },
+    {
+     "label": "The beautiful wooden churches of Romania are in Maramures",
+     "href": "/blog/wooden-churches-maramures/"
+    },
+    {
+     "label": "On trouve de magnifiques églises en bois à Maramures, en Roumanie",
+     "href": "/blog/eglises-en-bois-roumanie-maramures/"
+    }
+   ],
+   "hasLinks": true,
    "major": false
   },
   {
@@ -1065,8 +1264,17 @@
     }
    ],
    "hasTrips": true,
-   "links": [],
-   "hasLinks": false,
+   "links": [
+    {
+     "label": "The 140-year-old Bucovina steam train is attracting more tourists",
+     "href": "/blog/steam-train-bucovina/"
+    },
+    {
+     "label": "An uplifting prayer call from the vibrant Semantron at Moldovita!",
+     "href": "/blog/semantron-moldovita/"
+    }
+   ],
+   "hasLinks": true,
    "major": false
   },
   {
@@ -1094,8 +1302,13 @@
     }
    ],
    "hasTrips": true,
-   "links": [],
-   "hasLinks": false,
+   "links": [
+    {
+     "label": "The UNESCO listing for Sucevita is for its amazing mural painting",
+     "href": "/blog/sucevita-unesco-masterpiece-mural-painting/"
+    }
+   ],
+   "hasLinks": true,
    "major": false
   },
   {
@@ -1125,8 +1338,12 @@
    "hasTrips": true,
    "links": [
     {
-     "label": "A Jewish cemetery and the “doctor of the poor”",
-     "href": "/blog/"
+     "label": "Voronet, a medieval witness of piety and glory",
+     "href": "/blog/voronet/"
+    },
+    {
+     "label": "A Jewish cemetery in Bucovina tells the “doctor of the poor” story of Isak Lehrer",
+     "href": "/blog/jewish-cemetery-bucovina-doctor-of-the-poor/"
     }
    ],
    "hasLinks": true,
@@ -1181,12 +1398,213 @@
    "hasTrips": false,
    "links": [
     {
-     "label": "Friends with the best boat guide in the Delta",
+     "label": "Friends with the best boat guide in the Danube Delta",
      "href": "/blog/private-boat-guide-danube-delta/"
+    },
+    {
+     "label": "Enjoy the beautiful wild nature of the Danube Delta",
+     "href": "/blog/danube-delta/"
     }
    ],
    "hasLinks": true,
    "major": true
+  },
+  {
+   "id": "iasi",
+   "name": "Iași",
+   "region": "Moldavia",
+   "x": 775.2,
+   "y": 178.2,
+   "left": 77.5,
+   "top": 24.6,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/blog/why-not-choose-iasi-to-start-or-end-your-tour-with-us.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Iași",
+   "text": "The cultural capital of Romania, and an easy place to start or finish a trip to Bucovina's painted churches.",
+   "trips": [],
+   "tripLinks": [],
+   "hasTrips": false,
+   "links": [
+    {
+     "label": "Iasi is a really nice place to start or finish!",
+     "href": "/blog/why-not-choose-iasi-to-start-or-end-your-tour-with-us/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "constanta",
+   "name": "Constanța",
+   "region": "Dobruja",
+   "x": 886.4,
+   "y": 628.8,
+   "left": 88.6,
+   "top": 86.9,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/blog/constanta-recovers-its-beauty.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Constanța",
+   "text": "The old port on the Black Sea, regaining its oriental charm.",
+   "trips": [],
+   "tripLinks": [],
+   "hasTrips": false,
+   "links": [
+    {
+     "label": "How lovely to see Constanta regaining its oriental charm and beauty!",
+     "href": "/blog/constanta-recovers-its-beauty/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "blaj",
+   "name": "Blaj",
+   "region": "Transylvania",
+   "x": 389,
+   "y": 326.4,
+   "left": 38.9,
+   "top": 45.1,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/blog/blaj-the-resurgence-of-the-romanian-nation.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Blaj",
+   "text": "The small town whose Greek-Catholic cultural movement helped shape modern Romania.",
+   "trips": [],
+   "tripLinks": [],
+   "hasTrips": false,
+   "links": [
+    {
+     "label": "Blaj, the Resurgence of the Romanian Nation",
+     "href": "/blog/blaj-the-resurgence-of-the-romanian-nation/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "carta",
+   "name": "Cârța Abbey",
+   "region": "Transylvania",
+   "x": 458.3,
+   "y": 386.9,
+   "left": 45.8,
+   "top": 53.5,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/blog/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Cârța Abbey",
+   "text": "Ruins of the easternmost Cistercian monastery in Europe.",
+   "trips": [],
+   "tripLinks": [],
+   "hasTrips": false,
+   "links": [
+    {
+     "label": "The easternmost Cistercian monastery in Europe was in Transylvania",
+     "href": "/blog/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "mosna",
+   "name": "Valea Viilor & Moșna",
+   "region": "Transylvania",
+   "x": 433.1,
+   "y": 340,
+   "left": 43.3,
+   "top": 47,
+   "kind": "people",
+   "kindLabel": "People & experiences",
+   "img": "/assets/img/blog/fortified-church-valea-viilor.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Valea Viilor & Moșna",
+   "text": "A scenic fortified church, an autumn cabbage festival, and a Roma coppersmith in nearby Brateiu.",
+   "trips": [],
+   "tripLinks": [],
+   "hasTrips": false,
+   "links": [
+    {
+     "label": "The fortified church of Valea Viilor is unquestionably one of the most scenic",
+     "href": "/blog/fortified-church-valea-viilor/"
+    },
+    {
+     "label": "Transylvanian autumn flavour – the Mosna Cabbage Festival",
+     "href": "/blog/transylvanian-autumn-flavour-the-mosna-cabbage-festival/"
+    },
+    {
+     "label": "Talk to my son: he knows the craft, and he knows how to tell the story of our people",
+     "href": "/blog/roma-coppersmith-brateiu-transylvania/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "ciucas",
+   "name": "Ciucaș Mountains",
+   "region": "Carpathians",
+   "x": 601,
+   "y": 426.2,
+   "left": 60.1,
+   "top": 58.9,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/blog/ciucas-carpathians.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Ciucaș Mountains",
+   "text": "A friendly and spectacular massif of the Carpathians.",
+   "trips": [],
+   "tripLinks": [],
+   "hasTrips": false,
+   "links": [
+    {
+     "label": "VIDEO. Ciucas, the friendly, spectacular massif of the Carpathians",
+     "href": "/blog/ciucas-carpathians/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
+  },
+  {
+   "id": "vaslui",
+   "name": "Vaslui",
+   "region": "Moldavia",
+   "x": 789.9,
+   "y": 256.9,
+   "left": 79,
+   "top": 35.5,
+   "kind": "sight",
+   "kindLabel": "Place",
+   "img": "/assets/img/blog/stephen-the-great-battle-of-vaslui.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "Vaslui",
+   "text": "Where Stephen the Great won his 1475 victory over the Ottomans.",
+   "trips": [],
+   "tripLinks": [],
+   "hasTrips": false,
+   "links": [
+    {
+     "label": "VIDEO. Stephen the Great’s resounding 1475 victory over the Ottomans at Vaslui",
+     "href": "/blog/stephen-the-great-battle-of-vaslui/"
+    }
+   ],
+   "hasLinks": true,
+   "major": false
   }
  ],
  "routes": {
