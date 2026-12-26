@@ -79,3 +79,16 @@ a { color: #2A2724; } a:hover { color: #B01E14; }
 .review__author { display: flex; align-items: center; gap: 12px; margin-top: auto; padding-top: 16px; border-top: 1px solid #E2D9CA; font-size: 15px; }
 .review__author > div { display: flex; flex-direction: column; gap: 2px; }
 .review__avatar { flex: 0 0 44px; height: 44px; border-radius: 999px; background: #B01E14; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', Georgia, serif; font-size: 20px; color: #FFFDF8; }
+
+/* Floating WhatsApp button (bottom-right, follows the scroll) */
+.wa-card { position: fixed; right: 18px; bottom: 18px; z-index: 20; display: flex; align-items: center; gap: 12px; padding: 10px 18px 10px 10px; border-radius: 999px; background: #FFFDF8; border: 1px solid #E2D9CA; color: #2A2724; text-decoration: none; box-shadow: 0 6px 22px rgba(0, 0, 0, .2); transition: transform .15s; }
+.wa-card:hover { transform: translateY(-2px); }
+.wa-card__photo { position: relative; flex: 0 0 auto; }
+.wa-card__photo img { width: 52px; height: 52px; border-radius: 999px; object-fit: cover; display: block; }
+.wa-card__photo i { position: absolute; right: -1px; bottom: -1px; width: 18px; height: 18px; border-radius: 999px; background: #1E8E4E; border: 2px solid #FFFDF8; display: flex; align-items: center; justify-content: center; }
+.wa-card__photo i svg { width: 10px; height: 10px; fill: #fff; }
+.wa-card__text { display: flex; flex-direction: column; line-height: 1.2; }
+.wa-card__text b { font-size: 16px; }
+.wa-card__text span { font-size: 14px; color: #4A443E; }
+@media (max-width: 560px) { .wa-card__text span { display: none; } }
+@media print { .wa-card { display: none; } }
