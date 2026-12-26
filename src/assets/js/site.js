@@ -86,68 +86,74 @@
     if (holder && holder.classList.contains("vcard--sm")) holder.classList.add("is-playing");
   }
 
-  // --- Romania map ------------------------------------------------------
+  // --- Romania map: five regions --------------------------------------
   const mapRoot = $("[data-map]");
   const dataEl = document.getElementById("map-data");
   const vidEl = document.getElementById("map-videos");
-  const pinVideos = vidEl ? JSON.parse(vidEl.textContent) : {};
+  const allVideos = vidEl ? JSON.parse(vidEl.textContent) : [];
   if (mapRoot && dataEl) {
     const data = JSON.parse(dataEl.textContent);
-    const byId = Object.fromEntries(data.pins.map((p) => [p.id, p]));
+    const pinById = Object.fromEntries(data.pins.map((p) => [p.id, p]));
+    const regionOfPin = {};
+    data.regions.forEach((r) => r.pins.forEach((id) => (regionOfPin[id] = r.id)));
+    // gather each region's places, stories and videos from its places
+    data.regions.forEach((r) => {
+      r.places = r.pins.map((id) => pinById[id]).filter(Boolean);
+      const seen = new Set();
+      r.stories = [];
+      r.places.forEach((p) => p.links.forEach((l) => { if (!seen.has(l.href)) { seen.add(l.href); r.stories.push(l); } }));
+      // a clip belongs where it was filmed; clips with no place follow their region tag
+      r.videos = allVideos.filter((v) => (v.pin ? regionOfPin[v.pin] === r.id : r.videoTags.includes(v.tag)));
+    });
+    const byId = Object.fromEntries(data.regions.map((r) => [r.id, r]));
     const pins = $$("[data-pin]", mapRoot);
-    const routeLine = document.getElementById("map-route");
     const card = $("[data-map-card]", mapRoot);
     const intro = $("[data-map-intro]", mapRoot);
-    const routeCard = $("[data-route-card]", mapRoot);
     const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-    let route = data.defaultRoute || null;
     let selected = null;
     // Site paths in the map data start with "/"; add the site's subfolder, if any.
     const url = (path) => String(path).replace(/^\/(?!\/)/, mapRoot.dataset.base || "/");
 
-    function drawRoute() {
-      const ids = route ? data.routes[route] : null;
-      routeLine.setAttribute("points", ids ? ids.map((id) => byId[id].x + "," + byId[id].y).join(" ") : "");
-      pins.forEach((el) => el.classList.toggle("is-dim", !!ids && !ids.includes(el.dataset.pin)));
-      $$("[data-route]", mapRoot).forEach((b) => b.setAttribute("aria-pressed", String(Number(b.dataset.route) === route)));
-      if (route) {
-        const info = data.routeInfo[route];
-        $("[data-route-days]", routeCard).textContent = info.label;
-        $("[data-route-title]", routeCard).textContent = info.title;
-        $("[data-route-href]", routeCard).setAttribute("href", url(info.href));
-      }
-      routeCard.toggleAttribute("hidden", !route);
-    }
+    const link = (l) => '<a href="' + esc(url(l.href)) + '">' + esc(l.label) + "</a>";
 
-    function showPin() {
+    function showRegion() {
       pins.forEach((el) => el.setAttribute("aria-pressed", String(el.dataset.pin === selected)));
-      const p = selected && byId[selected];
-      intro.toggleAttribute("hidden", !!p);
-      card.toggleAttribute("hidden", !p);
-      if (!p) return;
-      const img = p.img
-        ? `<img src="${esc(url(p.img))}" alt="${esc(p.alt)}">`
-        : `<div class="img-placeholder">${esc(p.name)}</div>`;
-      const trips = p.tripLinks.length
-        ? `<div><span class="map-card__label">On these trips</span><div class="map-card__trips">${p.tripLinks.map((t) => `<a href="${esc(url(t.href))}">${esc(t.label)}</a>`).join("")}</div></div>` : "";
-      const links = p.links.length
-        ? `<div class="map-card__links"><span class="map-card__label">Read more</span>${p.links.map((l) => `<a href="${esc(url(l.href))}">${esc(l.label)}</a>`).join("")}</div>` : "";
-      const vids = (pinVideos[p.id] || []).slice(0, 6);
+      const r = selected && byId[selected];
+      intro.toggleAttribute("hidden", !!r);
+      card.toggleAttribute("hidden", !r);
+      if (!r) return;
+      const rep = pinById[r.imgPin];
+      const img = rep && rep.img ? '<img src="' + esc(url(rep.img)) + '" alt="' + esc(rep.alt) + '">' : "";
+      const counts = [r.places.length + " places", r.stories.length + " stories", r.videos.length + " videos"].filter((t) => !/^0 /.test(t)).join(" · ");
+      const places = '<div><span class="map-card__label">Places we go</span><p class="map-card__places">' + r.places.map((p) => esc(p.name)).join(" · ") + "</p></div>";
+      const head = r.stories.slice(0, 5), rest = r.stories.slice(5);
+      const stories = r.stories.length
+        ? '<div class="map-card__links"><span class="map-card__label">Read more</span>' + head.map(link).join("") + "</div>" +
+          (rest.length ? '<details class="map-card__more"><summary>' + rest.length + ' more stories</summary><div class="map-card__links">' + rest.map(link).join("") + "</div></details>" : "") : "";
+      const vids = r.videos.slice(0, 6);
+      const tag = r.videoTags[0] || "all";
       const watch = vids.length
-        ? `<div class="map-card__watch"><span class="map-card__label">Watch</span><div class="map-card__vgrid">${vids.map((v) => `<div class="vcard vcard--sm"><button type="button" class="vcard__play" data-yt="${esc(v.id)}" aria-label="Play video: ${esc(v.title)}" title="${esc(v.title)}"><img src="https://i.ytimg.com/vi/${esc(v.id)}/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="vcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></button></div>`).join("")}</div></div>` : "";
-      card.innerHTML = `${img}<div class="map-card__body"><span class="map-card__kind">${esc(p.kindLabel)} · ${esc(p.region)}</span><h2>${esc(p.name)}</h2><p>${esc(p.text)}</p>${trips}${links}${watch}<a class="map-card__cta" href="${esc(url("/plan-my-trip/"))}">Add this to my trip</a></div>`;
+        ? '<div class="map-card__watch"><span class="map-card__label">Watch</span><div class="map-card__vgrid">' +
+          vids.map((v) => '<div class="vcard vcard--sm"><button type="button" class="vcard__play" data-yt="' + esc(v.id) + '" aria-label="Play video: ' + esc(v.title) + '" title="' + esc(v.title) + '"><img src="https://i.ytimg.com/vi/' + esc(v.id) + '/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="vcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></button></div>').join("") +
+          "</div>" + (r.videos.length > vids.length ? '<a class="map-card__allv" href="#videos" data-vfilter="' + esc(tag) + '">All ' + r.videos.length + " videos from here</a>" : "") + "</div>" : "";
+      card.innerHTML = img + '<div class="map-card__body"><span class="map-card__kind">' + esc(counts) + "</span><h2>" + esc(r.name) + "</h2><p>" + esc(r.text) + "</p>" + places + stories + watch + '<a class="map-card__cta" href="' + esc(url("/plan-my-trip/")) + '">Plan a trip here</a></div>';
     }
 
+    // "All videos from here" jumps to the video strip with that region selected
+    card.addEventListener("click", (e) => {
+      const a = e.target.closest && e.target.closest("[data-vfilter]");
+      if (!a) return;
+      const chip = document.querySelector('#videos [data-filter="' + a.dataset.vfilter + '"]');
+      if (chip) chip.click();
+    });
+
+    pins.forEach((el) => el.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); el.dispatchEvent(new Event("click")); }
+    }));
     pins.forEach((el) => el.addEventListener("click", () => {
       selected = selected === el.dataset.pin ? null : el.dataset.pin;
-      showPin();
+      showRegion();
     }));
-    $$("[data-route]", mapRoot).forEach((b) => b.addEventListener("click", () => {
-      const d = Number(b.dataset.route);
-      route = route === d ? null : d;
-      drawRoute();
-    }));
-    drawRoute();
-    showPin();
+    showRegion();
   }
 })();

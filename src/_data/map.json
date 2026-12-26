@@ -1728,5 +1728,273 @@
    "title": "Transylvania, Maramureș & Bukovina"
   }
  },
- "defaultRoute": 6
+ "defaultRoute": 6,
+ "regions": [
+  {
+   "id": "transylvania",
+   "name": "Transylvania",
+   "left": 44,
+   "top": 47,
+   "imgPin": "sibiu",
+   "videoTags": [
+    "transylvania"
+   ],
+   "pins": [
+    "sibiu",
+    "alba",
+    "turda",
+    "cluj",
+    "sighisoara",
+    "brasov",
+    "blaj",
+    "carta",
+    "mosna",
+    "hunedoara",
+    "rimetea",
+    "oradea",
+    "biertan",
+    "saschiz",
+    "viscri",
+    "prejmer",
+    "bran",
+    "ciucas"
+   ],
+   "text": "Saxon villages with fortified churches, medieval citadels and Carpathian roads in between. This is the heart of most of my trips.",
+   "color": "#B01E14",
+   "lines": [
+    "Transylvania"
+   ],
+   "lx": 450,
+   "ly": 198,
+   "poly": "0,152 300,152 510,152 580,181 600,275.1 620,362 660,412.7 620,438 540,438 460,409.1 400,427.2 330,434.4 280,448.9 220,477.8 0,477.8"
+  },
+  {
+   "id": "maramures",
+   "name": "Maramureș",
+   "left": 39,
+   "top": 13,
+   "imgPin": "breb",
+   "videoTags": [
+    "maramures"
+   ],
+   "pins": [
+    "breb",
+    "surdesti",
+    "sapanta",
+    "sighet",
+    "ieud"
+   ],
+   "text": "Wooden churches, hand-raked haystacks and families who still live by the old calendar. We stay in Breb and eat in people's kitchens.",
+   "color": "#3E7D4B",
+   "lines": [
+    "Maramureș"
+   ],
+   "lx": 360,
+   "ly": 125,
+   "poly": "220,0 510,0 510,152 300,152 220,101.4"
+  },
+  {
+   "id": "bucovina",
+   "name": "Bucovina & Moldavia",
+   "left": 64,
+   "top": 21,
+   "imgPin": "voronet",
+   "videoTags": [
+    "bucovina"
+   ],
+   "pins": [
+    "moldovita",
+    "sucevita",
+    "voronet",
+    "piatra",
+    "iasi",
+    "vaslui"
+   ],
+   "text": "Painted monasteries with frescoes nearly five centuries old, a steam train in the forest, and the old Moldavian capital of Iași.",
+   "color": "#3A62A8",
+   "lines": [
+    "Bucovina &",
+    "Moldavia"
+   ],
+   "lx": 680,
+   "ly": 159.3,
+   "poly": "510,0 1000,0 1000,405.4 800,405.4 660,405.4 620,362 600,275.1 580,181 510,152"
+  },
+  {
+   "id": "danube-delta",
+   "name": "Danube Delta",
+   "left": 85,
+   "top": 64,
+   "imgPin": "delta",
+   "videoTags": [
+    "danube-delta"
+   ],
+   "pins": [
+    "delta",
+    "constanta"
+   ],
+   "text": "Channels, reed beds and birds, seen from a small boat with a local guide who knows every one of them.",
+   "color": "#1F8A8A",
+   "lines": [
+    "Danube",
+    "Delta"
+   ],
+   "lx": 885,
+   "ly": 535,
+   "poly": "800,405.4 1000,405.4 1000,724 800,724"
+  },
+  {
+   "id": "wallachia",
+   "name": "Wallachia",
+   "left": 52,
+   "top": 76,
+   "imgPin": "bucharest",
+   "videoTags": [],
+   "pins": [
+    "bucharest",
+    "targoviste",
+    "arges",
+    "cozia",
+    "transf",
+    "sinaia"
+   ],
+   "text": "Where most trips start and end: Bucharest, the old courts of Târgoviște and Curtea de Argeș, and the road up into the mountains.",
+   "color": "#B8860B",
+   "lines": [
+    "Wallachia"
+   ],
+   "lx": 500,
+   "ly": 565,
+   "poly": "0,477.8 220,477.8 280,448.9 330,434.4 400,427.2 460,409.1 540,438 620,438 660,412.7 800,405.4 800,724 0,724"
+  }
+ ],
+ "cities": [
+  {
+   "name": "București",
+   "x": 617.8,
+   "y": 590.9,
+   "anchor": "start"
+  },
+  {
+   "name": "Brașov",
+   "x": 566.5,
+   "y": 407,
+   "anchor": "start"
+  },
+  {
+   "name": "Sighișoara",
+   "x": 480.6,
+   "y": 321.1,
+   "anchor": "start"
+  },
+  {
+   "name": "Sibiu",
+   "x": 413.6,
+   "y": 384.4,
+   "anchor": "end"
+  },
+  {
+   "name": "Cluj",
+   "x": 355,
+   "y": 238.2,
+   "anchor": "start"
+  },
+  {
+   "name": "Rimetea",
+   "x": 352.9,
+   "y": 286.4,
+   "anchor": "end"
+  },
+  {
+   "name": "Breb",
+   "x": 387.4,
+   "y": 90.4,
+   "anchor": "start"
+  },
+  {
+   "name": "Gura Humorului",
+   "x": 595.8,
+   "y": 120.6,
+   "anchor": "start"
+  },
+  {
+   "name": "Sinaia",
+   "x": 559.2,
+   "y": 450.7,
+   "anchor": "start"
+  },
+  {
+   "name": "Bran",
+   "x": 541.4,
+   "y": 426.6,
+   "anchor": "start"
+  },
+  {
+   "name": "Viscri",
+   "x": 512,
+   "y": 345.2,
+   "anchor": "start"
+  },
+  {
+   "name": "Biertan",
+   "x": 456.5,
+   "y": 334.6,
+   "anchor": "end"
+  },
+  {
+   "name": "Bâlea Lake",
+   "x": 462.8,
+   "y": 414.5,
+   "anchor": "end"
+  },
+  {
+   "name": "Alba Iulia",
+   "x": 352.9,
+   "y": 343.7,
+   "anchor": "end"
+  },
+  {
+   "name": "Crișan",
+   "x": 962.3,
+   "y": 479.3,
+   "anchor": "end"
+  },
+  {
+   "name": "Constanța",
+   "x": 886.4,
+   "y": 628.8,
+   "anchor": "end"
+  },
+  {
+   "name": "Iași",
+   "x": 775.2,
+   "y": 178.2,
+   "anchor": "start"
+  },
+  {
+   "name": "Târgoviște",
+   "x": 550.8,
+   "y": 515.5,
+   "anchor": "start"
+  },
+  {
+   "name": "Șirnea",
+   "x": 522.6,
+   "y": 431.2,
+   "anchor": "middle",
+   "dy": 30
+  },
+  {
+   "name": "Oradea",
+   "x": 180.1,
+   "y": 196,
+   "anchor": "start"
+  },
+  {
+   "name": "Timișoara",
+   "x": 104.1,
+   "y": 392,
+   "anchor": "start"
+  }
+ ]
 }

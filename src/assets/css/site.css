@@ -115,3 +115,16 @@ a { color: #2A2724; } a:hover { color: #B01E14; }
 .vcard--wide { gap: 12px; }
 .vcard--wide .vcard__play { aspect-ratio: 4 / 3; }
 .vcard--wide .vcard__frame { max-width: 240px; }
+
+.map-card__places { font-size: 15px; color: #4A443E; line-height: 1.5; }
+.map-card__more { margin-top: 2px; } .map-card__more summary { cursor: pointer; font-weight: 600; color: #B01E14; } .map-card__more .map-card__links { margin-top: 8px; }
+.map-card__allv { font-weight: 600; font-size: 15px; text-underline-offset: 3px; }
+.rgn { cursor: pointer; outline: none; }
+.rgn__fill { fill: var(--c); fill-opacity: .2; stroke: #FFFDF8; stroke-opacity: .85; stroke-width: 3; stroke-linejoin: round; transition: fill-opacity .15s; }
+.rgn:hover .rgn__fill { fill-opacity: .38; }
+.rgn[aria-pressed="true"] .rgn__fill { fill-opacity: .5; stroke: var(--c); stroke-opacity: 1; stroke-width: 5; }
+.rgn:focus-visible .rgn__fill { stroke: #2A2724; stroke-opacity: 1; stroke-width: 4; }
+.rgn__label { font-family: 'Source Sans 3', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: .08em; text-transform: uppercase; fill: var(--c); paint-order: stroke; stroke: #FFFDF8; stroke-width: 5px; stroke-linejoin: round; pointer-events: none; filter: brightness(.7); }
+.rgn[aria-pressed="true"] .rgn__label { filter: brightness(.6); }
+
+.city { pointer-events: none; } .city circle { fill: #2A2724; stroke: #FFFDF8; stroke-width: 2.5; } .city text { font-family: 'Source Sans 3', sans-serif; font-weight: 600; font-size: 17px; fill: #2A2724; paint-order: stroke; stroke: #FFFDF8; stroke-width: 4px; stroke-linejoin: round; }
