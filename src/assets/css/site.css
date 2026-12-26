@@ -92,3 +92,27 @@ a { color: #2A2724; } a:hover { color: #B01E14; }
 .wa-card__text span { font-size: 14px; color: #4A443E; }
 @media (max-width: 560px) { .wa-card__text span { display: none; } }
 @media print { .wa-card { display: none; } }
+
+/* Video strip (YouTube Shorts, click to play) */
+.vstrip { display: flex; gap: 16px; overflow-x: auto; padding-bottom: 12px; scroll-snap-type: x proximity; }
+.vcard { flex: 0 0 clamp(170px, 19vw, 220px); display: flex; flex-direction: column; gap: 10px; scroll-snap-align: start; }
+.vcard__play, .vcard__frame { position: relative; width: 100%; aspect-ratio: 9 / 16; border: 0; padding: 0; border-radius: 10px; overflow: hidden; background: #2A2724; display: block; cursor: pointer; }
+.vcard__play img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .25s; }
+.vcard__play:hover img { transform: scale(1.04); }
+.vcard__icon { position: absolute; left: 50%; top: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px; border-radius: 999px; background: rgba(20, 18, 16, .62); color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 10px rgba(0, 0, 0, .35); }
+.vcard__play:hover .vcard__icon { background: #B01E14; }
+.vcard__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.vcard__title { margin: 0; font-size: 15px; line-height: 1.35; color: #4A443E; }
+
+/* Videos inside a map pin card */
+.map-card__watch { display: flex; flex-direction: column; gap: 8px; }
+.map-card__vgrid { display: flex; flex-wrap: wrap; gap: 8px; }
+.vcard--sm { flex: 0 0 calc(33.333% - 6px); max-width: 96px; gap: 0; }
+.vcard--sm .vcard__play, .vcard--sm .vcard__frame { border-radius: 6px; }
+.vcard--sm .vcard__icon { width: 34px; height: 34px; margin: -17px 0 0 -17px; }
+.vcard--sm .vcard__frame { grid-column: 1 / -1; }
+.vcard--sm.is-playing { flex-basis: 100%; max-width: 230px; }
+
+.vcard--wide { gap: 12px; }
+.vcard--wide .vcard__play { aspect-ratio: 4 / 3; }
+.vcard--wide .vcard__frame { max-width: 240px; }

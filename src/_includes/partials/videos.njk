@@ -1,0 +1,27 @@
+<section id="videos" data-filter-group style="max-width: 1200px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: clamp(24px, 3vw, 40px) clamp(20px, 4vw, 48px) clamp(48px, 6vw, 88px); display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px">
+<p style="margin: 0; font-family: 'Patrick Hand', cursive; font-size: 24px; line-height: 1.1; color: #B01E14">Filmed on the road</p>
+<h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.12">Romania in motion</h2>
+<p style="margin: 0; color: #4A443E; max-width: 36em">Short clips I film on our trips: wooden churches, steam trains, village services and the Delta at dawn. Tap one to play it.</p>
+</div>
+<a href="{{ videos.channel }}" target="_blank" rel="noopener" style="color: #2A2724; font-weight: 600; text-underline-offset: 4px">All videos on YouTube</a>
+</div>
+<div role="group" aria-label="Filter videos by region" style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+{%- for r in videos.regions %}
+<button type="button" class="chip" data-filter="{{ r[0] }}" aria-pressed="false">{{ r[1] }}</button>
+{%- endfor %}
+</div>
+<div class="vstrip">
+{%- for v in videos.items %}
+<article class="vcard" data-tags="{{ v.tag }}">
+<button type="button" class="vcard__play" data-yt="{{ v.id }}" aria-label="Play video: {{ v.title }}">
+<img src="https://i.ytimg.com/vi/{{ v.id }}/oar2.jpg" alt="" loading="lazy" width="270" height="480">
+<span class="vcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+</button>
+<p class="vcard__title">{{ v.title }}</p>
+</article>
+{%- endfor %}
+</div>
+</section>

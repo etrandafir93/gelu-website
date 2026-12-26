@@ -19,6 +19,10 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("head", (arr, n) => (arr || []).slice(0, n));
   eleventyConfig.addFilter("skipFirst", (arr) => (arr || []).slice(1));
   eleventyConfig.addFilter("withTag", (items, tag) => tag === "all" ? items : items.filter((s) => s.tags.includes(tag)));
+  eleventyConfig.addFilter("videosByPin", (items) => (items || []).reduce((acc, v) => {
+    if (v.pin) (acc[v.pin] = acc[v.pin] || []).push({ id: v.id, title: v.title });
+    return acc;
+  }, {}));
   eleventyConfig.addFilter("catSlug", slug);
   eleventyConfig.addFilter("slugList", (cats) => (cats || []).map(slug).join(" "));
   eleventyConfig.addFilter("allCategories", (posts) => {
