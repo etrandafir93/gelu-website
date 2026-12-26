@@ -128,3 +128,48 @@ a { color: #2A2724; } a:hover { color: #B01E14; }
 .rgn[aria-pressed="true"] .rgn__label { filter: brightness(.6); }
 
 .city { pointer-events: none; } .city circle { fill: #2A2724; stroke: #FFFDF8; stroke-width: 2.5; } .city text { font-family: 'Source Sans 3', sans-serif; font-weight: 600; font-size: 17px; fill: #2A2724; paint-order: stroke; stroke: #FFFDF8; stroke-width: 4px; stroke-linejoin: round; }
+
+/* --- map: zoom into a region, places you can tap, content underneath --- */
+.map-frame svg { --z: 1; }
+.map-back { position: absolute; top: 10px; left: 10px; z-index: 4; min-height: 40px; padding: 0 16px; border: 1px solid #2A2724; border-radius: 999px; background: #FFFDF8; color: #2A2724; font: inherit; font-weight: 600; font-size: 15px; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
+.map-back:hover { background: #2A2724; color: #fff; }
+.map-back[hidden], .mp[hidden] { display: none; }
+.rgn__fill { stroke-width: calc(3px / var(--z)); }
+.rgn[aria-pressed="true"] .rgn__fill { stroke-width: calc(5px / var(--z)); }
+.rgn__label { transition: opacity .3s; }
+.is-zoomed .rgn__label { opacity: 0; }
+.is-zoomed .rgn:not([aria-pressed="true"]) .rgn__fill { fill-opacity: .06; stroke-opacity: .3; }
+.is-zoomed .rgn[aria-pressed="true"] .rgn__fill { fill-opacity: .18; }
+.city { transition: opacity .3s; }
+.city--link { pointer-events: auto; cursor: pointer; outline: none; }
+.city .city__hit { fill: transparent; stroke: none; r: calc(18px / var(--z)); }
+.city .city__dot { r: calc(5.5px / var(--z)); stroke-width: calc(2.5px / var(--z)); }
+.city text { font-size: calc(17px / var(--z)); stroke-width: calc(4px / var(--z)); }
+.is-zoomed .city text { font-size: calc(21px / var(--z)); }
+.is-zoomed .city:not(.is-in) { opacity: 0; pointer-events: none; }
+.city--link:hover .city__dot, .city.is-active .city__dot { fill: #B01E14; }
+.city--link:hover text, .city.is-active text { font-weight: 700; }
+.city:focus-visible .city__dot { stroke: #2A2724; }
+.mp { margin-top: 28px; display: flex; flex-direction: column; gap: 32px; }
+.mp__head { display: flex; flex-direction: column; gap: 14px; }
+.mp__head h2 { margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: clamp(24px, 2.6vw, 34px); line-height: 1.15; }
+.mp__chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.mp__block { display: flex; flex-direction: column; gap: 14px; }
+.mp__block h3 { margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 22px; }
+.mp__block h3 span { margin-left: 6px; font-family: 'Source Sans 3', sans-serif; font-size: 15px; font-weight: 600; color: #6B645C; }
+.sgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.scard { display: flex; flex-direction: column; gap: 10px; background: #FFFDF8; border: 1px solid #E2D9CA; border-radius: 8px; overflow: hidden; color: #2A2724; text-decoration: none; }
+.scard[hidden] { display: none; }
+.scard__img img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.scard__t { padding: 0 14px 14px; font-weight: 600; line-height: 1.35; }
+.scard--plain .scard__t { padding: 16px; }
+.scard:hover .scard__t { text-decoration: underline; text-underline-offset: 3px; }
+.mp__more { align-self: flex-start; min-height: 44px; padding: 0 20px; border: 1.5px solid #2A2724; border-radius: 6px; background: transparent; color: #2A2724; font: inherit; font-weight: 600; cursor: pointer; }
+.mp__more:hover { background: #2A2724; color: #fff; }
+.mp__empty { margin: 0; color: #4A443E; }
+.map-frame svg, .map-frame svg * { -webkit-user-select: none; user-select: none; caret-color: transparent; -webkit-tap-highlight-color: transparent; }
+.map-frame:not(.is-zoomed) .city--detail { opacity: 0; pointer-events: none; }
+.is-zoomed .city--detail text { font-size: calc(19px / var(--z)); }
+.ro-outline { stroke-width: calc(2.6px / var(--z)); }
+.nbr text { font-family: 'Source Sans 3', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: .22em; fill: #7C705C; paint-order: stroke; stroke: #F1EBDD; stroke-width: 4px; stroke-linejoin: round; pointer-events: none; transition: opacity .3s; }
+.is-zoomed .nbr text { opacity: 0; }

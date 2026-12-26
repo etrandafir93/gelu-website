@@ -86,16 +86,21 @@
     if (holder && holder.classList.contains("vcard--sm")) holder.classList.add("is-playing");
   }
 
-  // --- Romania map: five regions --------------------------------------
+  // --- Romania map: regions, zoom, and content underneath ---------------
   const mapRoot = $("[data-map]");
   const dataEl = document.getElementById("map-data");
   const vidEl = document.getElementById("map-videos");
+  const postEl = document.getElementById("map-posts");
   const allVideos = vidEl ? JSON.parse(vidEl.textContent) : [];
+  const posts = postEl ? JSON.parse(postEl.textContent) : {};
   if (mapRoot && dataEl) {
     const data = JSON.parse(dataEl.textContent);
     const pinById = Object.fromEntries(data.pins.map((p) => [p.id, p]));
     const regionOfPin = {};
     data.regions.forEach((r) => r.pins.forEach((id) => (regionOfPin[id] = r.id)));
+    const cityById = Object.fromEntries(data.cities.map((c) => [c.id, c]));
+    const clipsOf = (c) => allVideos.filter((v) => (c.pin && v.pin === c.pin) || v.place === c.id);
+    const storiesOf = (c) => (c.pin && pinById[c.pin] ? pinById[c.pin].links : []);
     // gather each region's places, stories and videos from its places
     data.regions.forEach((r) => {
       r.places = r.pins.map((id) => pinById[id]).filter(Boolean);
@@ -104,56 +109,139 @@
       r.places.forEach((p) => p.links.forEach((l) => { if (!seen.has(l.href)) { seen.add(l.href); r.stories.push(l); } }));
       // a clip belongs where it was filmed; clips with no place follow their region tag
       r.videos = allVideos.filter((v) => (v.pin ? regionOfPin[v.pin] === r.id : r.videoTags.includes(v.tag)));
+      // the named places on the map that have something to open
+      r.spots = data.cities.filter((c) => c.region === r.id && (storiesOf(c).length || clipsOf(c).length));
     });
     const byId = Object.fromEntries(data.regions.map((r) => [r.id, r]));
-    const pins = $$("[data-pin]", mapRoot);
+    const frame = $("[data-map-frame]", mapRoot);
+    const svg = $("svg", frame);
+    const regionEls = $$(".rgn", svg);
+    const cityEls = $$(".city", svg);
     const card = $("[data-map-card]", mapRoot);
     const intro = $("[data-map-intro]", mapRoot);
+    const panel = $("[data-map-panel]", mapRoot);
+    const backBtn = $("[data-map-back]", mapRoot);
     const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-    let selected = null;
     // Site paths in the map data start with "/"; add the site's subfolder, if any.
     const url = (path) => String(path).replace(/^\/(?!\/)/, mapRoot.dataset.base || "/");
+    let region = null, spot = null;
 
-    const link = (l) => '<a href="' + esc(url(l.href)) + '">' + esc(l.label) + "</a>";
-
-    function showRegion() {
-      pins.forEach((el) => el.setAttribute("aria-pressed", String(el.dataset.pin === selected)));
-      const r = selected && byId[selected];
-      intro.toggleAttribute("hidden", !!r);
-      card.toggleAttribute("hidden", !r);
-      if (!r) return;
-      const rep = pinById[r.imgPin];
-      const img = rep && rep.img ? '<img src="' + esc(url(rep.img)) + '" alt="' + esc(rep.alt) + '">' : "";
-      const counts = [r.places.length + " places", r.stories.length + " stories", r.videos.length + " videos"].filter((t) => !/^0 /.test(t)).join(" · ");
-      const places = '<div><span class="map-card__label">Places we go</span><p class="map-card__places">' + r.places.map((p) => esc(p.name)).join(" · ") + "</p></div>";
-      const head = r.stories.slice(0, 5), rest = r.stories.slice(5);
-      const stories = r.stories.length
-        ? '<div class="map-card__links"><span class="map-card__label">Read more</span>' + head.map(link).join("") + "</div>" +
-          (rest.length ? '<details class="map-card__more"><summary>' + rest.length + ' more stories</summary><div class="map-card__links">' + rest.map(link).join("") + "</div></details>" : "") : "";
-      const vids = r.videos.slice(0, 6);
-      const tag = r.videoTags[0] || "all";
-      const watch = vids.length
-        ? '<div class="map-card__watch"><span class="map-card__label">Watch</span><div class="map-card__vgrid">' +
-          vids.map((v) => '<div class="vcard vcard--sm"><button type="button" class="vcard__play" data-yt="' + esc(v.id) + '" aria-label="Play video: ' + esc(v.title) + '" title="' + esc(v.title) + '"><img src="https://i.ytimg.com/vi/' + esc(v.id) + '/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="vcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></button></div>').join("") +
-          "</div>" + (r.videos.length > vids.length ? '<a class="map-card__allv" href="#videos" data-vfilter="' + esc(tag) + '">All ' + r.videos.length + " videos from here</a>" : "") + "</div>" : "";
-      card.innerHTML = img + '<div class="map-card__body"><span class="map-card__kind">' + esc(counts) + "</span><h2>" + esc(r.name) + "</h2><p>" + esc(r.text) + "</p>" + places + stories + watch + '<a class="map-card__cta" href="' + esc(url("/plan-my-trip/")) + '">Plan a trip here</a></div>';
+    // --- zoom: ease the SVG's viewBox between the whole country and one region
+    const FULL = [0, 0, 1000, 724];
+    let vb = FULL.slice(), anim = 0;
+    const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function setVB(v) {
+      vb = v;
+      svg.setAttribute("viewBox", v.join(" "));
+      svg.style.setProperty("--z", String(1000 / v[2]));
+    }
+    function zoomTo(target) {
+      cancelAnimationFrame(anim);
+      if (reduce) return setVB(target.slice());
+      const from = vb.slice(), t0 = performance.now(), ms = 650;
+      const step = (now) => {
+        const k = Math.min(1, (now - t0) / ms), e = k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+        setVB(from.map((f, i) => f + (target[i] - f) * e));
+        if (k < 1) anim = requestAnimationFrame(step);
+      };
+      anim = requestAnimationFrame(step);
     }
 
-    // "All videos from here" jumps to the video strip with that region selected
-    card.addEventListener("click", (e) => {
-      const a = e.target.closest && e.target.closest("[data-vfilter]");
-      if (!a) return;
-      const chip = document.querySelector('#videos [data-filter="' + a.dataset.vfilter + '"]');
-      if (chip) chip.click();
-    });
+    const link = (l) => '<a href="' + esc(url(l.href)) + '">' + esc(l.label) + "</a>";
+    const storyCard = (l) => {
+      const post = posts[l.href] || {};
+      const img = post.i ? '<span class="scard__img"><img src="' + esc(url(post.i)) + '" alt="" loading="lazy"></span>' : "";
+      return '<a class="scard' + (img ? "" : " scard--plain") + '" href="' + esc(url(l.href)) + '">' + img + '<span class="scard__t">' + esc(post.t || l.label) + "</span></a>";
+    };
+    const clipCard = (v) =>
+      '<article class="vcard"><button type="button" class="vcard__play" data-yt="' + esc(v.id) + '" aria-label="Play video: ' + esc(v.title) + '"><img src="https://i.ytimg.com/vi/' + esc(v.id) + '/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="vcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></button><p class="vcard__title">' + esc(v.title) + "</p></article>";
 
-    pins.forEach((el) => el.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); el.dispatchEvent(new Event("click")); }
-    }));
-    pins.forEach((el) => el.addEventListener("click", () => {
-      selected = selected === el.dataset.pin ? null : el.dataset.pin;
-      showRegion();
-    }));
-    showRegion();
+    function render() {
+      const r = region && byId[region];
+      regionEls.forEach((el) => el.setAttribute("aria-pressed", String(el.dataset.pin === region)));
+      cityEls.forEach((el) => {
+        el.classList.toggle("is-in", !!r && el.dataset.region === region);
+        el.classList.toggle("is-active", !!spot && el.dataset.city === spot);
+        if (el.classList.contains("city--link")) el.setAttribute("aria-pressed", String(el.dataset.city === spot));
+      });
+      frame.classList.toggle("is-zoomed", !!r);
+      backBtn.toggleAttribute("hidden", !r);
+      intro.toggleAttribute("hidden", !!r);
+      card.toggleAttribute("hidden", !r);
+      panel.toggleAttribute("hidden", !r);
+      if (!r) return;
+
+      // short region card beside the map
+      const rep = r.imgPin ? pinById[r.imgPin] : null;
+      const img = rep && rep.img ? '<img src="' + esc(url(rep.img)) + '" alt="' + esc(rep.alt) + '">' : "";
+      const n = (k, one, many) => (k ? k + " " + (k === 1 ? one : many) : "");
+      const counts = [n(r.places.length, "place", "places"), n(r.stories.length, "story", "stories"), n(r.videos.length, "video", "videos")].filter(Boolean).join(" · ") || "Stories and videos coming soon";
+      card.innerHTML = img + '<div class="map-card__body"><span class="map-card__kind">' + esc(counts) + "</span><h2>" + esc(r.name) + "</h2><p>" + esc(r.text) + '</p><a class="map-card__cta" href="' + esc(url("/plan-my-trip/")) + '">Plan a trip here</a></div>';
+
+      // content underneath: everything in the region, or just the selected place
+      const city = spot && cityById[spot];
+      const stories = city ? storiesOf(city) : r.stories;
+      const clips = city ? clipsOf(city) : r.videos;
+      const label = city ? city.name : r.name;
+      const chips = '<button type="button" class="chip" data-spot="" aria-pressed="' + String(!spot) + '">All ' + esc(r.name) + "</button>" +
+        r.spots.map((c) => '<button type="button" class="chip" data-spot="' + esc(c.id) + '" aria-pressed="' + String(c.id === spot) + '">' + esc(c.name) + "</button>").join("");
+      const vids = clips.length ? '<div class="mp__block"><h3>Watch <span>' + clips.length + '</span></h3><div class="vstrip">' + clips.map(clipCard).join("") + "</div></div>" : "";
+      const LIM = 6;
+      const sto = stories.length
+        ? '<div class="mp__block"><h3>Stories <span>' + stories.length + '</span></h3><div class="sgrid">' + stories.map((l, i) => storyCard(l).replace("<a ", "<a " + (i >= LIM ? 'data-extra hidden ' : ""))).join("") + "</div>" +
+          (stories.length > LIM ? '<button type="button" class="mp__more" data-more aria-expanded="false">Show all ' + stories.length + " stories</button>" : "") + "</div>"
+        : "";
+      const none = !vids && !sto ? '<p class="mp__empty">Nothing from here yet.</p>' : "";
+      panel.innerHTML = '<div class="mp__head"><h2>Stories and videos from ' + esc(label) + '</h2><div class="mp__chips" role="group" aria-label="Pick a place">' + chips + "</div></div>" + vids + sto + none;
+    }
+
+    function selectRegion(id, pin) {
+      const changed = id !== region;
+      region = id;
+      spot = pin || null;
+      if (changed) zoomTo(byId[id].view);
+      render();
+    }
+    function backToCountry() {
+      region = null; spot = null;
+      zoomTo(FULL);
+      render();
+    }
+    const pick = (id) => { // a place was chosen on the map or from the chips
+      if (!id) { spot = null; return render(); }
+      const c = cityById[id];
+      if (c.region !== region) return selectRegion(c.region, id);
+      spot = spot === id ? null : id;
+      render();
+    };
+
+    regionEls.forEach((el) => {
+      el.addEventListener("click", (e) => { if (e.detail) el.blur(); if (el.dataset.pin === region) { spot = null; render(); } else selectRegion(el.dataset.pin); });
+      el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); el.dispatchEvent(new Event("click")); } });
+    });
+    cityEls.forEach((el) => {
+      if (!el.classList.contains("city--link")) return;
+      el.addEventListener("click", (e) => { e.stopPropagation(); if (e.detail) el.blur(); pick(el.dataset.city); });
+      el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.stopPropagation(); pick(el.dataset.city); } });
+    });
+    backBtn.addEventListener("click", backToCountry);
+    // a click on empty map (sea, neighbouring countries, bare background) zooms back out
+    frame.addEventListener("click", (e) => {
+      if (region && !(e.target.closest && e.target.closest(".rgn, .city--link, [data-map-back]"))) backToCountry();
+    });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && region) backToCountry(); });
+    panel.addEventListener("click", (e) => {
+      const chip = e.target.closest && e.target.closest("[data-spot]");
+      if (chip) return pick(chip.dataset.spot);
+      const more = e.target.closest && e.target.closest("[data-more]");
+      if (more) {
+        const open = more.getAttribute("aria-expanded") !== "true";
+        $$("[data-extra]", panel).forEach((a) => a.toggleAttribute("hidden", !open));
+        more.setAttribute("aria-expanded", String(open));
+        more.textContent = open ? "Show fewer" : "Show all " + $$(".scard", panel).length + " stories";
+      }
+    });
+    setVB(FULL.slice());
+    render();
   }
 })();

@@ -124,7 +124,8 @@
   {
    "id": "uiNYQfmHsME",
    "title": "Rogoz wooden church, UNESCO World Heritage",
-   "tag": "maramures"
+   "tag": "maramures",
+   "place": "rogoz"
   },
   {
    "id": "CRNHva9zkrU",
@@ -204,7 +205,8 @@
   {
    "id": "HmUheKSHxss",
    "title": "The last active forest railway in Romania, Maramureș",
-   "tag": "maramures"
+   "tag": "maramures",
+   "place": "viseu-de-sus"
   },
   {
    "id": "wyUoShBOs5I",
@@ -244,7 +246,8 @@
   {
    "id": "yJpREoGh8Fs",
    "title": "The steam train experience in Maramureș",
-   "tag": "maramures"
+   "tag": "maramures",
+   "place": "viseu-de-sus"
   },
   {
    "id": "ZycC-Nx4eGI",
@@ -254,7 +257,8 @@
   {
    "id": "ekReSzzScsw",
    "title": "Maramureș steam train",
-   "tag": "maramures"
+   "tag": "maramures",
+   "place": "viseu-de-sus"
   },
   {
    "id": "Isg3_Vu5baA",

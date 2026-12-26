@@ -1751,13 +1751,13 @@
     "mosna",
     "hunedoara",
     "rimetea",
-    "oradea",
     "biertan",
     "saschiz",
     "viscri",
     "prejmer",
     "bran",
-    "ciucas"
+    "ciucas",
+    "transf"
    ],
    "text": "Saxon villages with fortified churches, medieval citadels and Carpathian roads in between. This is the heart of most of my trips.",
    "color": "#B01E14",
@@ -1766,7 +1766,61 @@
    ],
    "lx": 450,
    "ly": 198,
-   "poly": "0,152 300,152 510,152 580,181 600,275.1 620,362 660,412.7 620,438 540,438 460,409.1 400,427.2 330,434.4 280,448.9 220,477.8 0,477.8"
+   "poly": "300,152 510,152 580,181 600,275.1 620,362 660,412.7 620,438 540,438 460,409.1 400,427.2 330,434.4 280,448.9 280,376.5 270,325.8 300,289.6",
+   "view": [
+    60,
+    140,
+    600,
+    434
+   ]
+  },
+  {
+   "id": "crisana",
+   "name": "Crișana",
+   "left": 12,
+   "top": 34,
+   "imgPin": "oradea",
+   "videoTags": [],
+   "pins": [
+    "oradea"
+   ],
+   "text": "The north-west, along the Hungarian border: Oradea's Art Nouveau centre and the road up into the Apuseni mountains.",
+   "color": "#D9822B",
+   "lines": [
+    "Crișana"
+   ],
+   "lx": 120,
+   "ly": 292,
+   "poly": "0,152 300,152 300,289.6 270,325.8 0,325.8",
+   "view": [
+    10,
+    110,
+    330,
+    239
+   ]
+  },
+  {
+   "id": "banat",
+   "name": "Banat",
+   "left": 10,
+   "top": 56,
+   "imgPin": null,
+   "videoTags": [],
+   "pins": [],
+   "text": "The south-west corner, where Romania meets Serbia. Timișoara, the city where the 1989 revolution began, is its capital.",
+   "color": "#7B4FA0",
+   "lines": [
+    "Banat"
+   ],
+   "lx": 110,
+   "ly": 450,
+   "poly": "0,325.8 270,325.8 280,376.5 280,448.9 260,724 0,724",
+   "view": [
+    0,
+    320,
+    540,
+    391
+   ]
   },
   {
    "id": "maramures",
@@ -1791,7 +1845,13 @@
    ],
    "lx": 360,
    "ly": 125,
-   "poly": "220,0 510,0 510,152 300,152 220,101.4"
+   "poly": "220,0 510,0 510,152 300,152 220,101.4",
+   "view": [
+    235,
+    0,
+    330,
+    239
+   ]
   },
   {
    "id": "bucovina",
@@ -1818,7 +1878,13 @@
    ],
    "lx": 680,
    "ly": 159.3,
-   "poly": "510,0 1000,0 1000,405.4 800,405.4 660,405.4 620,362 600,275.1 580,181 510,152"
+   "poly": "510,0 1000,0 1000,405.4 800,405.4 660,405.4 620,362 600,275.1 580,181 510,152",
+   "view": [
+    490,
+    0,
+    330,
+    239
+   ]
   },
   {
    "id": "danube-delta",
@@ -1841,7 +1907,13 @@
    ],
    "lx": 885,
    "ly": 535,
-   "poly": "800,405.4 1000,405.4 1000,724 800,724"
+   "poly": "800,405.4 1000,405.4 1000,724 800,724",
+   "view": [
+    586,
+    424,
+    414,
+    300
+   ]
   },
   {
    "id": "wallachia",
@@ -1855,7 +1927,6 @@
     "targoviste",
     "arges",
     "cozia",
-    "transf",
     "sinaia"
    ],
    "text": "Where most trips start and end: Bucharest, the old courts of Târgoviște and Curtea de Argeș, and the road up into the mountains.",
@@ -1865,136 +1936,492 @@
    ],
    "lx": 500,
    "ly": 565,
-   "poly": "0,477.8 220,477.8 280,448.9 330,434.4 400,427.2 460,409.1 540,438 620,438 660,412.7 800,405.4 800,724 0,724"
+   "poly": "280,448.9 330,434.4 400,427.2 460,409.1 540,438 620,438 660,412.7 800,405.4 800,724 260,724",
+   "view": [
+    60,
+    190,
+    760,
+    550
+   ]
   }
  ],
  "cities": [
   {
-   "name": "București",
-   "x": 617.8,
-   "y": 590.9,
-   "anchor": "start"
-  },
-  {
-   "name": "Brașov",
-   "x": 566.5,
-   "y": 407,
-   "anchor": "start"
-  },
-  {
-   "name": "Sighișoara",
-   "x": 480.6,
-   "y": 321.1,
-   "anchor": "start"
-  },
-  {
-   "name": "Sibiu",
-   "x": 413.6,
-   "y": 384.4,
-   "anchor": "end"
-  },
-  {
+   "id": "cluj",
    "name": "Cluj",
+   "level": 1,
+   "region": "transylvania",
    "x": 355,
    "y": 238.2,
-   "anchor": "start"
+   "anchor": "start",
+   "pin": "cluj"
   },
   {
-   "name": "Rimetea",
-   "x": 352.9,
-   "y": 286.4,
-   "anchor": "end"
+   "id": "brasov",
+   "name": "Brașov",
+   "level": 1,
+   "region": "transylvania",
+   "x": 566.5,
+   "y": 407,
+   "anchor": "start",
+   "pin": "brasov"
   },
   {
-   "name": "Breb",
-   "x": 387.4,
-   "y": 90.4,
-   "anchor": "start"
+   "id": "sibiu",
+   "name": "Sibiu",
+   "level": 1,
+   "region": "transylvania",
+   "x": 413.6,
+   "y": 384.4,
+   "anchor": "end",
+   "pin": "sibiu"
   },
   {
-   "name": "Gura Humorului",
-   "x": 595.8,
-   "y": 120.6,
-   "anchor": "start"
+   "id": "sighisoara",
+   "name": "Sighișoara",
+   "level": 1,
+   "region": "transylvania",
+   "x": 480.6,
+   "y": 321.1,
+   "anchor": "start",
+   "pin": "sighisoara"
   },
   {
-   "name": "Sinaia",
-   "x": 559.2,
-   "y": 450.7,
-   "anchor": "start"
-  },
-  {
-   "name": "Bran",
-   "x": 541.4,
-   "y": 426.6,
-   "anchor": "start"
-  },
-  {
-   "name": "Viscri",
-   "x": 512,
-   "y": 345.2,
-   "anchor": "start"
-  },
-  {
-   "name": "Biertan",
-   "x": 456.5,
-   "y": 334.6,
-   "anchor": "end"
-  },
-  {
-   "name": "Bâlea Lake",
-   "x": 462.8,
-   "y": 414.5,
-   "anchor": "end"
-  },
-  {
+   "id": "alba-iulia",
    "name": "Alba Iulia",
+   "level": 1,
+   "region": "transylvania",
    "x": 352.9,
    "y": 343.7,
-   "anchor": "end"
+   "anchor": "end",
+   "pin": "alba"
   },
   {
-   "name": "Crișan",
-   "x": 962.3,
-   "y": 479.3,
-   "anchor": "end"
+   "id": "timisoara",
+   "name": "Timișoara",
+   "level": 1,
+   "region": "banat",
+   "x": 101.8,
+   "y": 392.2,
+   "anchor": "start"
   },
   {
-   "name": "Constanța",
-   "x": 886.4,
-   "y": 628.8,
-   "anchor": "end"
+   "id": "oradea",
+   "name": "Oradea",
+   "level": 1,
+   "region": "crisana",
+   "x": 180.1,
+   "y": 196,
+   "anchor": "start"
   },
   {
+   "id": "rimetea",
+   "name": "Rimetea",
+   "level": 2,
+   "region": "transylvania",
+   "x": 352.9,
+   "y": 286.4,
+   "anchor": "end",
+   "pin": "rimetea"
+  },
+  {
+   "id": "viscri",
+   "name": "Viscri",
+   "level": 2,
+   "region": "transylvania",
+   "x": 513,
+   "y": 354.5,
+   "anchor": "start",
+   "pin": "viscri"
+  },
+  {
+   "id": "biertan",
+   "name": "Biertan",
+   "level": 2,
+   "region": "transylvania",
+   "x": 456.5,
+   "y": 334.6,
+   "anchor": "start",
+   "dy": 18,
+   "pin": "biertan"
+  },
+  {
+   "id": "balea-lake",
+   "name": "Bâlea Lake",
+   "level": 2,
+   "region": "transylvania",
+   "x": 462.8,
+   "y": 414.5,
+   "anchor": "end",
+   "pin": "transf"
+  },
+  {
+   "id": "bran",
+   "name": "Bran",
+   "level": 2,
+   "region": "transylvania",
+   "x": 541.4,
+   "y": 426.6,
+   "anchor": "start",
+   "pin": "bran"
+  },
+  {
+   "id": "malancrav",
+   "name": "Mălâncrav",
+   "level": 2,
+   "region": "transylvania",
+   "x": 447.8,
+   "y": 340.8,
+   "anchor": "end",
+   "dy": 12,
+   "pin": "biertan"
+  },
+  {
+   "id": "brateiu",
+   "name": "Brateiu",
+   "level": 2,
+   "region": "transylvania",
+   "x": 435.9,
+   "y": 335.8,
+   "anchor": "middle",
+   "dy": -14,
+   "pin": "mosna"
+  },
+  {
+   "id": "blaj",
+   "name": "Blaj",
+   "level": 2,
+   "region": "transylvania",
+   "x": 389,
+   "y": 326.4,
+   "anchor": "end",
+   "pin": "blaj"
+  },
+  {
+   "id": "cetatea-de-balta",
+   "name": "Cetatea de Baltă",
+   "level": 2,
+   "region": "transylvania",
+   "x": 430.6,
+   "y": 341.8,
+   "anchor": "middle",
+   "dy": 28
+  },
+  {
+   "id": "iasi",
    "name": "Iași",
+   "level": 1,
+   "region": "bucovina",
    "x": 775.2,
    "y": 178.2,
+   "anchor": "start",
+   "pin": "iasi"
+  },
+  {
+   "id": "gura-humorului",
+   "name": "Gura Humorului",
+   "level": 1,
+   "region": "bucovina",
+   "x": 598.2,
+   "y": 116.9,
+   "anchor": "start",
+   "dy": 4,
+   "pin": "voronet"
+  },
+  {
+   "id": "piatra-neamt",
+   "name": "Piatra Neamț",
+   "level": 1,
+   "region": "bucovina",
+   "x": 649,
+   "y": 213,
    "anchor": "start"
   },
   {
+   "id": "voronet",
+   "name": "Voroneț",
+   "level": 2,
+   "region": "bucovina",
+   "x": 593.5,
+   "y": 123.3,
+   "anchor": "end",
+   "dy": 16,
+   "pin": "voronet"
+  },
+  {
+   "id": "vatra-moldovitei",
+   "name": "Vatra Moldoviței",
+   "level": 2,
+   "region": "bucovina",
+   "x": 563.8,
+   "y": 104.2,
+   "anchor": "end",
+   "pin": "moldovita"
+  },
+  {
+   "id": "putna",
+   "name": "Putna",
+   "level": 2,
+   "region": "bucovina",
+   "x": 567.3,
+   "y": 70.3,
+   "anchor": "start"
+  },
+  {
+   "id": "sucevita",
+   "name": "Sucevița",
+   "level": 2,
+   "region": "bucovina",
+   "x": 580,
+   "y": 84.3,
+   "anchor": "start",
+   "pin": "sucevita"
+  },
+  {
+   "id": "cacica",
+   "name": "Cacica",
+   "level": 2,
+   "region": "bucovina",
+   "x": 599.6,
+   "y": 105.1,
+   "anchor": "start",
+   "dy": -4
+  },
+  {
+   "id": "baia",
+   "name": "Baia",
+   "level": 2,
+   "region": "bucovina",
+   "x": 633,
+   "y": 101.7,
+   "anchor": "start"
+  },
+  {
+   "id": "sighet",
+   "name": "Sighetu Marmației",
+   "level": 1,
+   "region": "maramures",
+   "x": 386.4,
+   "y": 63.3,
+   "anchor": "start",
+   "pin": "sighet"
+  },
+  {
+   "id": "breb",
+   "name": "Breb",
+   "level": 1,
+   "region": "maramures",
+   "x": 387.4,
+   "y": 90.4,
+   "anchor": "end",
+   "dy": 4,
+   "pin": "breb"
+  },
+  {
+   "id": "viseu-de-sus",
+   "name": "Vișeu de Sus",
+   "level": 2,
+   "region": "maramures",
+   "x": 443.6,
+   "y": 93.1,
+   "anchor": "start",
+   "linked": true
+  },
+  {
+   "id": "ieud",
+   "name": "Ieud",
+   "level": 2,
+   "region": "maramures",
+   "x": 405.1,
+   "y": 91,
+   "anchor": "start",
+   "pin": "ieud"
+  },
+  {
+   "id": "desesti",
+   "name": "Desești",
+   "level": 2,
+   "region": "maramures",
+   "x": 374.4,
+   "y": 77.4,
+   "anchor": "end",
+   "pin": "sapanta"
+  },
+  {
+   "id": "surdesti",
+   "name": "Șurdești",
+   "level": 2,
+   "region": "maramures",
+   "x": 377,
+   "y": 114.6,
+   "anchor": "start",
+   "pin": "surdesti"
+  },
+  {
+   "id": "targu-lapus",
+   "name": "Târgu Lăpuș",
+   "level": 2,
+   "region": "maramures",
+   "x": 382.7,
+   "y": 132.6,
+   "anchor": "start"
+  },
+  {
+   "id": "rogoz",
+   "name": "Rogoz",
+   "level": 2,
+   "region": "maramures",
+   "x": 372.3,
+   "y": 141.2,
+   "anchor": "end",
+   "dy": 4,
+   "linked": true
+  },
+  {
+   "id": "sapanta",
+   "name": "Săpânța",
+   "level": 2,
+   "region": "maramures",
+   "x": 365.9,
+   "y": 55.1,
+   "anchor": "end",
+   "pin": "sapanta"
+  },
+  {
+   "id": "bucuresti",
+   "name": "București",
+   "level": 1,
+   "region": "wallachia",
+   "x": 617.8,
+   "y": 590.9,
+   "anchor": "start",
+   "pin": "bucharest"
+  },
+  {
+   "id": "targoviste",
    "name": "Târgoviște",
+   "level": 1,
+   "region": "wallachia",
    "x": 550.8,
    "y": 515.5,
+   "anchor": "start",
+   "pin": "targoviste"
+  },
+  {
+   "id": "pitesti",
+   "name": "Pitești",
+   "level": 1,
+   "region": "wallachia",
+   "x": 489.8,
+   "y": 527.8,
    "anchor": "start"
   },
   {
+   "id": "sinaia",
+   "name": "Sinaia",
+   "level": 1,
+   "region": "wallachia",
+   "x": 559.2,
+   "y": 450.7,
+   "anchor": "start",
+   "pin": "sinaia"
+  },
+  {
+   "id": "sirnea",
    "name": "Șirnea",
+   "level": 2,
+   "region": "wallachia",
    "x": 522.6,
    "y": 431.2,
    "anchor": "middle",
    "dy": 30
   },
   {
-   "name": "Oradea",
-   "x": 180.1,
-   "y": 196,
-   "anchor": "start"
+   "id": "curtea-de-arges",
+   "name": "Curtea de Argeș",
+   "level": 2,
+   "region": "wallachia",
+   "x": 469.8,
+   "y": 484.7,
+   "anchor": "end",
+   "pin": "arges"
   },
   {
-   "name": "Timișoara",
-   "x": 104.1,
-   "y": 392,
-   "anchor": "start"
+   "id": "cozia",
+   "name": "Cozia",
+   "level": 2,
+   "region": "wallachia",
+   "x": 429.3,
+   "y": 456.7,
+   "anchor": "end",
+   "pin": "cozia"
+  },
+  {
+   "id": "constanta",
+   "name": "Constanța",
+   "level": 1,
+   "region": "danube-delta",
+   "x": 886.4,
+   "y": 628.8,
+   "anchor": "end",
+   "pin": "constanta"
+  },
+  {
+   "id": "tulcea",
+   "name": "Tulcea",
+   "level": 1,
+   "region": "danube-delta",
+   "x": 906.5,
+   "y": 479,
+   "anchor": "end"
+  },
+  {
+   "id": "crisan",
+   "name": "Crișan",
+   "level": 2,
+   "region": "danube-delta",
+   "x": 931.9,
+   "y": 478.6,
+   "anchor": "middle",
+   "dy": -14,
+   "pin": "delta"
+  },
+  {
+   "id": "sfantu-gheorghe",
+   "name": "Sfântul Gheorghe",
+   "level": 2,
+   "region": "danube-delta",
+   "x": 990.9,
+   "y": 522.2,
+   "anchor": "end"
+  },
+  {
+   "id": "sulina",
+   "name": "Sulina",
+   "level": 2,
+   "region": "danube-delta",
+   "x": 997.4,
+   "y": 481.7,
+   "anchor": "end"
+  },
+  {
+   "id": "letea",
+   "name": "Letea",
+   "level": 2,
+   "region": "danube-delta",
+   "x": 980.7,
+   "y": 460.4,
+   "anchor": "end"
+  },
+  {
+   "id": "mila-23",
+   "name": "Mila 23",
+   "level": 2,
+   "region": "danube-delta",
+   "x": 959.5,
+   "y": 490.8,
+   "anchor": "end",
+   "dy": 8
   }
  ]
 }
