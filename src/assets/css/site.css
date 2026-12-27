@@ -216,8 +216,15 @@ a[data-lightbox] { cursor: zoom-in; }
 .hs__btn svg { width: 20px; height: 20px; }
 @media (max-width: 700px) { .hs__btn { display: none; } }
 
-/* Language switcher (EN | FR) in the header */
-.lang-switch { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; color: #6B645C; white-space: nowrap; }
-.lang-switch [aria-current] { color: #2A2724; }
-.lang-switch a { color: #B01E14; text-decoration: none; padding: 6px 2px; }
-.lang-switch a:hover { text-decoration: underline; text-underline-offset: 3px; }
+/* Language switcher: two flags, the current one is full-strength, the other is the link */
+.lang-switch { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.lang-switch .flag { display: block; border-radius: 4px; box-shadow: 0 0 0 1px rgba(42,39,36,.25); }
+.lang-switch a, .lang-switch__cur { display: inline-flex; padding: 4px; border-radius: 6px; line-height: 0; }
+.lang-switch__cur { box-shadow: 0 0 0 2px #B01E14; }
+.lang-switch a { opacity: .55; transition: opacity .15s, transform .15s; }
+.lang-switch a:hover, .lang-switch a:focus-visible { opacity: 1; transform: scale(1.06); }
+.lang-switch a:focus-visible { outline: 2px solid #B01E14; outline-offset: 2px; }
+/* Medium widths: header is tight, so drop the social icons there (they stay in the footer and mobile menu) */
+@media (min-width: 900px) and (max-width: 1139px) { .social--head { display: none !important; } }
+
+@media (max-width: 480px) { .site-header__row { gap: 10px !important; } .lang-switch { gap: 2px; } .lang-switch .flag { width: 22px; height: 15px; } .lang-switch a, .lang-switch__cur { padding: 3px; } }

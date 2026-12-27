@@ -6,13 +6,11 @@
   // Interface strings for the two languages (the page's <html lang> picks one).
   const FR = document.documentElement.lang === "fr";
   const L = FR ? {
-    scrollL: "Défiler vers la gauche", scrollR: "Défiler vers la droite",
     less: "Voir moins", more: "Lire la suite", newestIn: "Dernier récit : ", newest: "Dernier récit", play: "Lire la vidéo : ",
     place: "lieu", places: "lieux", story: "histoire", stories: "histoires", video: "vidéo", videos: "vidéos", soon: "Histoires et vidéos bientôt",
     plan: "Organiser un voyage ici", all: "Tout : ", watch: "Vidéos", storiesH: "Histoires", showAll1: "Voir les ", showAll2: " histoires", showFewer: "Voir moins",
     none: "Rien d'ici pour le moment.", headStories: "Histoires et vidéos : ", pick: "Choisir un lieu", planUrl: "/fr/plan-my-trip/", lbLabel: "Visionneuse de documents", lbClose: "Fermer"
   } : {
-    scrollL: "Scroll left", scrollR: "Scroll right",
     less: "Show less", more: "Read more", newestIn: "Newest in ", newest: "Newest story", play: "Play video: ",
     place: "place", places: "places", story: "story", stories: "stories", video: "video", videos: "videos", soon: "Stories and videos coming soon",
     plan: "Plan a trip here", all: "All ", watch: "Watch", storiesH: "Stories", showAll1: "Show all ", showAll2: " stories", showFewer: "Show fewer",
@@ -320,6 +318,7 @@
 
 /* Horizontal scrollers: add prev/next arrows that show only when there is more to scroll */
 (function () {
+  var IS_FR = document.documentElement.lang === "fr";
   var ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
   function enhance(row) {
     if (row.dataset.hs || !row.parentNode) return;
@@ -332,7 +331,7 @@
       var b = document.createElement("button");
       b.type = "button";
       b.className = "hs__btn hs__btn--" + dir;
-      b.setAttribute("aria-label", dir === "next" ? L.scrollR : L.scrollL);
+      b.setAttribute("aria-label", dir === "next" ? (IS_FR ? "Défiler vers la droite" : "Scroll right") : (IS_FR ? "Défiler vers la gauche" : "Scroll left"));
       b.innerHTML = ARROW;
       if (dir === "prev") b.firstChild.style.transform = "scaleX(-1)";
       b.addEventListener("click", function () {
