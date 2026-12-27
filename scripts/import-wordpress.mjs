@@ -13,7 +13,7 @@ import domino from "@mixmark-io/domino";
 
 const SITE = process.env.WP_SITE || "https://transylvaniantours.com";
 const OUT = process.env.OUT_DIR || "src/blog";
-const IMG_DIR = "src/assets/img/blog";
+const IMG_DIR = process.env.IMG_DIR || "src/assets/img/blog";
 const args = new Set(process.argv.slice(2));
 const DOWNLOAD = args.has("--download-images");
 const FORCE = args.has("--force");
@@ -66,7 +66,7 @@ async function saveImage(url, slug, i) {
 
 // Many posts were made with the old theme's page builder, so the API returns them
 // empty. For those, read the text, photos and videos from the public page instead.
-const BUILDER_BLOCKS = /\bcolumn_(column|image|image_gallery|video|flat_box|feature_box|photo_box|promo_box)\b/;
+const BUILDER_BLOCKS = /\bcolumn_(column|image|image_gallery|video|flat_box|feature_box|photo_box|promo_box|blockquote|quick_fact)\b/;
 
 async function fromBuilder(url) {
   const res = await fetch(url);
