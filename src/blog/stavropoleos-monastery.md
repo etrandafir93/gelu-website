@@ -7,8 +7,6 @@ imageAlt: "stavropoleos bucharest winter"
 excerpt: "It is one of the most beautiful churches in Bucharest."
 wordpressId: 5381
 ---
-### 
-
 I just love Stavropoleos, the sweet little church right in the heart of the city. It’s now home to a community of nuns, and it’s a highlight of my tours of Bucharest.
 
 We usually end our guided tours of Romania with a visit to Bucharest. Once we’ve explored the incredible **[Saxon fortresses and villages](/blog/the-saxon-transylvania/)** in Transylvania, taken in the charming wooden churches in **[rural Maramureș](/blog/life-in-maramures/)**, marveled at **[Bukovina’s painted churches](/blog/voronet/)**, and soaked up the magic of the Danube Delta, what else can you show tourists in Bucharest?

@@ -7,11 +7,11 @@ imageAlt: "Vasile is the living memory of Breb village"
 excerpt: "Vasile is at once a journalist, copy editor, graphic designer, and editor-in-chief of Breb’s local history."
 wordpressId: 7842
 ---
-## In Breb, if you want to call out to a stranger, just try “Vasile!” There’s a good chance he’ll turn his head.
+In Breb, if you want to call out to a stranger, just try “Vasile!” There’s a good chance he’ll turn his head.
 
 ![Breb Vasile chronicle photo](/assets/img/blog/vasile-is-the-living-memory-of-breb-village-1.jpg)
 
-#### After spending some time in Breb or the surrounding villages, you get the impression that all the men are named Vasile, and all the women—Maria... or, at least, their middle name must be either Vasile or Maria. Sure, there’s the occasional Gheorghe or Ion, an Ana here and there, maybe even a Viorica. But the typical names are Vasile for men or Maria for women.
+After spending some time in Breb or the surrounding villages, you get the impression that all the men are named Vasile, and all the women—Maria... or, at least, their middle name must be either Vasile or Maria. Sure, there’s the occasional Gheorghe or Ion, an Ana here and there, maybe even a Viorica. But the typical names are Vasile for men or Maria for women.
 
 Vasile Oanea, however, is one of a kind in Breb. He is the village chronicler and photographer. Vasile is at once a journalist, copy editor, graphic designer, and editor-in-chief of Breb’s local history. He is the living memory of the village.
 
@@ -27,51 +27,26 @@ Local churches invite him to come take photos and record videos during their rel
 
 I can witness that this is exactly who Vasile is: a man whose kindness, sincerity, and naivety win you over.
 
-![](/assets/img/blog/vasile-is-the-living-memory-of-breb-village-3.jpg)
+![Vasile is the living memory of Breb village – photo 3](/assets/img/blog/vasile-is-the-living-memory-of-breb-village-3.jpg)
 
 Every time I go to Breb, I stop by Vasile's place, hoping to find him at home.
 
-##### **You can also read:**
-
-##### [What makes the wooden church of Rogoz, Maramureș, so special?](/blog/rogoz-wooden-church/)
-
-##### [Surdesti wooden church: 300 years of carpentry craftsmanship](/blog/surdesti-wooden-church-maramures/)
-
-##### [Easter Sunday in Maramureș](/blog/sunday-easter-in-maramures/)
-
-##### [Breb village. Magical place to stay in Maramureș](/blog/breb-village-maramures/)
-
-[
-
-##### Ieud – the Wooden Cathedral of Maramureș
-
-](/blog/ieud-wooden-church/)
-
-[
-
-##### Visiting Maramureș is like travelling in time...
-
-](/blog/rural-maramures/)
-
-[
-
-##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour
-
-](/tours/maramures-saxon-heartland-7-days/)
-
-[
-
-##### MARAMUREȘ: The wooden churches of Romanian peasants' faith
-
-](/blog/wooden-churches-maramures/)
-
 ![Rogoz wooden church - Maramureș](/assets/img/blog/vasile-is-the-living-memory-of-breb-village-4.jpg)
 
-##### [Rimetea village, a stunning white-green wonder of Transylvania!](/blog/rimetea-village-transylvania/)
-
 <iframe src="https://www.youtube.com/embed/Isg3_Vu5baA?wmode=opaque&rel=0&enablejsapi=1" loading="lazy" allowfullscreen></iframe>
-
 
 <iframe src="https://www.youtube.com/embed/FMWeu7mfJq4?wmode=opaque&rel=0&enablejsapi=1" loading="lazy" allowfullscreen></iframe>
 
 <iframe src="https://www.youtube.com/embed/HedGTdFdhI4?wmode=opaque&rel=0&enablejsapi=1" loading="lazy" allowfullscreen></iframe>
+
+## Read more
+
+- [What makes the wooden church of Rogoz, Maramureș, so special?](/blog/rogoz-wooden-church/)
+- [Surdesti wooden church: 300 years of carpentry craftsmanship](/blog/surdesti-wooden-church-maramures/)
+- [Easter Sunday in Maramureș](/blog/sunday-easter-in-maramures/)
+- [Breb village. Magical place to stay in Maramureș](/blog/breb-village-maramures/)
+- [##### Ieud – the Wooden Cathedral of Maramureș](/blog/ieud-wooden-church/)
+- [##### Visiting Maramureș is like travelling in time...](/blog/rural-maramures/)
+- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/tours/maramures-saxon-heartland-7-days/)
+- [##### MARAMUREȘ: The wooden churches of Romanian peasants' faith](/blog/wooden-churches-maramures/)
+- [Rimetea village, a stunning white-green wonder of Transylvania!](/blog/rimetea-village-transylvania/)

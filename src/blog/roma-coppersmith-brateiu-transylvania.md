@@ -7,11 +7,11 @@ imageAlt: "coppermisth"
 excerpt: ""
 wordpressId: 7826
 ---
-## I only met Victoras—the son of Victor, the well-known coppersmith from Brateiu—in 2022.
+I only met Victoras—the son of Victor, the well-known coppersmith from Brateiu—in 2022.
 
 ![Brateiu coppersmith](/assets/img/blog/roma-coppersmith-brateiu-transylvania-1.jpg)
 
-#### Past decade, I often drove through Brateiu when visiting [the scenic fortified church in Valea Viilor](/blog/fortified-church-valea-viilor/), between Medias and Sighisoara. Along the roadside, there were several stalls displaying items made by the Roma coppersmiths from the village for sale.
+Past decade, I often drove through Brateiu when visiting [the scenic fortified church in Valea Viilor](/blog/fortified-church-valea-viilor/), between Medias and Sighisoara. Along the roadside, there were several stalls displaying items made by the Roma coppersmiths from the village for sale.
 
 ![Brateiu coppersmith](/assets/img/blog/roma-coppersmith-brateiu-transylvania-2.jpg)
 
@@ -31,23 +31,13 @@ And since then, I’ve been taking tourists to visit Victoras in Brateiu at leas
 
 I’ve seen how his English has gotten better and better, and how he passionately recounts the community’s history—from their liberation from slavery in the 19th century, to the persecution of the Gypsies during Antonescu’s fascist regime, to the genocide, the caravans, and their settlement here in Brateiu, a former Saxon village.
 
-![](/assets/img/blog/roma-coppersmith-brateiu-transylvania-6.jpg)
+![Talk to my son: he knows the craft, and he knows how to tell the story of our people – photo 6](/assets/img/blog/roma-coppersmith-brateiu-transylvania-6.jpg)
 
 As I was leaving after a visit with tourists, two journeymen from Germany arrived to Victoras for a few days to learn the craft of coppersmithing.
 
 These are stories and experiences worth sharing—and they’re waiting for you, too, dear traveler.
 
-##### [The fortified church of Valea Viilor is unquestionably one of the most scenic](/blog/fortified-church-valea-viilor/)
-
-##### [Three days on tent on Via Transilvanica, from Sighisoara to Biertan](/blog/three-days-on-tent-on-via-transilvanica/)
-
-##### [Rimetea village, a stunning white-green wonder of Transylvania!](/blog/rimetea-village-transylvania/)
-
-##### [Sighisoara, the living citadel](/blog/sighisoara/)
-
-##### Serene, charming and deeply rooted in history, Sibiu is Transylvania’s most beautiful city
-
-##### [Our tours, YOUR DESTINATIONS](/#tours)
+## Serene, charming and deeply rooted in history, Sibiu is Transylvania’s most beautiful city
 
 <iframe src="https://www.youtube.com/embed/i5mjxcOAxjU?wmode=opaque&rel=0&enablejsapi=1" loading="lazy" allowfullscreen></iframe>
 
@@ -60,3 +50,11 @@ Victoras and Maria got married out of love; it wasn't an arranged marriage set u
 <iframe src="https://www.youtube.com/embed/CRNHva9zkrU?wmode=opaque&rel=0&enablejsapi=1" loading="lazy" allowfullscreen></iframe>
 
 <iframe src="https://www.youtube.com/embed/SO5kAU2VVc4?wmode=opaque&rel=0&enablejsapi=1" loading="lazy" allowfullscreen></iframe>
+
+## Read more
+
+- [The fortified church of Valea Viilor is unquestionably one of the most scenic](/blog/fortified-church-valea-viilor/)
+- [Three days on tent on Via Transilvanica, from Sighisoara to Biertan](/blog/three-days-on-tent-on-via-transilvanica/)
+- [Rimetea village, a stunning white-green wonder of Transylvania!](/blog/rimetea-village-transylvania/)
+- [Sighisoara, the living citadel](/blog/sighisoara/)
+- [Our tours, YOUR DESTINATIONS](/#tours)

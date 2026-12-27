@@ -7,4 +7,4 @@ imageAlt: "Ion Ratiu Campanie"
 excerpt: "Ioan Ratiu was a prominent Romanian conservative politician from Transylvania and leader of exiled Romanians during the Communist dictatorship."
 wordpressId: 6145
 ---
-## Ion Ratiu was a prominent Romanian conservative politician from Transylvania and leader of exiled Romanians during the Communist dictatorship.
+Ion Ratiu was a prominent Romanian conservative politician from Transylvania and leader of exiled Romanians during the Communist dictatorship.

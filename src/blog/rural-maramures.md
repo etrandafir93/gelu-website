@@ -7,4 +7,4 @@ imageAlt: "Wooden church Surdesti Maramureș Unesco"
 excerpt: "Maramureș region is the chosen home of the authentic rural Romanian civilization."
 wordpressId: 5211
 ---
-## The chosen home of the authentic rural Romanian civilization.
+The chosen home of the authentic rural Romanian civilization.

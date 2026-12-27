@@ -8,4 +8,4 @@ excerpt: "Si vous désirez découvrir davantage ces véritables cathédrales en 
 lang: fr
 wordpressId: 7608
 ---
-## Si vous désirez découvrir davantage ces véritables cathédrales en bois qui témoignent de la foi des paysans roumains, vous devriez vous rendre dans le nord du pays, dans la belle région de Maramureș. Je serais ravi d’organiser ce voyage et d’être votre guide.
+Si vous désirez découvrir davantage ces véritables cathédrales en bois qui témoignent de la foi des paysans roumains, vous devriez vous rendre dans le nord du pays, dans la belle région de Maramureș. Je serais ravi d’organiser ce voyage et d’être votre guide.

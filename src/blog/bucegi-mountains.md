@@ -7,9 +7,9 @@ imageAlt: "Bucegi winter caraiman cable car"
 excerpt: "Bucegi Mountains display a large, massive plateau at over 2,000 meters altitude, with strange rock formations, guarded by abrupt cliffs and surrounded by Prahovei Valley resorts of Sinaia, Busteni, Azuga, Predeal."
 wordpressId: 3374
 ---
-#### Close to Bucharest and Brasov, the Bucegi Mountains display a large, massive plateau at over 2,000 meters altitude, with strange rock formations, guarded by abrupt cliffs.
+Close to Bucharest and Brasov, the Bucegi Mountains display a large, massive plateau at over 2,000 meters altitude, with strange rock formations, guarded by abrupt cliffs.
 
-[![Bucegi](/assets/img/blog/bucegi-mountains-1.jpg)](/assets/img/blog/bucegi-mountains-2.jpg)
+![Bucegi](/assets/img/blog/bucegi-mountains-2.jpg)
 
 The Transbucegi mountain road and the cable cars from Busteni and Sinaia facilitate the access on Bucegi plateau and give the opportunity of some amazing views.
 

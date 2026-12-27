@@ -7,4 +7,4 @@ imageAlt: "valea viilor fortified church"
 excerpt: "The German settlers lived in compact, well-organized communities."
 wordpressId: 5217
 ---
-## The Saxon fortified curches
+The Saxon fortified curches

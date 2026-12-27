@@ -7,4 +7,4 @@ imageAlt: "mosna cabbage festival sibiu transylvania 1 (1)"
 excerpt: ","
 wordpressId: 7072
 ---
-,
+

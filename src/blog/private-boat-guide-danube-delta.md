@@ -10,7 +10,6 @@ excerpt: A self-taught biologist and zoologist, John explains everything in Engl
 ctaKicker: Meet John on your trip
 ctaText: The Danube Delta isn't in my trip ideas yet — but I can add a day or two with John to any of them.
 ---
-
 A good private boat guide is essential to a successful adventure in this UNESCO natural reserve. And I know this man. His name is John — Ionuț. He lives in the village of Crișan, and he's a good friend of mine.
 
 ## An unbeatable hospitality team
@@ -21,7 +20,7 @@ Together with his wife Elena, they make an unbeatable hospitality team. John is 
 
 John is a man of the Delta. He was born here, in a village of ethnic Ukrainians in the commune of C.A. Rosetti, and he grew up here. Wandering through the famous forest and sand dunes of Letea — a nature reserve — was part of his childhood. Then he went to secondary school in the port of Sulina.
 
-![John talking with two guests on the sand dunes of Letea](/assets/img/letea-dunes.jpg "On the sand dunes of Letea Forest, Romania's famous nature reserve — the place where John grew up.")
+![John talking with two guests on the sand dunes of Letea](/assets/img/letea-dunes.jpg)
 
 ## Self-taught biologist and zoologist
 

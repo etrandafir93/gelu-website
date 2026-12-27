@@ -7,4 +7,4 @@ imageAlt: "wooden church maramures desesti paint pictura ponegalski"
 excerpt: "Centuries after they were built, the wooden churches of Maramureș stand as a testament to the devotion of the local peasants and their craftsmanship."
 wordpressId: 2549
 ---
-## If you want to find more about these veritable wooden cathedrals fo the Romanian peasants’ faith, you should head to north of the country, in the stunning Maramureș region. I would be delighted to plan your trip and be your guide.
+If you want to find more about these veritable wooden cathedrals fo the Romanian peasants’ faith, you should head to north of the country, in the stunning Maramureș region. I would be delighted to plan your trip and be your guide.
