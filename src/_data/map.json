@@ -508,10 +508,10 @@
    "top": 27.09,
    "kind": "sight",
    "kindLabel": "Place",
-   "img": "",
-   "hasImg": false,
-   "noImg": true,
-   "alt": "",
+   "img": "/assets/img/oradea.jpg",
+   "hasImg": true,
+   "noImg": false,
+   "alt": "A cobbled street lined with white Art Nouveau houses, flower boxes and red-tiled roofs in Oradea, with a turreted building in the distance",
    "text": "Romania's capital of Art Nouveau, and the Sion Neolog Synagogue.",
    "trips": [
     14
