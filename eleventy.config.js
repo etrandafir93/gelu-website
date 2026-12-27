@@ -1,6 +1,7 @@
 // Eleventy builds the site into plain HTML/CSS/JS in _site/.
 // No front-end framework: the interactive bits live in src/assets/js/site.js.
 import { HtmlBasePlugin } from "@11ty/eleventy";
+import fs from "node:fs";
 
 export default function (eleventyConfig) {
   // Prefixes links and images when the site lives in a subfolder (--pathprefix).
@@ -13,7 +14,25 @@ export default function (eleventyConfig) {
   eleventyConfig.addCollection("postsEn", (api) =>
     api.getFilteredByGlob("src/blog/*.md").filter((p) => isLive(p) && (p.data.lang || "en") === "en").sort(byDate));
   eleventyConfig.addCollection("postsFr", (api) =>
-    api.getFilteredByGlob("src/blog/*.md").filter((p) => isLive(p) && p.data.lang === "fr").sort(byDate));
+    [...api.getFilteredByGlob("src/blog/*.md"), ...api.getFilteredByGlob("src/blog/fr/*.md")].filter((p) => isLive(p) && p.data.lang === "fr").sort(byDate));
+
+  // --- Languages: English lives at /, French under /fr/ ---
+  // A few French posts predate the translation and keep their old address; altUrls.json maps English -> French for those.
+  const altMap = JSON.parse(fs.readFileSync("src/_data/altUrls.json", "utf8"));
+  const altBack = Object.fromEntries(Object.entries(altMap).map(([en, fr]) => [fr, en]));
+  eleventyConfig.addFilter("altUrl", (url, lang) => {
+    if (url === "/404.html") return "";
+    if (lang === "fr") return altBack[url] || (url.startsWith("/fr/") ? url.slice(3) : "");
+    return altMap[url] || "/fr" + url;
+  });
+  const catFr = {
+    "History and Religion": "Histoire et religion", "Wooden Churches": "Églises en bois", "Fortified churches": "Églises fortifiées",
+    "Citadels": "Citadelles", "Stories": "Récits", "Castles": "Châteaux", "Moldova": "Moldavie", "Painted churches": "Églises peintes",
+    "People": "Gens", "Communism": "Communisme", "Hiking": "Randonnée", "Jewish heritage": "Patrimoine juif",
+    "Danube Delta": "Delta du Danube", "Magical Places": "Lieux magiques",
+  };
+  // category labels in the reader's language (the stored values stay English so filters and slugs are shared)
+  eleventyConfig.addFilter("tcat", (cats, lang) => (cats || []).map((c) => (lang === "fr" && catFr[c]) || c));
 
   const slug = (s) => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   eleventyConfig.addFilter("head", (arr, n) => (arr || []).slice(0, n));

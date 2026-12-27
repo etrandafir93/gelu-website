@@ -1,14 +1,15 @@
+{%- set t = ui[lang or 'en'] -%}
 <footer style="background: #2A2724; color: #D8D0C3">
 <div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 48px clamp(20px, 4vw, 48px) 72px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; font-size: 15px">
 <div style="display: flex; flex-direction: column; gap: 8px; max-width: 320px">
 <span style="font-family: 'Fraunces', Georgia, serif; font-size: 22px; font-weight: 600; color: #F7F3EC"><span style="color: #F0A49C">Transylvanian</span> Tours</span>
-<span>Private tours in Romania, planned and guided by Gelu Trandafir.</span>
+<span>{{ t.footerTag }}</span>
 </div>
-<nav aria-label="Footer" style="display: flex; flex-direction: column; gap: 6px">
-<a href="/#tours" style="color: #F7F3EC">Trip ideas</a>
-<a href="/blog/" style="color: #F7F3EC">Notebook</a>
-<a href="/about/" style="color: #F7F3EC">About Gelu</a>
-<a href="/plan-my-trip/" style="color: #F7F3EC">Contact</a>
+<nav aria-label="{{ t.footerLabel }}" style="display: flex; flex-direction: column; gap: 6px">
+<a href="{{ t.prefix }}/#tours" style="color: #F7F3EC">{{ t.tripIdeas }}</a>
+<a href="{{ t.prefix }}/blog/" style="color: #F7F3EC">{{ t.notebook }}</a>
+<a href="{{ t.prefix }}/about/" style="color: #F7F3EC">{{ t.aboutGelu }}</a>
+<a href="{{ t.prefix }}/plan-my-trip/" style="color: #F7F3EC">{{ t.contact }}</a>
 </nav>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <a href="mailto:gelutrandafir@yahoo.com" style="color: #F7F3EC">gelutrandafir@yahoo.com</a>
@@ -16,15 +17,15 @@
 <a href="https://wa.me/40723303310" style="color: #F7F3EC">WhatsApp</a>
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
-<span style="font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #D8D0C3">Follow along</span>
+<span style="font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #D8D0C3">{{ t.followAlong }}</span>
 <a href="{{ site.facebook }}" target="_blank" rel="noopener" style="color: #F7F3EC">Facebook</a>
 <a href="{{ site.instagram }}" target="_blank" rel="noopener" style="color: #F7F3EC">Instagram</a>
 <a href="{{ site.youtube }}" target="_blank" rel="noopener" style="color: #F7F3EC">YouTube</a>
 </div>
 <a href="https://www.tripadvisor.com/Attraction_Review-g294458-d20831637-Reviews-Transylvanian_Tours-Bucharest.html" style="align-self: flex-start; display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; border: 1px solid #5A544D; border-radius: 6px; color: #F7F3EC; text-decoration: none">
 <span style="font-size: 13px; color: #D8D0C3">Tripadvisor</span>
-<span><span role="img" aria-label="5 out of 5 stars" style="color: #F0A49C; letter-spacing: 2px">★★★★★</span> Excellent</span>
-<span style="font-size: 13px; color: #D8D0C3">57 reviews</span>
+<span><span role="img" aria-label="{{ t.taStars }}" style="color: #F0A49C; letter-spacing: 2px">★★★★★</span> {{ t.taExcellent }}</span>
+<span style="font-size: 13px; color: #D8D0C3">{{ t.taReviews }}</span>
 </a>
 </div>
 </footer>

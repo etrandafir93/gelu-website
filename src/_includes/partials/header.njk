@@ -1,39 +1,42 @@
+{%- set t = ui[lang or 'en'] -%}
+{%- set altHref = page.url | altUrl(lang or 'en') -%}
 <header style="border-bottom: 1px solid #E2D9CA; background: #F7F3EC">
 <div style="max-width: 1200px; margin: 0 auto; padding: 14px clamp(20px, 4vw, 48px); display: flex; align-items: center; justify-content: space-between; gap: 24px">
-<a href="/" style="display: flex; align-items: center"><img class="site-logo" src="/assets/img/logo.png" alt="Transylvanian Tours — home" style="display: block; height: 44px; width: 256px"></a>
+<a href="{{ t.home }}" style="display: flex; align-items: center"><img class="site-logo" src="/assets/img/logo.png" alt="{{ t.logoAlt }}" style="display: block; height: 44px; width: 256px"></a>
 
-<div class="social social--head only-wide" aria-label="Find us on">
+<div class="social social--head only-wide" aria-label="{{ t.findUs }}">
 <a class="social__a" href="{{ site.youtube }}" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2C.5 9.1.5 12 .5 12s0 2.9.5 4.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-4.8.5-4.8s0-2.9-.5-4.8zM9.7 15.5v-7l6 3.5z"/></svg></a>
 <a class="social__a" href="{{ site.tripadvisor }}" target="_blank" rel="noopener" aria-label="Tripadvisor"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="14" r="4.2"/><circle cx="17" cy="14" r="4.2"/><circle cx="7" cy="14" r="1.3" fill="currentColor" stroke="none"/><circle cx="17" cy="14" r="1.3" fill="currentColor" stroke="none"/><path d="M1.5 9.5C5 6.5 8.500 5.500 12 5.500s7 1 10.500 4M9 9.500 12 12.500l3-3"/></svg></a>
 <a class="social__a" href="{{ site.facebook }}" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.900 11.900v-8.400H7.100V12h3V9.400c0-3 1.800-4.700 4.500-4.700 1.300 0 2.700.2 2.700.2v3h-1.500c-1.500 0-2 .9-2 1.900V12h3.400l-.5 3.500h-2.900v8.400A12 12 0 0 0 24 12z"/></svg></a>
 <a class="social__a" href="{{ site.instagram }}" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r="1.100" fill="currentColor" stroke="none"/></svg></a>
 </div>
 
-<nav class="only-wide" aria-label="Main" style="display: flex; align-items: center; gap: 28px; font-size: 16px">
-<a href="/#tours" style="color: #2A2724; text-decoration: none">Tours</a>
-<a href="/romania-explained/" style="color: #2A2724; text-decoration: none">Places</a>
-<a href="/blog/" style="color: #2A2724; text-decoration: none">Notebook</a>
-<a href="/guest-stories/" style="color: #2A2724; text-decoration: none">Reviews</a>
-<a href="/about/" style="color: #2A2724; text-decoration: none">About</a>
-<a href="/plan-my-trip/" style="color: #2A2724; text-decoration: none">Contact</a>
+<nav class="only-wide" aria-label="{{ t.navLabel }}" style="display: flex; align-items: center; gap: 28px; font-size: 16px">
+<a href="{{ t.prefix }}/#tours" style="color: #2A2724; text-decoration: none">{{ t.tours }}</a>
+<a href="{{ t.prefix }}/romania-explained/" style="color: #2A2724; text-decoration: none">{{ t.places }}</a>
+<a href="{{ t.prefix }}/blog/" style="color: #2A2724; text-decoration: none">{{ t.notebook }}</a>
+<a href="{{ t.prefix }}/guest-stories/" style="color: #2A2724; text-decoration: none">{{ t.reviews }}</a>
+<a href="{{ t.prefix }}/about/" style="color: #2A2724; text-decoration: none">{{ t.about }}</a>
+<a href="{{ t.prefix }}/plan-my-trip/" style="color: #2A2724; text-decoration: none">{{ t.contact }}</a>
 </nav>
+{% if altHref %}<span class="lang-switch" role="group" aria-label="{{ t.langLabel }}">{% if (lang or 'en') == 'fr' %}<a href="{{ altHref }}" hreflang="en" lang="en" title="English">EN</a><span aria-hidden="true">|</span><span aria-current="true">FR</span>{% else %}<span aria-current="true">EN</span><span aria-hidden="true">|</span><a href="{{ altHref }}" hreflang="fr" lang="fr" title="Français">FR</a>{% endif %}</span>{% endif %}
 
 <div class="only-narrow" style="display: flex; align-items: center; gap: 8px">
-<button aria-expanded="false" aria-controls="mobile-nav" data-action="menu" type="button" aria-label="Open menu" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: #2A2724; color: #F7F3EC; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer">
+<button aria-expanded="false" aria-controls="mobile-nav" data-action="menu" type="button" aria-label="{{ t.openMenu }}" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: #2A2724; color: #F7F3EC; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer">
 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
-Menu</button>
+{{ t.menu }}</button>
 </div>
 
 </div>
 
-<nav hidden id="mobile-nav" class="only-narrow" aria-label="Main" style="display: flex; flex-direction: column; padding: 4px 20px 16px; font-family: 'Fraunces', Georgia, serif; font-size: 22px">
-<a href="/#tours" style="color: #2A2724; text-decoration: none; padding: 10px 0; border-bottom: 1px solid #E2D9CA">Tours</a>
-<a href="/romania-explained/" style="color: #2A2724; text-decoration: none; padding: 10px 0; border-bottom: 1px solid #E2D9CA">Places</a>
-<a href="/blog/" style="color: #2A2724; text-decoration: none; padding: 10px 0; border-bottom: 1px solid #E2D9CA">Notebook</a>
-<a href="/guest-stories/" style="color: #2A2724; text-decoration: none; padding: 10px 0; border-bottom: 1px solid #E2D9CA">Reviews</a>
-<a href="/about/" style="color: #2A2724; text-decoration: none; padding: 10px 0; border-bottom: 1px solid #E2D9CA">About</a>
-<a href="/plan-my-trip/" style="color: #2A2724; text-decoration: none; padding: 10px 0">Contact</a>
-<div class="social social--menu" aria-label="Find us on">
+<nav hidden id="mobile-nav" class="only-narrow" aria-label="{{ t.navLabel }}" style="display: flex; flex-direction: column; padding: 4px 20px 16px; font-family: 'Fraunces', Georgia, serif; font-size: 22px">
+<a href="{{ t.prefix }}/#tours" style="color: #2A2724; text-decoration: none; padding: 10px 0; border-bottom: 1px solid #E2D9CA">{{ t.tours }}</a>
+<a href="{{ t.prefix }}/romania-explained/" style="color: #2A2724; text-decoration: none; padding: 10px 0; border-bottom: 1px solid #E2D9CA">{{ t.places }}</a>
+<a href="{{ t.prefix }}/blog/" style="color: #2A2724; text-decoration: none; padding: 10px 0; border-bottom: 1px solid #E2D9CA">{{ t.notebook }}</a>
+<a href="{{ t.prefix }}/guest-stories/" style="color: #2A2724; text-decoration: none; padding: 10px 0; border-bottom: 1px solid #E2D9CA">{{ t.reviews }}</a>
+<a href="{{ t.prefix }}/about/" style="color: #2A2724; text-decoration: none; padding: 10px 0; border-bottom: 1px solid #E2D9CA">{{ t.about }}</a>
+<a href="{{ t.prefix }}/plan-my-trip/" style="color: #2A2724; text-decoration: none; padding: 10px 0">{{ t.contact }}</a>
+<div class="social social--menu" aria-label="{{ t.findUs }}">
 <a class="social__a" href="{{ site.youtube }}" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2C.5 9.1.5 12 .5 12s0 2.9.5 4.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-4.8.5-4.8s0-2.9-.5-4.8zM9.7 15.5v-7l6 3.5z"/></svg></a>
 <a class="social__a" href="{{ site.tripadvisor }}" target="_blank" rel="noopener" aria-label="Tripadvisor"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="14" r="4.2"/><circle cx="17" cy="14" r="4.2"/><circle cx="7" cy="14" r="1.3" fill="currentColor" stroke="none"/><circle cx="17" cy="14" r="1.3" fill="currentColor" stroke="none"/><path d="M1.5 9.5C5 6.5 8.500 5.500 12 5.500s7 1 10.500 4M9 9.500 12 12.500l3-3"/></svg></a>
 <a class="social__a" href="{{ site.facebook }}" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.900 11.900v-8.400H7.100V12h3V9.400c0-3 1.800-4.700 4.500-4.700 1.300 0 2.700.2 2.700.2v3h-1.500c-1.500 0-2 .9-2 1.900V12h3.400l-.5 3.500h-2.900v8.400A12 12 0 0 0 24 12z"/></svg></a>

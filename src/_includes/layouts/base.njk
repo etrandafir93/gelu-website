@@ -3,12 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{%- set altHref = page.url | altUrl(lang or 'en') -%}
 <title>{{ title }}</title>
 <meta name="description" content="{{ description }}">
 {# While the old WordPress site is still live, search engines should treat it as the original.
    oldPath is the matching address there; pages without one get no canonical. #}
 {% if oldPath %}<link rel="canonical" href="{{ site.url }}{{ oldPath }}">{% endif %}
-<meta property="og:type" content="{{ ogType or 'website' }}">
+{% if altHref %}{% set enHref = altHref if lang == 'fr' else page.url %}{% set frHref = page.url if lang == 'fr' else altHref %}<link rel="alternate" hreflang="en" href="{{ site.url }}{{ enHref }}">
+<link rel="alternate" hreflang="fr" href="{{ site.url }}{{ frHref }}">
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ enHref }}">
+{% endif %}{% if lang == 'fr' and not oldPath %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:locale" content="fr_FR">
+{% endif %}<meta property="og:type" content="{{ ogType or 'website' }}">
 <meta property="og:title" content="{{ title }}">
 <meta property="og:description" content="{{ description }}">
 {% if oldPath %}<meta property="og:url" content="{{ site.url }}{{ oldPath }}">{% endif %}

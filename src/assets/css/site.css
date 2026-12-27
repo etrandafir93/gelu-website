@@ -215,3 +215,9 @@ a[data-lightbox] { cursor: zoom-in; }
 .hs__btn[hidden] { display: none; }
 .hs__btn svg { width: 20px; height: 20px; }
 @media (max-width: 700px) { .hs__btn { display: none; } }
+
+/* Language switcher (EN | FR) in the header */
+.lang-switch { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; color: #6B645C; white-space: nowrap; }
+.lang-switch [aria-current] { color: #2A2724; }
+.lang-switch a { color: #B01E14; text-decoration: none; padding: 6px 2px; }
+.lang-switch a:hover { text-decoration: underline; text-underline-offset: 3px; }

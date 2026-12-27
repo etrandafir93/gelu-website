@@ -1,26 +1,30 @@
+{%- set t = ui[lang or 'en'] -%}
+{%- set M = mapFr if lang == 'fr' else map -%}
+{%- set V = videosFr if lang == 'fr' else videos -%}
+{%- set posts = collections.postsFr if lang == 'fr' else collections.postsEn -%}
 <section style="max-width: 1200px; width: 100%; box-sizing: border-box; margin: 0 auto; padding-left: clamp(20px, 4vw, 48px); padding-right: clamp(20px, 4vw, 48px); padding-bottom: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 18px" data-map data-base="{{ '/' | url }}">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
 <div style="flex: 999 1 620px; min-width: 0; background: #FFFDF8; border: 1px solid #E2D9CA; border-radius: 8px; padding: clamp(8px, 2vw, 24px)">
 <div class="map-frame" data-map-frame>
-<button type="button" class="map-back" data-map-back hidden>&larr; All of Romania</button>
+<button type="button" class="map-back" data-map-back hidden>{{ t.mapAll }}</button>
 {% include "partials/map-svg.njk" %}
 </div>
 <div class="map-legend">
-<span>Tap a region to see its stories and videos</span>
+<span>{{ t.mapLegend }}</span>
 </div>
 </div>
 <aside aria-live="polite" style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <div data-map-intro class="map-intro">
-<img src="/assets/img/gelu-hat.jpg" alt="Gelu Trandafir smiling under a wide-brimmed hiking hat" style="width: 72px; height: 72px; border-radius: 999px; object-fit: cover; display: block">
-<p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-size: 22px; line-height: 1.3">Seven regions, one country. Every one has its own stories, people and places I love.</p>
-<p style="margin: 0; color: #4A443E; font-size: 16px">Pick a region to see what we do there, the stories I've written, and the short videos I filmed.</p>
+<img src="/assets/img/gelu-hat.jpg" alt="{{ t.mapHatAlt }}" style="width: 72px; height: 72px; border-radius: 999px; object-fit: cover; display: block">
+<p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-size: 22px; line-height: 1.3">{{ t.mapIntro1 }}</p>
+<p style="margin: 0; color: #4A443E; font-size: 16px">{{ t.mapIntro2 }}</p>
 
 </div>
 <article data-map-card class="map-card" hidden></article>
 </aside>
 </div>
 <div class="mp" data-map-panel hidden></div>
-<script type="application/json" id="map-posts">{{ collections.postsEn | postIndex | dump | safe }}</script>
-<script type="application/json" id="map-data">{{ map | dump | safe }}</script>
-<script type="application/json" id="map-videos">{{ videos.items | dump | safe }}</script>
+<script type="application/json" id="map-posts">{{ posts | postIndex | dump | safe }}</script>
+<script type="application/json" id="map-data">{{ M | dump | safe }}</script>
+<script type="application/json" id="map-videos">{{ V.items | dump | safe }}</script>
 </section>

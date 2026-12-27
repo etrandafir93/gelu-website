@@ -3,6 +3,19 @@
   "use strict";
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+  // Interface strings for the two languages (the page's <html lang> picks one).
+  const FR = document.documentElement.lang === "fr";
+  const L = FR ? {
+    less: "Voir moins", more: "Lire la suite", newestIn: "Dernier récit : ", newest: "Dernier récit", play: "Lire la vidéo : ",
+    place: "lieu", places: "lieux", story: "histoire", stories: "histoires", video: "vidéo", videos: "vidéos", soon: "Histoires et vidéos bientôt",
+    plan: "Organiser un voyage ici", all: "Tout : ", watch: "Vidéos", storiesH: "Histoires", showAll1: "Voir les ", showAll2: " histoires", showFewer: "Voir moins",
+    none: "Rien d'ici pour le moment.", headStories: "Histoires et vidéos : ", pick: "Choisir un lieu", planUrl: "/fr/plan-my-trip/", lbLabel: "Visionneuse de documents", lbClose: "Fermer"
+  } : {
+    less: "Show less", more: "Read more", newestIn: "Newest in ", newest: "Newest story", play: "Play video: ",
+    place: "place", places: "places", story: "story", stories: "stories", video: "video", videos: "videos", soon: "Stories and videos coming soon",
+    plan: "Plan a trip here", all: "All ", watch: "Watch", storiesH: "Stories", showAll1: "Show all ", showAll2: " stories", showFewer: "Show fewer",
+    none: "Nothing from here yet.", headStories: "Stories and videos from ", pick: "Pick a place", planUrl: "/plan-my-trip/", lbLabel: "Document viewer", lbClose: "Close"
+  };
 
   // --- Mobile menu -------------------------------------------------------
   $$('[data-action="menu"]').forEach((btn) => {
@@ -23,7 +36,7 @@
       const open = target.hasAttribute("hidden");
       target.toggleAttribute("hidden", !open);
       btn.setAttribute("aria-expanded", String(open));
-      btn.textContent = open ? "Show less" : "Read more";
+      btn.textContent = open ? L.less : L.more;
     });
   });
 
@@ -56,7 +69,7 @@
         top.hidden = false;
         const names = chips.filter((c) => keys.includes(c.dataset.filter) && c.dataset.filter !== "all").map((c) => c.textContent);
         const label = $("[data-feat-label]", top);
-        if (label) label.textContent = names.length ? "Newest in " + names.join(" · ") : "Newest story";
+        if (label) label.textContent = names.length ? L.newestIn + names.join(" · ") : L.newest;
       }
       let shown = 0;
       items.forEach((item) => {
@@ -94,7 +107,7 @@
     frame._thumb = btn;
     const ifr = document.createElement("iframe");
     ifr.src = "https://www.youtube-nocookie.com/embed/" + btn.dataset.yt + "?autoplay=1&rel=0&playsinline=1";
-    ifr.title = btn.getAttribute("aria-label").replace(/^Play video: /, "");
+    ifr.title = btn.getAttribute("aria-label").replace(L.play, "");
     ifr.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     ifr.allowFullscreen = true;
     frame.appendChild(ifr);
@@ -172,7 +185,7 @@
       return '<a class="scard' + (img ? "" : " scard--plain") + '" href="' + esc(url(l.href)) + '">' + img + '<span class="scard__t">' + esc(post.t || l.label) + "</span></a>";
     };
     const clipCard = (v) =>
-      '<article class="vcard"><button type="button" class="vcard__play" data-yt="' + esc(v.id) + '" aria-label="Play video: ' + esc(v.title) + '"><img src="https://i.ytimg.com/vi/' + esc(v.id) + '/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="vcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></button><p class="vcard__title">' + esc(v.title) + "</p></article>";
+      '<article class="vcard"><button type="button" class="vcard__play" data-yt="' + esc(v.id) + '" aria-label="' + esc(L.play + v.title) + '"><img src="https://i.ytimg.com/vi/' + esc(v.id) + '/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="vcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></button><p class="vcard__title">' + esc(v.title) + "</p></article>";
 
     function render() {
       const r = region && byId[region];
@@ -194,25 +207,25 @@
       const photo = r.img ? { img: r.img, alt: r.alt } : rep;
       const img = photo && photo.img ? '<img src="' + esc(url(photo.img)) + '" alt="' + esc(photo.alt) + '">' : "";
       const n = (k, one, many) => (k ? k + " " + (k === 1 ? one : many) : "");
-      const counts = [n(r.places.length, "place", "places"), n(r.stories.length, "story", "stories"), n(r.videos.length, "video", "videos")].filter(Boolean).join(" · ") || "Stories and videos coming soon";
-      card.innerHTML = img + '<div class="map-card__body"><span class="map-card__kind">' + esc(counts) + "</span><h2>" + esc(r.name) + "</h2><p>" + esc(r.text) + '</p><a class="map-card__cta" href="' + esc(url("/plan-my-trip/")) + '">Plan a trip here</a></div>';
+      const counts = [n(r.places.length, L.place, L.places), n(r.stories.length, L.story, L.stories), n(r.videos.length, L.video, L.videos)].filter(Boolean).join(" · ") || L.soon;
+      card.innerHTML = img + '<div class="map-card__body"><span class="map-card__kind">' + esc(counts) + "</span><h2>" + esc(r.name) + "</h2><p>" + esc(r.text) + '</p><a class="map-card__cta" href="' + esc(url(L.planUrl)) + '">' + L.plan + '</a></div>';
 
       // content underneath: everything in the region, or just the selected place
       const city = spot && cityById[spot];
       const stories = city ? storiesOf(city) : r.stories;
       const clips = city ? clipsOf(city) : r.videos;
       const label = city ? city.name : r.name;
-      const chips = '<button type="button" class="chip" data-spot="" aria-pressed="' + String(!spot) + '">All ' + esc(r.name) + "</button>" +
+      const chips = '<button type="button" class="chip" data-spot="" aria-pressed="' + String(!spot) + '">' + esc(L.all + r.name) + "</button>" +
         r.spots.map((c) => '<button type="button" class="chip" data-spot="' + esc(c.id) + '" aria-pressed="' + String(c.id === spot) + '">' + esc(c.name) + "</button>").join("");
-      const vids = clips.length ? '<div class="mp__block"><h3>Watch <span>' + clips.length + '</span></h3><div class="vstrip hscroll">' + clips.map(clipCard).join("") + "</div></div>" : "";
+      const vids = clips.length ? '<div class="mp__block"><h3>' + L.watch + ' <span>' + clips.length + '</span></h3><div class="vstrip hscroll">' + clips.map(clipCard).join("") + "</div></div>" : "";
       const LIM = 6;
       const sto = stories.length
-        ? '<div class="mp__block"><h3>Stories <span>' + stories.length + '</span></h3><div class="sgrid">' + stories.map((l, i) => storyCard(l).replace("<a ", "<a " + (i >= LIM ? 'data-extra hidden ' : ""))).join("") + "</div>" +
-          (stories.length > LIM ? '<button type="button" class="mp__more" data-more aria-expanded="false">Show all ' + stories.length + " stories</button>" : "") + "</div>"
+        ? '<div class="mp__block"><h3>' + L.storiesH + ' <span>' + stories.length + '</span></h3><div class="sgrid">' + stories.map((l, i) => storyCard(l).replace("<a ", "<a " + (i >= LIM ? 'data-extra hidden ' : ""))).join("") + "</div>" +
+          (stories.length > LIM ? '<button type="button" class="mp__more" data-more aria-expanded="false">' + L.showAll1 + stories.length + L.showAll2 + "</button>" : "") + "</div>"
         : "";
-      const none = !vids && !sto ? '<p class="mp__empty">Nothing from here yet.</p>' : "";
+      const none = !vids && !sto ? '<p class="mp__empty">' + L.none + '</p>' : "";
       const introHtml = r.intro && !spot ? '<div class="mp__intro"><p class="mp__lead">' + esc(r.intro[0]) + "</p>" + r.intro.slice(1).map((t) => "<p>" + esc(t) + "</p>").join("") + "</div>" : "";
-      panel.innerHTML = introHtml + '<div class="mp__head"><h2>Stories and videos from ' + esc(label) + '</h2><div class="mp__chips" role="group" aria-label="Pick a place">' + chips + "</div></div>" + vids + sto + none;
+      panel.innerHTML = introHtml + '<div class="mp__head"><h2>' + esc(L.headStories + label) + '</h2><div class="mp__chips" role="group" aria-label="' + L.pick + '">' + chips + "</div></div>" + vids + sto + none;
     }
 
     function selectRegion(id, pin) {
@@ -258,7 +271,7 @@
         const open = more.getAttribute("aria-expanded") !== "true";
         $$("[data-extra]", panel).forEach((a) => a.toggleAttribute("hidden", !open));
         more.setAttribute("aria-expanded", String(open));
-        more.textContent = open ? "Show fewer" : "Show all " + $$(".scard", panel).length + " stories";
+        more.textContent = open ? L.showFewer : L.showAll1 + $$(".scard", panel).length + L.showAll2;
       }
     });
     setVB(FULL.slice());
@@ -275,8 +288,8 @@
   box.hidden = true;
   box.setAttribute("role", "dialog");
   box.setAttribute("aria-modal", "true");
-  box.setAttribute("aria-label", "Document viewer");
-  box.innerHTML = '<button type="button" class="lightbox__close" aria-label="Close">&times;</button><img alt="">';
+  box.setAttribute("aria-label", document.documentElement.lang === "fr" ? "Visionneuse de documents" : "Document viewer");
+  box.innerHTML = '<button type="button" class="lightbox__close" aria-label="' + (document.documentElement.lang === "fr" ? "Fermer" : "Close") + '">&times;</button><img alt="">';
   document.body.appendChild(box);
   var img = box.querySelector("img");
   var closeBtn = box.querySelector("button");
