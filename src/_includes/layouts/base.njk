@@ -26,6 +26,15 @@
 <meta name="twitter:image" content="{{ site.url }}{{ shareImage }}">
 {% if noindex %}<meta name="robots" content="noindex, follow">{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">{% endif %}
 {% schemaLd %}
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied', analytics_storage:'denied', wait_for_update: 500});
+try { if (localStorage.getItem('tt-cookies') === 'granted') gtag('consent', 'update', {analytics_storage:'granted'}); } catch (e) {}
+</script>
+<!-- Google tag (Google Analytics) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-ML22J895"></script>
+<script>dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});</script>
 <link rel="icon" href="/assets/img/favicon.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">

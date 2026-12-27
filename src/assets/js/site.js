@@ -43,13 +43,16 @@
   // --- Cookie notice (remembered per browser) ---------------------------
   const bar = document.getElementById("cookie-bar");
   if (bar) {
-    let dismissed = false;
-    try { dismissed = localStorage.getItem("tt-cookies-ok") === "1"; } catch (e) {}
-    if (!dismissed) bar.removeAttribute("hidden");
-    $$('[data-action="cookie"]', bar).forEach((btn) => btn.addEventListener("click", () => {
+    let decided = false;
+    try { decided = !!localStorage.getItem("tt-cookies"); } catch (e) {}
+    if (!decided) bar.removeAttribute("hidden");
+    const choose = (granted) => {
       bar.setAttribute("hidden", "");
-      try { localStorage.setItem("tt-cookies-ok", "1"); } catch (e) {}
-    }));
+      try { localStorage.setItem("tt-cookies", granted ? "granted" : "denied"); } catch (e) {}
+      if (typeof gtag === "function") gtag("consent", "update", { analytics_storage: granted ? "granted" : "denied" });
+    };
+    $$('[data-action="cookie-accept"]', bar).forEach((b) => b.addEventListener("click", () => choose(true)));
+    $$('[data-action="cookie-decline"]', bar).forEach((b) => b.addEventListener("click", () => choose(false)));
   }
 
   // --- Filter chips (guest stories, blog) --------------------------------

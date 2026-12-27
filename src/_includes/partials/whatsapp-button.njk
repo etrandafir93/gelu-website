@@ -15,7 +15,7 @@
   // Sit above the sticky cookie notice while it is showing.
   var c = document.getElementById("cookie-bar");
   function lift() { a.style.bottom = (c && !c.hidden ? c.offsetHeight + 16 : 18) + "px"; }
-  lift(); window.addEventListener("resize", lift);
-  document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("[data-action=cookie]")) setTimeout(lift, 0); });
+  lift(); window.addEventListener("resize", lift); window.addEventListener("load", lift); document.addEventListener("DOMContentLoaded", lift);
+  document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("[data-action^=cookie]")) setTimeout(lift, 0); });
 })();
 </script>

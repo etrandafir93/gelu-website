@@ -2,6 +2,6 @@
 <div hidden id="cookie-bar" role="region" aria-label="{{ t.cookieLabel }}" style="position: sticky; bottom: 0; z-index: 5; background: #F7F3EC; border-top: 1px solid #D8CEBD; font-size: 14px">
 <div style="max-width: 1200px; margin: 0 auto; padding: 6px clamp(20px, 4vw, 48px); display: flex; align-items: center; justify-content: space-between; gap: 12px">
 <span>{{ t.cookieText }} <a href="#cookies" style="color: #2A2724">{{ t.cookieDetails }}</a></span>
-<button data-action="cookie" type="button" style="flex: 0 0 auto; min-height: 36px; padding: 0 14px; border: 1px solid #2A2724; border-radius: 999px; background: transparent; color: #2A2724; font: inherit; font-weight: 600; cursor: pointer">OK</button>
+<span style="display:flex;gap:8px;flex:0 0 auto"><button data-action="cookie-decline" type="button" style="flex: 0 0 auto; min-height: 36px; padding: 0 14px; border: 1px solid #2A2724; border-radius: 999px; background: transparent; color: #2A2724; font: inherit; font-weight: 600; cursor: pointer">{{ t.cookieDecline }}</button><button data-action="cookie-accept" type="button" style="flex: 0 0 auto; min-height: 36px; padding: 0 14px; border: 1px solid #2A2724; border-radius: 999px; background: #2A2724; color: #F7F3EC; font: inherit; font-weight: 600; cursor: pointer">{{ t.cookieAccept }}</button></span>
 </div>
 </div>
