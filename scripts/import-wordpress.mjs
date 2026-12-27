@@ -12,11 +12,12 @@ import TurndownService from "turndown";
 import domino from "@mixmark-io/domino";
 
 const SITE = process.env.WP_SITE || "https://transylvaniantours.com";
-const OUT = "src/blog";
+const OUT = process.env.OUT_DIR || "src/blog";
 const IMG_DIR = "src/assets/img/blog";
 const args = new Set(process.argv.slice(2));
 const DOWNLOAD = args.has("--download-images");
 const FORCE = args.has("--force");
+const ONLY = process.argv.find((a) => a.startsWith("--only="))?.slice(7);
 
 const api = async (p) => {
   const res = await fetch(`${SITE}/wp-json/wp/v2/${p}`);
@@ -65,7 +66,7 @@ async function saveImage(url, slug, i) {
 
 // Many posts were made with the old theme's page builder, so the API returns them
 // empty. For those, read the text, photos and videos from the public page instead.
-const BUILDER_BLOCKS = /\bcolumn_(column|image|image_gallery|video|flat_box|feature_box|photo_box)\b/;
+const BUILDER_BLOCKS = /\bcolumn_(column|image|image_gallery|video|flat_box|feature_box|photo_box|promo_box)\b/;
 
 async function fromBuilder(url) {
   const res = await fetch(url);
@@ -104,6 +105,7 @@ async function main() {
 
   const redirects = [];
   for (const p of posts) {
+    if (ONLY && p.slug !== ONLY) continue;
     const file = path.join(OUT, `${p.slug}.md`);
     redirects.push(`/${p.slug}/  /blog/${p.slug}/  301`);
     if (!FORCE) { try { await fs.access(file); console.log(`skip  ${p.slug} (exists)`); continue; } catch {} }
@@ -114,7 +116,8 @@ async function main() {
     }
     image = await saveImage(image, p.slug, 0);
 
-    const html = td.turndown(p.content.rendered).trim() ? p.content.rendered : await fromBuilder(p.link);
+    // The API often returns only an intro for page-builder posts, so always append the builder content too.
+    const html = p.content.rendered + "\n" + (await fromBuilder(p.link));
     let md = td.turndown(html)
       .replace(/^.*(Posted on Tripadvisor|Verified by Trustindex|Based on \d+ reviews).*$/gim, "")
       .replace(/\n{3,}/g, "\n\n").trim();
@@ -141,7 +144,7 @@ async function main() {
     await fs.writeFile(file, fm + md + "\n");
     console.log(`wrote ${p.slug}`);
   }
-  await fs.writeFile("src/_redirects", redirects.join("\n") + "\n");
+  if (!ONLY) await fs.writeFile("src/_redirects", redirects.join("\n") + "\n");
   console.log("Wrote src/_redirects. Review the new posts, then commit.");
 }
 main().catch((e) => { console.error(e); process.exit(1); });
