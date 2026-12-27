@@ -173,3 +173,9 @@ a { color: #2A2724; } a:hover { color: #B01E14; }
 .ro-outline { stroke-width: calc(2.6px / var(--z)); }
 .nbr text { font-family: 'Source Sans 3', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: .22em; fill: #7C705C; paint-order: stroke; stroke: #F1EBDD; stroke-width: 4px; stroke-linejoin: round; pointer-events: none; transition: opacity .3s; }
 .is-zoomed .nbr text { opacity: 0; }
+.social { display: flex; align-items: center; gap: 4px; padding-left: 24px; border-left: 1px solid #E2D9CA; }
+.social__a { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; color: #6B635A; transition: color .15s, background .15s; }
+.social__a:hover, .social__a:focus-visible { color: #B01E14; background: #F0E8DA; }
+.social--menu { border-left: 0; padding: 14px 0 0; gap: 10px; }
+.social--menu .social__a { width: 44px; height: 44px; background: #EFE8DC; }
+.social--head { border-left: 0; padding-left: 0; gap: 10px; }
