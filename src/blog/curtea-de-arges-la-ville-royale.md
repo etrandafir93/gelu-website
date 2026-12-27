@@ -6,6 +6,7 @@ image: "/assets/img/blog/curtea-de-arges-la-ville-royale.jpg"
 imageAlt: "curtea de arges episcopal church romania (1)"
 excerpt: "Curtea de Arges est une ancienne capitale de la Principauté de Valachie, l’une des villes historiques les plus charmantes et les plus remarquables de Roumanie"
 wordpressId: 7278
+lang: fr
 ---
 À 150 kilomètres au nord-est de Bucarest, Curtea de Arges est une ancienne capitale de la Principauté de Valachie au XIVe siècle, l'une des villes historiques les plus charmantes et les plus remarquables de Roumanie et [la porte d'entrée de la spectaculaire route de haute altitude Transfagasaran](/blog/transfagarasan/).
 
