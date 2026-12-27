@@ -25,6 +25,6 @@ Vlad was born in the yellow house next to the famous Clock Tower of Sighisoara, 
 
 ## Read more
 
-- [Come and check out Transylvania’s amazing culture, history and hiking trails](/blog/hiking-transylvania-rimetea-sighisoara-biertan/)
-- [Rimetea village, a stunning white-green wonder of Transylvania!](/blog/rimetea-village-transylvania/)
+- [Come and check out Transylvania’s amazing culture, history and hiking trails](/hiking-transylvania-rimetea-sighisoara-biertan/)
+- [Rimetea village, a stunning white-green wonder of Transylvania!](/rimetea-village-transylvania/)
 - [Our tours, YOUR DESTINATIONS](/#tours)

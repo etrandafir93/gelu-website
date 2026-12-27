@@ -7,7 +7,7 @@ imageAlt: "chamois_Bucegi_Romania_Carpathian_1"
 excerpt: "With an open fracture, the Carpathian chamois had no chance to survive more than two days in that area packed with ours, rescuers feared."
 wordpressId: 5691
 ---
-Romanian hikers at [Malaiesti chalet](http://www.malaiesti.ro/malaiesti-hut-in-bucegi-mountains/) noticed an injured chamois on the northern slopes of [Bucegi massif](/blog/bucegi-mountains/) – Carpathian mountains. They called the mountain rescuers from Rasnov.
+Romanian hikers at [Malaiesti chalet](http://www.malaiesti.ro/malaiesti-hut-in-bucegi-mountains/) noticed an injured chamois on the northern slopes of [Bucegi massif](/bucegi-mountains/) – Carpathian mountains. They called the mountain rescuers from Rasnov.
 
 Ioan and [Vlad Adamuta](https://www.facebook.com/vlad.adamuta), father and son, came to rescue and saved the poor chamois with a broken leg. She had an open fracture and no chances to survive with it more than two days in that area packed with ours, Ioan Adamuta feared.
 
@@ -21,4 +21,4 @@ Two days of close encounters with friendly chamois living this spectacular, narr
 
 ## Read more
 
-- [The Curious Chamois of Piatra Craiului](/blog/chamois-romania-piatra-craiului/)
+- [The Curious Chamois of Piatra Craiului](/chamois-romania-piatra-craiului/)

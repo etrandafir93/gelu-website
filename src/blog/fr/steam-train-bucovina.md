@@ -29,7 +29,7 @@ Le court itinéraire fait 5 km. Tiré par une petite locomotive électrique, le 
 
 ![moldovita-monastery-bucovina-unesco-painted-churches-romania](/assets/img/blog/steam-train-bucovina-2.jpg)
 
-La belle église du couvent orthodoxe de Moldovița, bâtie en 1532, est l’une des huit églises peintes roumaines inscrites au patrimoine mondial de l’UNESCO : le célèbre monastère de Moldovița, dont l’église peinte est [un site du patrimoine mondial de l’UNESCO](/fr/blog/semantron-moldovita/).
+La belle église du couvent orthodoxe de Moldovița, bâtie en 1532, est l’une des huit églises peintes roumaines inscrites au patrimoine mondial de l’UNESCO : le célèbre monastère de Moldovița, dont l’église peinte est [un site du patrimoine mondial de l’UNESCO](/fr/semantron-moldovita/).
 
 ![steam train bucovina moldovita](/assets/img/blog/steam-train-bucovina-3.jpg)
 
@@ -37,10 +37,10 @@ La belle église du couvent orthodoxe de Moldovița, bâtie en 1532, est l’une
 
 ## À lire aussi
 
-- [Un appel à la prière vibrant, porté par le simandre de Moldovița !](/fr/blog/semantron-moldovita/)
-- [Sucevița est classée à l’UNESCO pour ses étonnantes peintures murales](/fr/blog/sucevita-unesco-masterpiece-mural-painting/)
-- [Voroneț, témoin médiéval de piété et de gloire](/fr/blog/voronet/)
-- [VIDÉO. L’éclatante victoire d’Étienne le Grand sur les Ottomans à Vaslui, en 1475](/fr/blog/stephen-the-great-battle-of-vaslui/)
-- [Un cimetière juif de Bucovine raconte l’histoire du « médecin des pauvres », Isak Lehrer](/fr/blog/jewish-cemetery-bucovina-doctor-of-the-poor/)
-- [Iași, un excellent point de départ ou d’arrivée !](/fr/blog/why-not-choose-iasi-to-start-or-end-your-tour-with-us/)
+- [Un appel à la prière vibrant, porté par le simandre de Moldovița !](/fr/semantron-moldovita/)
+- [Sucevița est classée à l’UNESCO pour ses étonnantes peintures murales](/fr/sucevita-unesco-masterpiece-mural-painting/)
+- [Voroneț, témoin médiéval de piété et de gloire](/fr/voronet/)
+- [VIDÉO. L’éclatante victoire d’Étienne le Grand sur les Ottomans à Vaslui, en 1475](/fr/stephen-the-great-battle-of-vaslui/)
+- [Un cimetière juif de Bucovine raconte l’histoire du « médecin des pauvres », Isak Lehrer](/fr/jewish-cemetery-bucovina-doctor-of-the-poor/)
+- [Iași, un excellent point de départ ou d’arrivée !](/fr/why-not-choose-iasi-to-start-or-end-your-tour-with-us/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)

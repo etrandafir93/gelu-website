@@ -9,7 +9,7 @@ wordpressId: 3278
 ---
 If the weather is fine… why not trying ”the best road in the world”?
 
-During summer days, if the weather is fine, the spectacular Transfagarasan mountain road will lead us from Bucharest and [the Royal Town of Curtea de Arges](/blog/the-royal-town-curtea-de-arges/) to the famous 12th century [Transylvanian burgs](/blog/citadels-of-transylvania/) [Sibiu](/blog/sibiu/) and [Sighisoara](/blog/sighisoara/), and to [the network of Saxon villages](/blog/the-saxon-transylvania/).
+During summer days, if the weather is fine, the spectacular Transfagarasan mountain road will lead us from Bucharest and [the Royal Town of Curtea de Arges](/the-royal-town-curtea-de-arges/) to the famous 12th century [Transylvanian burgs](/citadels-of-transylvania/) [Sibiu](/sibiu/) and [Sighisoara](/sighisoara/), and to [the network of Saxon villages](/the-saxon-transylvania/).
 
 Crossing the ”Alps of Transylvania” as the Fagaras mountains are sometimes called (the highest peak is 2,544 m), this scenic mountain road climbs up to 2,042 m (6,699 ft) near Balea Lake.
 
@@ -19,12 +19,12 @@ Fearing reprisals from his USSR comrades, the Communist dictator planned new, ra
 
 On the map: [Bucharest – Curtea de Arges (royal necropole) – Transfagarasan mountain road up to Balea Lake – Sibiu](https://shorturl.at/FBfgF), about 5h30mins total drive, 320km, motorway between Buchares and Curtea de Arges. A great first day for our tours starting from Bucharest!
 
-## Read also: [• The Royal Town – Curtea de Arges](/blog/the-royal-town-curtea-de-arges/)
+## Read also: [• The Royal Town – Curtea de Arges](/the-royal-town-curtea-de-arges/)
 
 In 2009, Jeremy Clarkson of British TV show Top Gear experienced this road calling it ”the best road in the world”.
 
-_[• On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA –](/tours/transfagarasan-transylvania-4-days/)_ _[4 days](/tours/transfagarasan-transylvania-4-days/)_ _[(3 overnights), from](/tours/transfagarasan-transylvania-4-days/)_ _[EUR 420](/tours/transfagarasan-transylvania-4-days/)_
+_[• On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA –](/offer-transfagarasan-to-transylvania-4-days/)_ _[4 days](/offer-transfagarasan-to-transylvania-4-days/)_ _[(3 overnights), from](/offer-transfagarasan-to-transylvania-4-days/)_ _[EUR 420](/offer-transfagarasan-to-transylvania-4-days/)_
 
 ## Read more
 
-- [• Sibiu (Hermanstadt)](/blog/sibiu/)
+- [• Sibiu (Hermanstadt)](/sibiu/)

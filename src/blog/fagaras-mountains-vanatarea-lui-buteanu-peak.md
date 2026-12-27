@@ -21,5 +21,5 @@ Close to the Transfăgărășan mountain road, at 1h30'-2h from Bâlea Lake and 
 
 ## Read more
 
-- [Transfagarasan. Crossing “The Alps of Transylvania”](/blog/transfagarasan/)
-- [4-DAY PRIVATE TOUR: On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/tours/transfagarasan-transylvania-4-days/)
+- [Transfagarasan. Crossing “The Alps of Transylvania”](/transfagarasan/)
+- [4-DAY PRIVATE TOUR: On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/offer-transfagarasan-to-transylvania-4-days/)

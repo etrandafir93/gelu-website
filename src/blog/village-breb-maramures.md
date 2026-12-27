@@ -87,8 +87,8 @@ Il suffit de me laisser un MESSAGE à... gelutrandafir at yahoo.com ou contactez
 ## Read more
 
 - [Our tours, yours destinations](/#tours)
-- [RURAL MARAMUREȘ and the SAXON HEARTLAND of Transylvania - 7-day tour](/tours/maramures-saxon-heartland-7-days/)
-- [ONE WEEK full of TRANSYLVANIA - 6-day tour](/tours/one-week-full-of-transylvania-6-days/)
-- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA - 4-day tour](/tours/transfagarasan-transylvania-4-days/)
-- [CITADELS of TRANSYLVANIA - 3-day city break](/tours/citadels-of-transylvania-3-days/)
-- [The beautiful faces of Maramureș: Ileana, the hard working lady of Sârbi village](/blog/faces-maramures/)
+- [RURAL MARAMUREȘ and the SAXON HEARTLAND of Transylvania - 7-day tour](/offer-maramures-transylvania-7-days/)
+- [ONE WEEK full of TRANSYLVANIA - 6-day tour](/offer-one-week-transylvania-6-days/)
+- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA - 4-day tour](/offer-transfagarasan-to-transylvania-4-days/)
+- [CITADELS of TRANSYLVANIA - 3-day city break](/offer-citadels/)
+- [The beautiful faces of Maramureș: Ileana, the hard working lady of Sârbi village](/faces-maramures/)

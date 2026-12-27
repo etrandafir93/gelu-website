@@ -15,13 +15,13 @@ The impressive Gothic Black Church, the fortress and its towers, many narrow med
 
 ## Day trips from Brasov
 
-\- [Bran (Dracula) Castle](/blog/bran/), [Libearty Bear Sanctuary](https://millionsoffriends.org/en/), the mountain villages of Peștera, Șirnea, and Fundata on [the magnificent alpine plateau above the Bran Pass](https://youtu.be/D-6ifSP7rYg)
+\- [Bran (Dracula) Castle](/bran/), [Libearty Bear Sanctuary](https://millionsoffriends.org/en/), the mountain villages of Peștera, Șirnea, and Fundata on [the magnificent alpine plateau above the Bran Pass](https://youtu.be/D-6ifSP7rYg)
 
-\- The Saxon [village of Viscri](/blog/viscri/), beloved by [King Charles who once stood up to comrade Ceausescu](/blog/prince-charles-ceausescu-villages-systematisation/) to defend the Romanian vilages, and the Saxon [fortress of Prejmer](/blog/prejmer-teutonic/).
+\- The Saxon [village of Viscri](/viscri/), beloved by [King Charles who once stood up to comrade Ceausescu](/prince-charles-ceausescu-villages-systematisation/) to defend the Romanian vilages, and the Saxon [fortress of Prejmer](/prejmer-teutonic/).
 
-\- [Peles Castle](/blog/peles-castle/) and the [Bucegi Plateau](/blog/bucegi-mountains/), where one can go hiking
+\- [Peles Castle](/peles-castle/) and the [Bucegi Plateau](/bucegi-mountains/), where one can go hiking
 
-\- Hikes in the [Piatra Craiului Mountains](/blog/chamois-romania-piatra-craiului/) or the [Bucegi Mountains](/blog/bucegi-mountains/)
+\- Hikes in the [Piatra Craiului Mountains](/chamois-romania-piatra-craiului/) or the [Bucegi Mountains](/bucegi-mountains/)
 
 \- A short climb to the peak of Tampa (960 meters, about an hour's hike on the "serpentine path") offers a superb view over the city of Brasov and an opportunity for a picnic. You can descend on the "Knights' path" is about 50 minutes. The cable car on Tampa has reopened in October 2025, so it is possible to go up by cable car.
 
@@ -32,7 +32,7 @@ The impressive Gothic Black Church, the fortress and its towers, many narrow med
 ## Read more
 
 - [Our tours, yours destinations](/#tours)
-- [RURAL MARAMUREȘ and the SAXON HEARTLAND of Transylvania - 7-day tour](/tours/maramures-saxon-heartland-7-days/)
-- [ONE WEEK full of TRANSYLVANIA - 6-day tour](/tours/one-week-full-of-transylvania-6-days/)
-- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA - 4-day tour](/tours/transfagarasan-transylvania-4-days/)
-- [CITADELS of TRANSYLVANIA - 3-day city break](/tours/citadels-of-transylvania-3-days/)
+- [RURAL MARAMUREȘ and the SAXON HEARTLAND of Transylvania - 7-day tour](/offer-maramures-transylvania-7-days/)
+- [ONE WEEK full of TRANSYLVANIA - 6-day tour](/offer-one-week-transylvania-6-days/)
+- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA - 4-day tour](/offer-transfagarasan-to-transylvania-4-days/)
+- [CITADELS of TRANSYLVANIA - 3-day city break](/offer-citadels/)

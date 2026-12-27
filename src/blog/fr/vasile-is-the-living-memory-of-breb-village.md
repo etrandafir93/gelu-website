@@ -41,12 +41,12 @@ Chaque fois que je vais à Breb, je passe chez Vasile, en espérant le trouver c
 
 ## À lire aussi
 
-- [Qu’est-ce qui rend l’église en bois de Rogoz, au Maramureș, si particulière ?](/fr/blog/rogoz-wooden-church/)
-- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/blog/surdesti-wooden-church-maramures/)
-- [Pâques au Maramureș](/fr/blog/sunday-easter-in-maramures/)
-- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/blog/village-breb-maramures/)
-- [Ieud – la cathédrale en bois du Maramureș](/fr/blog/ieud-wooden-church/)
-- [Le Maramureș rural](/fr/blog/rural-maramures/)
-- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/tours/maramures-saxon-heartland-7-days/)
-- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/blog/eglises-en-bois-roumanie-maramures/)
-- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/blog/rimetea-village-transylvania/)
+- [Qu’est-ce qui rend l’église en bois de Rogoz, au Maramureș, si particulière ?](/fr/rogoz-wooden-church/)
+- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/surdesti-wooden-church-maramures/)
+- [Pâques au Maramureș](/fr/sunday-easter-in-maramures/)
+- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/village-breb-maramures/)
+- [Ieud – la cathédrale en bois du Maramureș](/fr/ieud-wooden-church/)
+- [Le Maramureș rural](/fr/rural-maramures/)
+- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/offer-maramures-transylvania-7-days/)
+- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/eglises-en-bois-roumanie-maramures/)
+- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/rimetea-village-transylvania/)

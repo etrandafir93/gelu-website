@@ -11,7 +11,7 @@ lang: fr
 
 La vie des paysans saxons du village de Viscri était rythmée par la prière.
 
-En approchant de la [forteresse de Viscri](/fr/blog/viscri/), gardez l’œil sur votre gauche pour découvrir une inscription inspirante qui exprime à merveille l’esprit de ce village saxon historique. Ne la manquez pas !
+En approchant de la [forteresse de Viscri](/fr/viscri/), gardez l’œil sur votre gauche pour découvrir une inscription inspirante qui exprime à merveille l’esprit de ce village saxon historique. Ne la manquez pas !
 
 Ces jolies inscriptions plongent leurs racines dans les traditions des Saxons de Transylvanie. Elles servent généralement à indiquer à qui appartient la maison ou quand elle a été construite ou rénovée. Si vous voyez quelque chose comme « J.H. 1785 » peint au-dessus de la porte, cela vous donne le nom du constructeur et l’année de construction. Et si vous voyez « J.H. 1985 », cela indique qui était le propriétaire et quand la maison a été rénovée en profondeur pour la dernière fois.
 
@@ -20,5 +20,5 @@ Mais ces inscriptions ne donnent pas seulement une date : elles ont aussi une f
 ## À lire aussi
 
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)
-- [Le prince Charles soutient le tourisme roumain dans une vidéo saisissante](/fr/blog/prince-charles-supports-romanian-tourism-video/)
-- [Viscri est devenu célèbre en Transylvanie ; il a séduit le prince Charles](/fr/blog/viscri/)
+- [Le prince Charles soutient le tourisme roumain dans une vidéo saisissante](/fr/prince-charles-supports-romanian-tourism-video/)
+- [Viscri est devenu célèbre en Transylvanie ; il a séduit le prince Charles](/fr/viscri/)

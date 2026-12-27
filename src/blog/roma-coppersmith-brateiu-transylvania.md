@@ -11,7 +11,7 @@ I only met Victoras—the son of Victor, the well-known coppersmith from Brateiu
 
 ![Brateiu coppersmith](/assets/img/blog/roma-coppersmith-brateiu-transylvania-1.jpg)
 
-Past decade, I often drove through Brateiu when visiting [the scenic fortified church in Valea Viilor](/blog/fortified-church-valea-viilor/), between Medias and Sighisoara. Along the roadside, there were several stalls displaying items made by the Roma coppersmiths from the village for sale.
+Past decade, I often drove through Brateiu when visiting [the scenic fortified church in Valea Viilor](/fortified-church-valea-viilor/), between Medias and Sighisoara. Along the roadside, there were several stalls displaying items made by the Roma coppersmiths from the village for sale.
 
 ![Brateiu coppersmith](/assets/img/blog/roma-coppersmith-brateiu-transylvania-2.jpg)
 
@@ -53,8 +53,8 @@ Victoras and Maria got married out of love; it wasn't an arranged marriage set u
 
 ## Read more
 
-- [The fortified church of Valea Viilor is unquestionably one of the most scenic](/blog/fortified-church-valea-viilor/)
-- [Three days on tent on Via Transilvanica, from Sighisoara to Biertan](/blog/three-days-on-tent-on-via-transilvanica/)
-- [Rimetea village, a stunning white-green wonder of Transylvania!](/blog/rimetea-village-transylvania/)
-- [Sighisoara, the living citadel](/blog/sighisoara/)
+- [The fortified church of Valea Viilor is unquestionably one of the most scenic](/fortified-church-valea-viilor/)
+- [Three days on tent on Via Transilvanica, from Sighisoara to Biertan](/three-days-on-tent-on-via-transilvanica/)
+- [Rimetea village, a stunning white-green wonder of Transylvania!](/rimetea-village-transylvania/)
+- [Sighisoara, the living citadel](/sighisoara/)
 - [Our tours, YOUR DESTINATIONS](/#tours)

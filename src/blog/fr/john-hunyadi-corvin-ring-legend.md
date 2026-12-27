@@ -9,4 +9,4 @@ lang: fr
 ---
 Les ascendants de Jean Hunyadi (Corvin) : faits, légendes et hypothèses.
 
-À lire : [**La cloche de midi et la fête de la Transfiguration – deux héritages de la victoire de Jean Hunyadi sur les Turcs**](/fr/blog/noon-bell-transfiguration-hunyadi-belgrade/)
+À lire : [**La cloche de midi et la fête de la Transfiguration – deux héritages de la victoire de Jean Hunyadi sur les Turcs**](/fr/noon-bell-transfiguration-hunyadi-belgrade/)

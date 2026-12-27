@@ -21,7 +21,7 @@ Built on the rocky hill of St Michael the Archangel,
 
 ![carta abbey transylvania](/assets/img/blog/cisnadioara-church-sibiu-3.jpg)
 
-Close to Transylvanian Făgăraș Mountains, Cârța Abbey has been the easternmost Cistercian monastery in Europe. the church was entrusted in 1223 to the Cistercian abbey at Cârța , 50 km further west, the ruins of which can still be seen today. For more than two centuries, it belonged to the Cistercians, and Cisnadioara was a place of pilgrimage. However, following the dissolution of [Carta Cistercian abbey](/blog/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/), then the Reformation, and later the loss of the strategic importance of the hilltop fortresses, the church was gradually neglected. It has, however, remained famous for its Romanesque architecture, which has remained unaltered over the centuries, and
+Close to Transylvanian Făgăraș Mountains, Cârța Abbey has been the easternmost Cistercian monastery in Europe. the church was entrusted in 1223 to the Cistercian abbey at Cârța , 50 km further west, the ruins of which can still be seen today. For more than two centuries, it belonged to the Cistercians, and Cisnadioara was a place of pilgrimage. However, following the dissolution of [Carta Cistercian abbey](/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/), then the Reformation, and later the loss of the strategic importance of the hilltop fortresses, the church was gradually neglected. It has, however, remained famous for its Romanesque architecture, which has remained unaltered over the centuries, and
 
 ![cisnadioara acoustics](/assets/img/blog/cisnadioara-church-sibiu-4.jpg)
 
@@ -37,9 +37,9 @@ Whilst visiting Cisnadioara with colleagues from the choir of Bucharest Greek-Ca
 
 ## Read more
 
-- [Serene, charming and deeply rooted in history, Sibiu is Transylvania’s most beautiful city](/blog/sibiu/)
-- [Carta Abbey – Cistercians’ easternmost outpost in Europe](/blog/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/)
-- [Transfagarasan. Crossing “The Alps of Transylvania”](/blog/transfagarasan/)
-- [Rimetea village, a stunning white-green wonder of Transylvania!](/blog/rimetea-village-transylvania/)
-- [Sighisoara, the living citadel](/blog/sighisoara/)
+- [Serene, charming and deeply rooted in history, Sibiu is Transylvania’s most beautiful city](/sibiu/)
+- [Carta Abbey – Cistercians’ easternmost outpost in Europe](/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/)
+- [Transfagarasan. Crossing “The Alps of Transylvania”](/transfagarasan/)
+- [Rimetea village, a stunning white-green wonder of Transylvania!](/rimetea-village-transylvania/)
+- [Sighisoara, the living citadel](/sighisoara/)
 - [Our tours, YOUR DESTINATIONS](/#tours)

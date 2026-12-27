@@ -15,7 +15,7 @@ npm run build    # writes the finished site to _site/
 ## Write a blog post
 
 1. Copy `src/blog/_template.md.example` to `src/blog/your-post-name.md`.
-   The file name becomes the address: `/blog/your-post-name/`.
+   The file name becomes the address: `/your-post-name/`.
 2. Fill in the part between the `---` lines (title, date, categories, photo).
 3. Write the story underneath in Markdown. Put photos in `src/assets/img/blog/`.
 4. Commit and push. The post appears on the blog page, on the homepage ("From my travel notebook") and under "More from my notebook" on related posts.
@@ -39,7 +39,7 @@ An image on its own line with a title — `![alt](/assets/img/blog/x.jpg "Captio
 npm run import:wordpress -- --download-images
 ```
 
-This copies all posts from the current WordPress site into `src/blog/*.md`, saves their photos into `src/assets/img/blog/`, and writes `src/_redirects` so the old addresses (`/sighet-memorial/`) keep working (`/blog/sighet-memorial/`).
+This copies all posts from the current WordPress site into `src/blog/*.md`, saves their photos into `src/assets/img/blog/`. Posts keep their old WordPress addresses (`/sighet-memorial/`), so no redirects are needed for them.
 
 Existing files are skipped. Add `--force` to overwrite them — careful, that also replaces posts already edited here, such as the Danube Delta one. Skim the results afterwards: the old theme left bits of widgets in some posts.
 
@@ -81,7 +81,7 @@ You can also re-run a deploy by hand from the **Actions** tab.
 Two things GitHub Pages doesn't do, unlike Netlify (`netlify.toml` is still here if you'd rather host there):
 
 - **Forms:** the trip-planning forms are marked up for Netlify Forms. On GitHub Pages, point their `action` at a form service such as Formspree.
-- **Redirects:** `src/_redirects` (old WordPress addresses → `/blog/...`) is ignored. Old links would need small redirect pages instead.
+- **Addresses:** pages and posts use the same paths as the old WordPress site (`/<post-slug>/`, `/who-we-are/`, `/contact/`, `/destinations/`, `/offer-*/`, `/14-days/`, `/blog/`), French ones under `/fr/`. GitHub Pages can't send redirects, so old addresses with no counterpart (categories, tags, `/sitemap/`, `/private-tours-transylvania/`) will 404 unless handled in front of the site.
 
 ## Before going live
 

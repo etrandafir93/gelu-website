@@ -29,8 +29,8 @@ La région où l’on organise ces balades en traîneau est magnifique. Les mont
 
 ## À lire aussi
 
-- [Brașov, la ville que j’aime le plus](/fr/blog/brasov-kronstadt/)
-- [Le château de Bran](/fr/blog/bran/)
-- [Sereine, charmante et profondément enracinée dans l’histoire, Sibiu est la plus belle ville de Transylvanie](/fr/blog/sibiu/)
-- [Sighișoara, la citadelle vivante](/fr/blog/sighisoara/)
+- [Brașov, la ville que j’aime le plus](/fr/brasov-kronstadt/)
+- [Le château de Bran](/fr/bran/)
+- [Sereine, charmante et profondément enracinée dans l’histoire, Sibiu est la plus belle ville de Transylvanie](/fr/sibiu/)
+- [Sighișoara, la citadelle vivante](/fr/sighisoara/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)

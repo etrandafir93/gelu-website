@@ -40,7 +40,7 @@ Les élections municipales de 2004 ont entraîné un changement radical dans l'a
 
 ![cluj orthodox cathedral](/assets/img/blog/cluj-est-un-excellent-point-de-depart-en-transylvanie-6.jpg)
 
-Bien sûr, des événements similaires se sont produits à Oradea, [Sibiu](/blog/sibiu/), [Alba Iulia](/blog/alba-iulia-alba-carolina-fortress/), ou [Blaj](/blog/blaj-the-resurgence-of-the-romanian-nation/), mais aucune de ces villes ne peut rivaliser avec Cluj en termes de taille et d’importance. Néanmoins, aujourd’hui, [Iasi (dans la région de Moldavie, au nord-est de la Roumanie)](/blog/why-not-choose-iasi-to-start-or-end-your-tour-with-us/) et Timisoara (dans la région du Banat, au sud-ouest) sont des métropoles universitaires qui suivent le modèle de développement de Cluj. En effet, ces trois grandes villes possèdent également les plus grands aéroports internationaux régionaux de Roumanie.
+Bien sûr, des événements similaires se sont produits à Oradea, [Sibiu](/sibiu/), [Alba Iulia](/alba-iulia-alba-carolina-fortress/), ou [Blaj](/blaj-the-resurgence-of-the-romanian-nation/), mais aucune de ces villes ne peut rivaliser avec Cluj en termes de taille et d’importance. Néanmoins, aujourd’hui, [Iasi (dans la région de Moldavie, au nord-est de la Roumanie)](/why-not-choose-iasi-to-start-or-end-your-tour-with-us/) et Timisoara (dans la région du Banat, au sud-ouest) sont des métropoles universitaires qui suivent le modèle de développement de Cluj. En effet, ces trois grandes villes possèdent également les plus grands aéroports internationaux régionaux de Roumanie.
 
 ![cluj](/assets/img/blog/cluj-est-un-excellent-point-de-depart-en-transylvanie-7.jpg)
 
@@ -80,10 +80,10 @@ C'est le roi hongrois Charles-Robert d'Anjou qui a accordé le statut de ville �
 
 ## Read more
 
-- [Venez découvrir la culture, l'histoire et les sentiers de randonnée exceptionnels de la Transylvanie](/blog/hiking-transylvania-rimetea-sighisoara-biertan/)
+- [Venez découvrir la culture, l'histoire et les sentiers de randonnée exceptionnels de la Transylvanie](/hiking-transylvania-rimetea-sighisoara-biertan/)
 - [Nos tours, VOS DESTINATIONS](/#tours)
-- [SIGHISOARA, la citadelle vivante](/blog/sighisoara/)
-- [SIBIU, la ville fondée par un fourreur allemand au XIIe siècle](/blog/sibiu/)
-- [BRASOV est la ville que j'aime le plus](/blog/brasov-kronstadt/)
-- [Le village de Rimetea, une merveille blanc-vert magnifique de Transylvanie !](/blog/rimetea-village-transylvania/)
-- [Le village de Breb : l'endroit idéal pour séjourner et profiter de la région de Maramureș](/blog/breb-village-maramures/)
+- [SIGHISOARA, la citadelle vivante](/sighisoara/)
+- [SIBIU, la ville fondée par un fourreur allemand au XIIe siècle](/sibiu/)
+- [BRASOV est la ville que j'aime le plus](/brasov-kronstadt/)
+- [Le village de Rimetea, une merveille blanc-vert magnifique de Transylvanie !](/rimetea-village-transylvania/)
+- [Le village de Breb : l'endroit idéal pour séjourner et profiter de la région de Maramureș](/breb-village-maramures/)

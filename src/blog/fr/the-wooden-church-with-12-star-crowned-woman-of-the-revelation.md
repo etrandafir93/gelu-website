@@ -7,7 +7,7 @@ imageAlt: "femme couronnée de douze étoiles, Apocalypse"
 excerpt: "Le drapeau européen lui-même s’inspire de cette vision de l’Apocalypse : une femme couronnée de douze étoiles, revêtue du soleil, la lune sous ses pieds."
 lang: fr
 ---
-Le drapeau européen lui-même s’inspire de cette vision de l’Apocalypse : la femme couronnée de douze étoiles, revêtue du soleil, la lune sous les pieds. Et chaque fois que je visite l’[église gréco-catholique de Surdești](/fr/blog/surdesti-wooden-church-maramures/) – l’une de
+Le drapeau européen lui-même s’inspire de cette vision de l’Apocalypse : la femme couronnée de douze étoiles, revêtue du soleil, la lune sous les pieds. Et chaque fois que je visite l’[église gréco-catholique de Surdești](/fr/surdesti-wooden-church-maramures/) – l’une de
 
 ![L’église en bois de la Femme couronnée de douze étoiles de l’Apocalypse – photo 1](/assets/img/blog/the-wooden-church-with-12-star-crowned-woman-of-the-revelation-1.jpg)
 
@@ -43,14 +43,14 @@ Quant aux scènes de l’Ancien Testament représentées dans les peintures de l
 
 ## À lire aussi
 
-- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/blog/surdesti-wooden-church-maramures/)
-- [Visitez l’église en bois de Desești : un festin pour les yeux](/fr/blog/wooden-church-desesti-maramures/)
-- [Qu’est-ce qui rend l’église en bois de Rogoz, au Maramureș, si particulière ?](/fr/blog/rogoz-wooden-church/)
-- [Pâques au Maramureș](/fr/blog/sunday-easter-in-maramures/)
-- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/blog/village-breb-maramures/)
-- [Vasile, la mémoire vivante du village de Breb](/fr/blog/vasile-is-the-living-memory-of-breb-village/)
-- [Ieud – la cathédrale en bois du Maramureș](/fr/blog/ieud-wooden-church/)
-- [Le Maramureș rural](/fr/blog/rural-maramures/)
-- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/tours/maramures-saxon-heartland-7-days/)
-- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/blog/eglises-en-bois-roumanie-maramures/)
+- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/surdesti-wooden-church-maramures/)
+- [Visitez l’église en bois de Desești : un festin pour les yeux](/fr/wooden-church-desesti-maramures/)
+- [Qu’est-ce qui rend l’église en bois de Rogoz, au Maramureș, si particulière ?](/fr/rogoz-wooden-church/)
+- [Pâques au Maramureș](/fr/sunday-easter-in-maramures/)
+- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/village-breb-maramures/)
+- [Vasile, la mémoire vivante du village de Breb](/fr/vasile-is-the-living-memory-of-breb-village/)
+- [Ieud – la cathédrale en bois du Maramureș](/fr/ieud-wooden-church/)
+- [Le Maramureș rural](/fr/rural-maramures/)
+- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/offer-maramures-transylvania-7-days/)
+- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/eglises-en-bois-roumanie-maramures/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)

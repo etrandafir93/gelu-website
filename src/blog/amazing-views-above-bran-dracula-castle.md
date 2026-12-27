@@ -39,8 +39,8 @@ Of course, you can also set off on mountain hikes from here — some more diffic
 
 ## Read more
 
-- [Brasov (Kronstadt)](/blog/brasov-kronstadt/)
-- [Bran (Dracula) castle](/blog/bran/)
-- [Sibiu, the city founded by a German furrier in the 12th century](/blog/sibiu/)
-- [Sighisoara, the living citadel](/blog/sighisoara/)
+- [Brasov (Kronstadt)](/brasov-kronstadt/)
+- [Bran (Dracula) castle](/bran/)
+- [Sibiu, the city founded by a German furrier in the 12th century](/sibiu/)
+- [Sighisoara, the living citadel](/sighisoara/)
 - [Our tours, YOUR DESTINATIONS](/#tours)

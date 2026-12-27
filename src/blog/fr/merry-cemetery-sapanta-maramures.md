@@ -11,11 +11,11 @@ En 1935, un artiste populaire du pays a commencé à sculpter et à peindre de c
 
 Il en est résulté une joyeuse collection de dessins naïfs et de courtes histoires drôles : le Cimetière joyeux de Săpânța.
 
-## Lire [l’épitaphe la plus drôle.](/fr/blog/epitaph-merry-cemetery/)
+## Lire [l’épitaphe la plus drôle.](/fr/epitaph-merry-cemetery/)
 
 Aujourd’hui, l’artiste local, Stan Ioan Pătraș, a sa propre peinture et son épitaphe gravées sur sa croix.
 
-Du Cimetière joyeux, nous pouvons aller au **[Mémorial des victimes du communisme et de la résistance](/fr/blog/sighet-memorial/)** et à la **[maison-mémorial Elie Wiesel](/fr/blog/jewish-deportation-maramures/)** à Sighet, ainsi qu’à la splendide **[église en bois de Desești, monument de l’UNESCO](/fr/blog/wooden-church-desesti-maramures/)**, réputée pour ses peintures intérieures préservées.
+Du Cimetière joyeux, nous pouvons aller au **[Mémorial des victimes du communisme et de la résistance](/fr/sighet-memorial/)** et à la **[maison-mémorial Elie Wiesel](/fr/jewish-deportation-maramures/)** à Sighet, ainsi qu’à la splendide **[église en bois de Desești, monument de l’UNESCO](/fr/wooden-church-desesti-maramures/)**, réputée pour ses peintures intérieures préservées.
 
 plus de 800 épitaphes
 
@@ -23,4 +23,4 @@ Un journal de la vie ordinaire (et de la mort) de Săpânța au cours des derni�
 
 ## À lire aussi
 
-- [Rural Maramureș and Saxon Transylvania - 7-days tour](/fr/tours/maramures-saxon-heartland-7-days/)
+- [Rural Maramureș and Saxon Transylvania - 7-days tour](/fr/offer-maramures-transylvania-7-days/)

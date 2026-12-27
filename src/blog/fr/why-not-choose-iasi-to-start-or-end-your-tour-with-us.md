@@ -15,7 +15,7 @@ Dotée d’un bon aéroport, récemment agrandi et modernisé (avec des fonds eu
 
 ![Cluj, basilique Saint-Michel](/assets/img/blog/why-not-choose-iasi-to-start-or-end-your-tour-with-us-1.jpg)
 
-Au cœur de la Transylvanie, la ville de Cluj est un exemple frappant de réussite en Europe centrale et orientale. Cluj – [la ville la plus importante de Transylvanie](/blog/cluj-est-un-excellent-point-de-depart-en-transylvanie/) et la plus dynamique de Roumanie – a connu au cours de la dernière décennie un processus de développement rapide, attirant les jeunes dans des domaines comme l’informatique et devenant un pôle qui irradie le développement dans toute la région.
+Au cœur de la Transylvanie, la ville de Cluj est un exemple frappant de réussite en Europe centrale et orientale. Cluj – [la ville la plus importante de Transylvanie](/cluj-est-un-excellent-point-de-depart-en-transylvanie/) et la plus dynamique de Roumanie – a connu au cours de la dernière décennie un processus de développement rapide, attirant les jeunes dans des domaines comme l’informatique et devenant un pôle qui irradie le développement dans toute la région.
 
 Depuis Iași, en deux heures et demie, on atteint la magnifique région de Bucovine et ses églises peintes, avec éventuellement un bref arrêt dans les vignobles de Cotnari. Le circuit s’enchaîne alors à merveille : Bucovine – Maramureș (au village de Breb), Maramureș – Sibiu (avec éventuellement une nuit à Cluj ou dans le splendide village de Rimetea – mais on peut y aller en une journée grâce à l’autoroute), Sibiu – Sighișoara – Brașov, puis Brașov – Bucarest.
 
@@ -32,9 +32,9 @@ Ainsi, pour les longs circuits, on évite de traverser deux fois, à l’aller e
 ## À lire aussi
 
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)
-- [Un appel à la prière vibrant, porté par le simandre de Moldovița !](/fr/blog/semantron-moldovita/)
-- [Sucevița est classée à l’UNESCO pour ses étonnantes peintures murales](/fr/blog/sucevita-unesco-masterpiece-mural-painting/)
-- [Voroneț, témoin médiéval de piété et de gloire](/fr/blog/voronet/)
-- [VIDÉO. L’éclatante victoire d’Étienne le Grand sur les Ottomans à Vaslui, en 1475](/fr/blog/stephen-the-great-battle-of-vaslui/)
-- [Un cimetière juif de Bucovine raconte l’histoire du « médecin des pauvres », Isak Lehrer](/fr/blog/jewish-cemetery-bucovina-doctor-of-the-poor/)
-- [Le train à vapeur de Bucovine, vieux de 140 ans, attire de plus en plus de touristes](/fr/blog/steam-train-bucovina/)
+- [Un appel à la prière vibrant, porté par le simandre de Moldovița !](/fr/semantron-moldovita/)
+- [Sucevița est classée à l’UNESCO pour ses étonnantes peintures murales](/fr/sucevita-unesco-masterpiece-mural-painting/)
+- [Voroneț, témoin médiéval de piété et de gloire](/fr/voronet/)
+- [VIDÉO. L’éclatante victoire d’Étienne le Grand sur les Ottomans à Vaslui, en 1475](/fr/stephen-the-great-battle-of-vaslui/)
+- [Un cimetière juif de Bucovine raconte l’histoire du « médecin des pauvres », Isak Lehrer](/fr/jewish-cemetery-bucovina-doctor-of-the-poor/)
+- [Le train à vapeur de Bucovine, vieux de 140 ans, attire de plus en plus de touristes](/fr/steam-train-bucovina/)

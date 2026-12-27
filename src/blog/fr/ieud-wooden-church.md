@@ -23,6 +23,6 @@ La finesse et les proportions harmonieuses de l’église de la vallée de Ieud 
 
 ## À lire aussi
 
-- [Le Maramureș rural](/fr/blog/rural-maramures/)
-- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/tours/maramures-saxon-heartland-7-days/)
-- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/blog/eglises-en-bois-roumanie-maramures/)
+- [Le Maramureș rural](/fr/rural-maramures/)
+- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/offer-maramures-transylvania-7-days/)
+- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/eglises-en-bois-roumanie-maramures/)

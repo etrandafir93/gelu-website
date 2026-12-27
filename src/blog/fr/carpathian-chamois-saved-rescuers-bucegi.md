@@ -7,7 +7,7 @@ imageAlt: "Chamois, Bucegi, Roumanie, Carpates"
 excerpt: "Avec une fracture ouverte, le chamois des Carpates n’avait aucune chance de survivre plus de deux jours dans cette zone fréquentée par les ours, craignaient les secouristes."
 lang: fr
 ---
-Des randonneurs roumains du [refuge de Mălăiești](http://www.malaiesti.ro/malaiesti-hut-in-bucegi-mountains/) ont aperçu un chamois blessé sur les pentes nord du [massif des Bucegi](/fr/blog/bucegi-mountains/) – Carpates. Ils ont appelé les secouristes de montagne de Râșnov.
+Des randonneurs roumains du [refuge de Mălăiești](http://www.malaiesti.ro/malaiesti-hut-in-bucegi-mountains/) ont aperçu un chamois blessé sur les pentes nord du [massif des Bucegi](/fr/bucegi-mountains/) – Carpates. Ils ont appelé les secouristes de montagne de Râșnov.
 
 Ioan et [Vlad Adamuță](https://www.facebook.com/vlad.adamuta), père et fils, sont venus à la rescousse et ont sauvé le pauvre chamois à la patte cassée. Il avait une fracture ouverte et aucune chance de survivre plus de deux jours dans cette zone infestée d’ours, craignait Ioan Adamuță.
 
@@ -21,4 +21,4 @@ Deux jours de rencontres rapprochées avec des chamois familiers, qui vivent sur
 
 ## À lire aussi
 
-- [Les chamois curieux de Piatra Craiului](/fr/blog/chamois-romania-piatra-craiului/)
+- [Les chamois curieux de Piatra Craiului](/fr/chamois-romania-piatra-craiului/)

@@ -15,7 +15,7 @@ Mostly Orthodox (86,5% Orthodox, 4,6% Catholics and 3,2% Protestants), Romanians
 
 The 2020 Academy research confirms two other former international studies that indicated Romania as one of the most religious countries in the world. The 2015 Religiosity and Atheism Index of Gallup International placed the country on seventh place in the world. [A 2018 Pew Research Center study](https://www.pewresearch.org/fact-tank/2018/12/05/how-do-european-countries-differ-in-religious-commitment/) considered Romania as the first most religious out of 34 European countries - with 55% of Romanians being “highly religious”, compared to 12% of people in France or Germany, and as the second country, after Poland, in therms of religious service attendance - 61% of Poles saying they attend worship services at least monthly, compared to 50% of Romanians.
 
-## Christian worship in [Maramureș](/blog/rural-maramures/)
+## Christian worship in [Maramureș](/rural-maramures/)
 
 <iframe src="null" loading="lazy" allowfullscreen></iframe>
 
@@ -23,8 +23,8 @@ The 2020 Academy research confirms two other former international studies that i
 
 ## Read more
 
-- [Voronet, a medieval witness of piety and glory](/blog/voronet/)
-- [Blaj, the sacred place of the national resurgence of Romania](/blog/blaj-the-resurgence-of-the-romanian-nation/)
-- [Carta Abbey – Cistercians’ easternmost outpost in Europe](/blog/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/)
-- [Stavropoleos monastery. The Jewel within the very heart of the city](/blog/stavropoleos-monastery/)
-- [A life rhythmed by prayers. A touching inscription on a Viscri house](/blog/viscri-house-inscription/)
+- [Voronet, a medieval witness of piety and glory](/voronet/)
+- [Blaj, the sacred place of the national resurgence of Romania](/blaj-the-resurgence-of-the-romanian-nation/)
+- [Carta Abbey – Cistercians’ easternmost outpost in Europe](/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/)
+- [Stavropoleos monastery. The Jewel within the very heart of the city](/stavropoleos-monastery/)
+- [A life rhythmed by prayers. A touching inscription on a Viscri house](/viscri-house-inscription/)

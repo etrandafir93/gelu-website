@@ -41,12 +41,12 @@ Every time I go to Breb, I stop by Vasile's place, hoping to find him at home.
 
 ## Read more
 
-- [What makes the wooden church of Rogoz, Maramureș, so special?](/blog/rogoz-wooden-church/)
-- [Surdesti wooden church: 300 years of carpentry craftsmanship](/blog/surdesti-wooden-church-maramures/)
-- [Easter Sunday in Maramureș](/blog/sunday-easter-in-maramures/)
-- [Breb village. Magical place to stay in Maramureș](/blog/breb-village-maramures/)
-- [##### Ieud – the Wooden Cathedral of Maramureș](/blog/ieud-wooden-church/)
-- [##### Visiting Maramureș is like travelling in time...](/blog/rural-maramures/)
-- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/tours/maramures-saxon-heartland-7-days/)
-- [##### MARAMUREȘ: The wooden churches of Romanian peasants' faith](/blog/wooden-churches-maramures/)
-- [Rimetea village, a stunning white-green wonder of Transylvania!](/blog/rimetea-village-transylvania/)
+- [What makes the wooden church of Rogoz, Maramureș, so special?](/rogoz-wooden-church/)
+- [Surdesti wooden church: 300 years of carpentry craftsmanship](/surdesti-wooden-church-maramures/)
+- [Easter Sunday in Maramureș](/sunday-easter-in-maramures/)
+- [Breb village. Magical place to stay in Maramureș](/breb-village-maramures/)
+- [##### Ieud – the Wooden Cathedral of Maramureș](/ieud-wooden-church/)
+- [##### Visiting Maramureș is like travelling in time...](/rural-maramures/)
+- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/offer-maramures-transylvania-7-days/)
+- [##### MARAMUREȘ: The wooden churches of Romanian peasants' faith](/wooden-churches-maramures/)
+- [Rimetea village, a stunning white-green wonder of Transylvania!](/rimetea-village-transylvania/)

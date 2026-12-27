@@ -25,5 +25,5 @@ Saint Michael Catholic Cathedral of Alba Iulia
 
 ## Read more
 
-- [The Raven, the Ring, the King Facts, legends and suppositions about John Hunyadi’s ancestry](/blog/john-hunyadi-corvin-ring-legend/)
-- [The Noon Bell and the Feast of Transfiguration – two legacies of John Hunyadi’s victory over the Turks](/blog/noon-bell-transfiguration-hunyadi-belgrade/)
+- [The Raven, the Ring, the King Facts, legends and suppositions about John Hunyadi’s ancestry](/john-hunyadi-corvin-ring-legend/)
+- [The Noon Bell and the Feast of Transfiguration – two legacies of John Hunyadi’s victory over the Turks](/noon-bell-transfiguration-hunyadi-belgrade/)

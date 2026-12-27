@@ -30,9 +30,9 @@ The defense tower built over the apse in the 16th century.
 
 ## Read more
 
-- [Saxon Transylvania](/blog/the-saxon-transylvania/)
-- [You simply can’t get enough of castles, fortresses, fortified churches, rural life, legends and medieval history? Join our premium private 6-day tour of Transylvania.](/tours/one-week-full-of-transylvania-6-days/)
+- [Saxon Transylvania](/the-saxon-transylvania/)
+- [You simply can’t get enough of castles, fortresses, fortified churches, rural life, legends and medieval history? Join our premium private 6-day tour of Transylvania.](/offer-one-week-transylvania-6-days/)
 - [Our tours, yours destinations](/#tours)
-- [RURAL MARAMUREȘ and the SAXON HEARTLAND of Transylvania – 7-day tour](/tours/maramures-saxon-heartland-7-days/)
-- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA – 4-day tour](/tours/transfagarasan-transylvania-4-days/)
-- [CITADELS of TRANSYLVANIA – 3-day city break](/tours/citadels-of-transylvania-3-days/)
+- [RURAL MARAMUREȘ and the SAXON HEARTLAND of Transylvania – 7-day tour](/offer-maramures-transylvania-7-days/)
+- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA – 4-day tour](/offer-transfagarasan-to-transylvania-4-days/)
+- [CITADELS of TRANSYLVANIA – 3-day city break](/offer-citadels/)

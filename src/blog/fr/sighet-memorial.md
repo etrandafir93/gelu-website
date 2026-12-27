@@ -29,7 +29,7 @@ Les défunts ont été enterrés dans une fosse commune, à trois kilomètres de
 
 ## À lire aussi
 
-- [Le Cimetière joyeux](/fr/blog/merry-cemetery-sapanta-maramures/)
-- [Le Maramureș rural](/fr/blog/rural-maramures/)
-- [Rural Maramureș & the Saxon heartland of Transylvania – 7-day tour](/fr/tours/maramures-saxon-heartland-7-days/)
-- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/blog/eglises-en-bois-roumanie-maramures/)
+- [Le Cimetière joyeux](/fr/merry-cemetery-sapanta-maramures/)
+- [Le Maramureș rural](/fr/rural-maramures/)
+- [Rural Maramureș & the Saxon heartland of Transylvania – 7-day tour](/fr/offer-maramures-transylvania-7-days/)
+- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/eglises-en-bois-roumanie-maramures/)

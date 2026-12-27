@@ -11,7 +11,7 @@ Je n’ai rencontré Victoraș – le fils de Victor, le célèbre chaudronnier 
 
 ![Chaudronnier de Brateiu](/assets/img/blog/roma-coppersmith-brateiu-transylvania-1.jpg)
 
-Pendant la dernière décennie, je suis souvent passé par Brateiu en allant voir [la pittoresque église fortifiée de Valea Viilor](/fr/blog/fortified-church-valea-viilor/), entre Mediaș et Sighișoara. Le long de la route, plusieurs étals proposaient des objets fabriqués par les chaudronniers roms du village.
+Pendant la dernière décennie, je suis souvent passé par Brateiu en allant voir [la pittoresque église fortifiée de Valea Viilor](/fr/fortified-church-valea-viilor/), entre Mediaș et Sighișoara. Le long de la route, plusieurs étals proposaient des objets fabriqués par les chaudronniers roms du village.
 
 ![Chaudronnier de Brateiu](/assets/img/blog/roma-coppersmith-brateiu-transylvania-2.jpg)
 
@@ -53,8 +53,8 @@ Victoraș et Maria se sont mariés par amour ; ce n’était pas un mariage ar
 
 ## À lire aussi
 
-- [L’église fortifiée de Valea Viilor est incontestablement l’une des plus pittoresques](/fr/blog/fortified-church-valea-viilor/)
-- [Randonnée sur la Via Transilvanica](/fr/blog/three-days-on-tent-on-via-transilvanica/)
-- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/blog/rimetea-village-transylvania/)
-- [Sighișoara, la citadelle vivante](/fr/blog/sighisoara/)
+- [L’église fortifiée de Valea Viilor est incontestablement l’une des plus pittoresques](/fr/fortified-church-valea-viilor/)
+- [Randonnée sur la Via Transilvanica](/fr/three-days-on-tent-on-via-transilvanica/)
+- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/rimetea-village-transylvania/)
+- [Sighișoara, la citadelle vivante](/fr/sighisoara/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)

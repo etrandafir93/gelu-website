@@ -19,7 +19,7 @@ Just have a look at our pics!
 
 ![chamois rescuer bucegi romania](/assets/img/blog/chamois-romania-piatra-craiului-2.jpg)
 
-**[A Chamois Saved by Rescuers in Carpathian Mountains](/blog/carpathian-chamois-saved-rescuers-bucegi/)**
+**[A Chamois Saved by Rescuers in Carpathian Mountains](/carpathian-chamois-saved-rescuers-bucegi/)**
 Ioan and Vlad, father and son, came to rescue and saved the poor chamois with a broken leg. She had an open fracture and no chances to survive with it more than two days in that area packed with ours, Ioan Adamuta feared…
 
 -

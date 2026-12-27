@@ -15,6 +15,6 @@ Le village lui-même est merveilleux. Un mélange de richesse culturelle, de vie
 
 ![Village de Mălâncrav](/assets/img/blog/malancrav-church-village-transylvania-3.jpg)
 
-[• Les fresques médiévales de l’église de Mălâncrav](/fr/blog/malancravs-medieval-church-frescoes/) [• Randonnée sur la Via Transilvanica](/fr/blog/three-days-on-tent-on-via-transilvanica/)
+[• Les fresques médiévales de l’église de Mălâncrav](/fr/malancravs-medieval-church-frescoes/) [• Randonnée sur la Via Transilvanica](/fr/three-days-on-tent-on-via-transilvanica/)
 
 ![Fresque de l’église de Mălâncrav](/assets/img/blog/malancrav-church-village-transylvania-5.jpg)

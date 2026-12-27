@@ -15,7 +15,7 @@ Majoritairement orthodoxes (86,5 % d’orthodoxes, 4,6 % de catholiques et 3,2 %
 
 L’étude de l’Académie de 2020 confirme deux autres études internationales plus anciennes qui désignaient la Roumanie comme l’un des pays les plus religieux du monde. L’Indice de religiosité et d’athéisme 2015 de Gallup International plaçait le pays au septième rang mondial. [Une étude de 2018 du Pew Research Center](https://www.pewresearch.org/fact-tank/2018/12/05/how-do-european-countries-differ-in-religious-commitment/) a classé la Roumanie en tête des 34 pays européens pour la religiosité – 55 % des Roumains étant « très religieux », contre 12 % des Français ou des Allemands – et deuxième, après la Pologne, pour la fréquentation des offices : 61 % des Polonais disent assister à un office au moins une fois par mois, contre 50 % des Roumains.
 
-## Le culte chrétien au [Maramureș](/fr/blog/rural-maramures/)
+## Le culte chrétien au [Maramureș](/fr/rural-maramures/)
 
 <iframe src="null" loading="lazy" allowfullscreen></iframe>
 
@@ -23,8 +23,8 @@ L’étude de l’Académie de 2020 confirme deux autres études internationales
 
 ## À lire aussi
 
-- [Voroneț, témoin médiéval de piété et de gloire](/fr/blog/voronet/)
-- [Blaj, la renaissance de la nation roumaine](/fr/blog/blaj-the-resurgence-of-the-romanian-nation/)
-- [Le monastère cistercien le plus à l’est d’Europe se trouvait en Transylvanie](/fr/blog/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/)
-- [Stavropoleos : le joyau au cœur de la ville](/fr/blog/stavropoleos-monastery/)
-- [Une émouvante inscription de Viscri reflète une vie rythmée par la prière](/fr/blog/viscri-house-inscription/)
+- [Voroneț, témoin médiéval de piété et de gloire](/fr/voronet/)
+- [Blaj, la renaissance de la nation roumaine](/fr/blaj-the-resurgence-of-the-romanian-nation/)
+- [Le monastère cistercien le plus à l’est d’Europe se trouvait en Transylvanie](/fr/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/)
+- [Stavropoleos : le joyau au cœur de la ville](/fr/stavropoleos-monastery/)
+- [Une émouvante inscription de Viscri reflète une vie rythmée par la prière](/fr/viscri-house-inscription/)

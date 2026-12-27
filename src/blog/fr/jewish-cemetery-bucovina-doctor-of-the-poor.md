@@ -13,7 +13,7 @@ Lors de nos voyages en Bucovine, nous nous retrouvons souvent au village de Vama
 
 ![Le monastère de Moldovița, Bucovine, églises peintes de l’UNESCO, Roumanie](/assets/img/blog/jewish-cemetery-bucovina-doctor-of-the-poor-1.jpg)
 
-La belle église du monastère orthodoxe de Moldovița a été construite en 1532 et fait partie des huit églises peintes roumaines inscrites au patrimoine mondial de l’UNESCO : le magnifique monastère de Moldovița, [site du patrimoine mondial de l’UNESCO](/fr/blog/semantron-moldovita/). Le village est célèbre pour sa tradition de décoration des œufs, mais aussi pour sa richesse. Comme son nom l’indique – Vama signifie « douane » –, c’était une ville frontière entre la principauté de Moldavie et l’Empire autrichien (après que celui-ci eut reçu la Bucovine des Ottomans).
+La belle église du monastère orthodoxe de Moldovița a été construite en 1532 et fait partie des huit églises peintes roumaines inscrites au patrimoine mondial de l’UNESCO : le magnifique monastère de Moldovița, [site du patrimoine mondial de l’UNESCO](/fr/semantron-moldovita/). Le village est célèbre pour sa tradition de décoration des œufs, mais aussi pour sa richesse. Comme son nom l’indique – Vama signifie « douane » –, c’était une ville frontière entre la principauté de Moldavie et l’Empire autrichien (après que celui-ci eut reçu la Bucovine des Ottomans).
 
 À l’automne 2025, avec un groupe de voyageurs israéliens, j’ai cherché l’ancien cimetière juif du village de Vama. Il se trouve aujourd’hui dans une zone difficile d’accès et envahie par la végétation. Ce flanc de colline a été coupé de l’ancien site du village par le déplacement de la route nationale très fréquentée, construite sous le régime communiste.
 
@@ -39,6 +39,6 @@ Isak Lehrer est mort en 1971. À la fin des années 1970, trois Juifs vivaient e
 
 ## À lire aussi
 
-- [VIDÉO : les souvenirs traumatisants de la déportation des Juifs du Maramureș](/fr/blog/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/)
-- [La déportation des Juifs du Maramureș vue par un prêtre local](/fr/blog/jewish-deportation-maramures/)
+- [VIDÉO : les souvenirs traumatisants de la déportation des Juifs du Maramureș](/fr/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/)
+- [La déportation des Juifs du Maramureș vue par un prêtre local](/fr/jewish-deportation-maramures/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)

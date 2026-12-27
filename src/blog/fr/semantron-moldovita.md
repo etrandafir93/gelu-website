@@ -7,7 +7,7 @@ imageAlt: "Monastère de Moldovița, simandre, UNESCO, Roumanie"
 excerpt: "Bâtie en 1532, l’église du couvent de Moldovița fait partie des huit églises peintes inscrites au patrimoine mondial de l’UNESCO."
 lang: fr
 ---
-Bâtie en 1532 par Petru Rareș, fils du célèbre [prince moldave Étienne le Grand](/fr/blog/stephen-the-great-battle-of-vaslui/), l’église du couvent orthodoxe de Moldovița fait partie des huit églises peintes roumaines inscrites au patrimoine mondial de l’UNESCO.
+Bâtie en 1532 par Petru Rareș, fils du célèbre [prince moldave Étienne le Grand](/fr/stephen-the-great-battle-of-vaslui/), l’église du couvent orthodoxe de Moldovița fait partie des huit églises peintes roumaines inscrites au patrimoine mondial de l’UNESCO.
 
 Cette pièce de bois est un _simandre_. Moines et moniales s’en servent pour appeler à l’église avant un office liturgique. Tous ceux qui se trouvent au monastère ou au couvent, et aux alentours, savent qu’un office va commencer.
 
@@ -29,7 +29,7 @@ Cette pièce de bois est un _simandre_. Moines et moniales s’en servent pour a
 
 ## À lire aussi
 
-- [Sucevița est classée à l’UNESCO pour ses étonnantes peintures murales](/fr/blog/sucevita-unesco-masterpiece-mural-painting/)
-- [VIDÉO. L’éclatante victoire d’Étienne le Grand sur les Ottomans à Vaslui, en 1475](/fr/blog/stephen-the-great-battle-of-vaslui/)
-- [Voroneț, témoin médiéval de piété et de gloire](/fr/blog/voronet/)
-- [La Roumanie, pays le plus religieux d’Europe](/fr/blog/romania-the-most-religious-country-in-europe/)
+- [Sucevița est classée à l’UNESCO pour ses étonnantes peintures murales](/fr/sucevita-unesco-masterpiece-mural-painting/)
+- [VIDÉO. L’éclatante victoire d’Étienne le Grand sur les Ottomans à Vaslui, en 1475](/fr/stephen-the-great-battle-of-vaslui/)
+- [Voroneț, témoin médiéval de piété et de gloire](/fr/voronet/)
+- [La Roumanie, pays le plus religieux d’Europe](/fr/romania-the-most-religious-country-in-europe/)

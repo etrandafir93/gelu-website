@@ -29,7 +29,7 @@ Pour être près du roi, de nombreux riches boyards ont eux aussi commencé à c
 
 ## _Nababul_ avait une plus belle vue que le roi
 
-_Nababul_ ne cherchait pas à construire un château plus grand que Peleș. Le peu de temps qu’il a vécu après l’inauguration de 1911 ne lui a pas non plus permis de réunir des collections d’art ou de mobilier capables de rivaliser avec celles de Peleș. On raconte pourtant que _Nababul_ aimait se vanter d’avoir, depuis le château Cantacuzino de Bușteni, une vue plus spectaculaire que celle du roi Carol Ier depuis le château de Peleș à Sinaia. Et c’est parfaitement vrai : la vue sur les falaises rocheuses des [monts Bucegi](/fr/blog/bucegi-mountains/) depuis Bușteni est vraiment impressionnante.
+_Nababul_ ne cherchait pas à construire un château plus grand que Peleș. Le peu de temps qu’il a vécu après l’inauguration de 1911 ne lui a pas non plus permis de réunir des collections d’art ou de mobilier capables de rivaliser avec celles de Peleș. On raconte pourtant que _Nababul_ aimait se vanter d’avoir, depuis le château Cantacuzino de Bușteni, une vue plus spectaculaire que celle du roi Carol Ier depuis le château de Peleș à Sinaia. Et c’est parfaitement vrai : la vue sur les falaises rocheuses des [monts Bucegi](/fr/bucegi-mountains/) depuis Bușteni est vraiment impressionnante.
 
 ## De la résidence de Nababul à l’école de Mercredi, la Nevermore Academy
 
@@ -41,6 +41,6 @@ Une grande partie du tournage de la série [Mercredi (inspirée de la franchise 
 
 ## À lire aussi
 
-- [Le château de Peleș, une superbe vitrine de la beauté de la Roumanie royale !](/fr/blog/peles-castle/)
-- [Le château de Bran](/fr/blog/bran/)
-- [Brașov, la ville que j’aime le plus](/fr/blog/brasov-kronstadt/)
+- [Le château de Peleș, une superbe vitrine de la beauté de la Roumanie royale !](/fr/peles-castle/)
+- [Le château de Bran](/fr/bran/)
+- [Brașov, la ville que j’aime le plus](/fr/brasov-kronstadt/)

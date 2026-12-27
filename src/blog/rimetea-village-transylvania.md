@@ -23,7 +23,7 @@ Reflected in the beautiful white houses that have now been restored, the village
 
 Located near the picturesque Turda Gorge, Rimetea is an excellent destination for hiking to Piatra Secuiului Peak, the ruins of the medieval fortress in the neighboring village of Coltesti, the old iron ore mines, or to the Students' Cave - it is said that it was here that Hungarian students found refuge in January 1849, during the Hungarian revolution, when the fortress of Aiud was devastated by Romanian forces, allied at the time with the Austrian imperial army.
 
-Rimetea is an excellent stopover on the rather long journey between [Sibiu](/blog/sibiu/) and [Maramureș](/blog/life-in-maramures/). On the longer tours, when I have to "break up" this long drive between Sibiu and [the magical village of Breb](/blog/breb-village-maramures/), I always recommend Rimetea as a place to stay for tourists who prefer a quiet location to Cluj, Romania's most booming city.
+Rimetea is an excellent stopover on the rather long journey between [Sibiu](/sibiu/) and [Maramureș](/life-in-maramures/). On the longer tours, when I have to "break up" this long drive between Sibiu and [the magical village of Breb](/breb-village-maramures/), I always recommend Rimetea as a place to stay for tourists who prefer a quiet location to Cluj, Romania's most booming city.
 
 ![Come to Rimetea, a hidden gem of Transylvania, a stunning white-green wonder! – photo 2](/assets/img/blog/rimetea-village-transylvania-3.jpg)
 
@@ -33,10 +33,10 @@ Rimetea is an excellent stopover on the rather long journey between [Sibiu](/blo
 
 ## Read more
 
-- [Come and check out Transylvania’s amazing culture, history and HIKING trails](/blog/hiking-transylvania-rimetea-sighisoara-biertan/)
+- [Come and check out Transylvania’s amazing culture, history and HIKING trails](/hiking-transylvania-rimetea-sighisoara-biertan/)
 - [Our tours, YOUR DESTINATIONS](/#tours)
-- [CLUJ is a great place to start or finish our tours](/blog/cluj/)
-- [SIGHISOARA, the living citadel](/blog/sighisoara/)
-- [SIBIU, the city founded by a German furrier in the 12th century](/blog/sibiu/)
-- [BRASOV is the city I love most](/blog/brasov-kronstadt/)
-- [Breb village: perfect Stay&Enjoy Maramureș](/blog/breb-village-maramures/)
+- [CLUJ is a great place to start or finish our tours](/cluj/)
+- [SIGHISOARA, the living citadel](/sighisoara/)
+- [SIBIU, the city founded by a German furrier in the 12th century](/sibiu/)
+- [BRASOV is the city I love most](/brasov-kronstadt/)
+- [Breb village: perfect Stay&Enjoy Maramureș](/breb-village-maramures/)

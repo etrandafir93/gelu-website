@@ -101,7 +101,7 @@ Il y a deux cent cinquante ans, le peintre Radu Munteanu a aussi peint ce qu’i
 
 ## À lire aussi
 
-- [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/fr/tours/maramures-saxon-heartland-7-days/)
-- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/blog/surdesti-wooden-church-maramures/)
-- [Le Maramureș rural](/fr/blog/rural-maramures/)
-- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/blog/village-breb-maramures/)
+- [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/fr/offer-maramures-transylvania-7-days/)
+- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/surdesti-wooden-church-maramures/)
+- [Le Maramureș rural](/fr/rural-maramures/)
+- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/village-breb-maramures/)

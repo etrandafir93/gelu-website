@@ -30,9 +30,9 @@ La tour de défense élevée au-dessus de l’abside au XVIe siècle.
 
 ## À lire aussi
 
-- [La Transylvanie saxonne](/fr/blog/the-saxon-transylvania/)
-- [You simply can’t get enough of castles, fortresses, fortified churches, rural life, legends and medieval history? Join our premium private 6-day tour of Transylvania.](/fr/tours/one-week-full-of-transylvania-6-days/)
+- [La Transylvanie saxonne](/fr/the-saxon-transylvania/)
+- [You simply can’t get enough of castles, fortresses, fortified churches, rural life, legends and medieval history? Join our premium private 6-day tour of Transylvania.](/fr/offer-one-week-transylvania-6-days/)
 - [Our tours, yours destinations](/fr/#tours)
-- [RURAL MARAMUREȘ and the SAXON HEARTLAND of Transylvania – 7-day tour](/fr/tours/maramures-saxon-heartland-7-days/)
-- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA – 4-day tour](/fr/tours/transfagarasan-transylvania-4-days/)
-- [CITADELS of TRANSYLVANIA – 3-day city break](/fr/tours/citadels-of-transylvania-3-days/)
+- [RURAL MARAMUREȘ and the SAXON HEARTLAND of Transylvania – 7-day tour](/fr/offer-maramures-transylvania-7-days/)
+- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA – 4-day tour](/fr/offer-transfagarasan-to-transylvania-4-days/)
+- [CITADELS of TRANSYLVANIA – 3-day city break](/fr/offer-citadels/)

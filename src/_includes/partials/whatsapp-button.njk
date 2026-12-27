@@ -8,7 +8,7 @@
 (function () {
   var a = document.getElementById("wa-card"), h1 = document.querySelector("h1");
   var t = h1 ? h1.textContent.trim() : "";
-  var msg = /^(\/fr)?\/tours\//.test(location.pathname) && t
+  var msg = /^(\/fr)?\/(offer-[a-z0-9-]+|14-days)\//.test(location.pathname) && t
     ? {{ t.waTour | dump | safe }}.replace("%T%", t)
     : {{ t.waGeneral | dump | safe }};
   a.href = a.href + "?text=" + encodeURIComponent(msg);

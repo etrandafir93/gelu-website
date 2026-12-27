@@ -9,7 +9,7 @@ wordpressId: 7583
 ---
 Among the famous painted churches of Bukovina, the Sucevita Monastery is one of the last to have been painted.
 
-The painting of Sucevita Monastery dates back to 1601. So, 64 years after the one in [Moldovita](/blog/semantron-moldovita/) (1537) and 54 years after the fresco in [Voronet](/blog/voronet/) (1547).
+The painting of Sucevita Monastery dates back to 1601. So, 64 years after the one in [Moldovita](/semantron-moldovita/) (1537) and 54 years after the fresco in [Voronet](/voronet/) (1547).
 
 ## This is the testament of Moldavian art
 
@@ -37,6 +37,6 @@ Orthodox metropolitan bishop Gheorghe Movila, one of the founders of Sucevita Mo
 
 ## Read more
 
-- [Stephen the Great’s resounding 1475 victory over the Ottomans at Vaslui](/blog/stephen-the-great-battle-of-vaslui/)
-- [Voronet, a medieval witness of piety and glory](/blog/voronet/)
-- [Romania, the most religious country in Europe](/blog/romania-the-most-religious-country-in-europe/)
+- [Stephen the Great’s resounding 1475 victory over the Ottomans at Vaslui](/stephen-the-great-battle-of-vaslui/)
+- [Voronet, a medieval witness of piety and glory](/voronet/)
+- [Romania, the most religious country in Europe](/romania-the-most-religious-country-in-europe/)

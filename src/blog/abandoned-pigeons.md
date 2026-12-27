@@ -21,6 +21,6 @@ Since then, unlike most other birds, pigeons have adapted best to our way of bei
 
 So, we don't need them anymore: poultry is tastier, we communicate instantly by mobile phone, not by notes, and we sail the oceans with GPS. But they don't know that yet so they keep coming to us.
 
-Those who plead for understanding for pigeons encourage us to take the positive side: watching them, observing them would be particularly relaxing, some scientists claim. Let's try it. Maybe it will help us relieve some of the stress of big cities, like [Bucharest](/blog/stavropoleos-monastery/), Cluj-Napoca or [Brasov](/blog/brasov-kronstadt/).
+Those who plead for understanding for pigeons encourage us to take the positive side: watching them, observing them would be particularly relaxing, some scientists claim. Let's try it. Maybe it will help us relieve some of the stress of big cities, like [Bucharest](/stavropoleos-monastery/), Cluj-Napoca or [Brasov](/brasov-kronstadt/).
 
 ![pigeons brasov](/assets/img/blog/abandoned-pigeons-1.jpg)

@@ -9,7 +9,7 @@ lang: fr
 ---
 Peintes avec une simplicité rustique, et donc réduites à l’essentiel, les peintures des églises en bois rendaient les vérités de la foi accessibles aux villageois qui ne savaient ni lire ni écrire.
 
-À l’[église de Rogoz](/fr/blog/rogoz-wooden-church/), par exemple, j’aime particulièrement cette scène où l’âme naît et est prise en charge par un ange gardien. Elle grandit, et tout au long de sa vie, elle est accompagnée – voire menée par la main – par l’ange gardien. Il la guide d’ailleurs jusqu’aux portes du Paradis, où saint Pierre se tient, la clé à la main.
+À l’[église de Rogoz](/fr/rogoz-wooden-church/), par exemple, j’aime particulièrement cette scène où l’âme naît et est prise en charge par un ange gardien. Elle grandit, et tout au long de sa vie, elle est accompagnée – voire menée par la main – par l’ange gardien. Il la guide d’ailleurs jusqu’aux portes du Paradis, où saint Pierre se tient, la clé à la main.
 
 ![L’ange gardien guide l’homme vers le Jugement dernier – photo 1](/assets/img/blog/rogoz-wooden-church-painting-guardian-angel-2.jpg)
 
@@ -49,11 +49,11 @@ Construite en bois d’orme – particulièrement résistant à l’humidité �
 
 ## À lire aussi
 
-- [Qu’est-ce qui rend l’église en bois de Rogoz, au Maramureș, si particulière ?](/fr/blog/rogoz-wooden-church/)
-- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/blog/surdesti-wooden-church-maramures/)
-- [Pâques au Maramureș](/fr/blog/sunday-easter-in-maramures/)
-- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/blog/village-breb-maramures/)
-- [Ieud – la cathédrale en bois du Maramureș](/fr/blog/ieud-wooden-church/)
-- [Le Maramureș rural](/fr/blog/rural-maramures/)
-- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/tours/maramures-saxon-heartland-7-days/)
-- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/blog/eglises-en-bois-roumanie-maramures/)
+- [Qu’est-ce qui rend l’église en bois de Rogoz, au Maramureș, si particulière ?](/fr/rogoz-wooden-church/)
+- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/surdesti-wooden-church-maramures/)
+- [Pâques au Maramureș](/fr/sunday-easter-in-maramures/)
+- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/village-breb-maramures/)
+- [Ieud – la cathédrale en bois du Maramureș](/fr/ieud-wooden-church/)
+- [Le Maramureș rural](/fr/rural-maramures/)
+- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/offer-maramures-transylvania-7-days/)
+- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/eglises-en-bois-roumanie-maramures/)

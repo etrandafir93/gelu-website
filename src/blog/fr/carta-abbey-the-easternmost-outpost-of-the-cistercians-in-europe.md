@@ -15,4 +15,4 @@ Près des monts Făgăraș de Transylvanie, l’abbaye de Cârța fut le monast�
 
 ## À lire aussi
 
-- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/fr/tours/transfagarasan-transylvania-4-days/)
+- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/fr/offer-transfagarasan-to-transylvania-4-days/)

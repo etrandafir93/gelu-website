@@ -45,9 +45,9 @@ Le père Grigore Dăncuș de Botiza poursuit ses notes :
 
 ## À lire aussi
 
-- [VIDÉO : les souvenirs traumatisants de la déportation des Juifs du Maramureș](/fr/blog/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/)
-- [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/fr/tours/maramures-saxon-heartland-7-days/)
-- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/blog/surdesti-wooden-church-maramures/)
-- [Visitez l’église en bois de Desești : un festin pour les yeux](/fr/blog/wooden-church-desesti-maramures/)
-- [Le Maramureș rural](/fr/blog/rural-maramures/)
-- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/blog/village-breb-maramures/)
+- [VIDÉO : les souvenirs traumatisants de la déportation des Juifs du Maramureș](/fr/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/)
+- [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/fr/offer-maramures-transylvania-7-days/)
+- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/surdesti-wooden-church-maramures/)
+- [Visitez l’église en bois de Desești : un festin pour les yeux](/fr/wooden-church-desesti-maramures/)
+- [Le Maramureș rural](/fr/rural-maramures/)
+- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/village-breb-maramures/)

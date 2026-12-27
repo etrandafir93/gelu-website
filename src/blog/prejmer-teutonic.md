@@ -28,9 +28,9 @@ The fortified church in Prejmer stands as a testament to Transylvanian Saxon for
 ## Read more
 
 - [Our tours, YOUR DESTINATIONS](/#tours)
-- [BRASOV is the city I love most](/blog/brasov-kronstadt/)
-- [SIGHISOARA, the living citadel](/blog/sighisoara/)
-- [SIBIU, the city founded by a German furrier in the 12th century](/blog/sibiu/)
-- [CLUJ is a great place to start or finish our tours](/blog/cluj/)
-- [Rimetea village, a stunning white-green wonder of Transylvania!](/blog/rimetea-village-transylvania/)
-- [Breb village: perfect Stay&Enjoy Maramureș](/blog/breb-village-maramures/)
+- [BRASOV is the city I love most](/brasov-kronstadt/)
+- [SIGHISOARA, the living citadel](/sighisoara/)
+- [SIBIU, the city founded by a German furrier in the 12th century](/sibiu/)
+- [CLUJ is a great place to start or finish our tours](/cluj/)
+- [Rimetea village, a stunning white-green wonder of Transylvania!](/rimetea-village-transylvania/)
+- [Breb village: perfect Stay&Enjoy Maramureș](/breb-village-maramures/)

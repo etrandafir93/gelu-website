@@ -11,7 +11,7 @@ Passer Pâques dans un village du Maramureș (nord-ouest de la Roumanie), c’es
 
 Vous redécouvrirez aussi de vieilles traditions. Vous croiserez des hommes et des femmes, des filles et des garçons en costume traditionnel, parfois hérité de leurs grands-parents. Et ils portent ces étoffes tissées à la main le plus naturellement du monde, car, pour eux, c’est la manière juste de célébrer le Jour du Seigneur. Ils ne s’habillent pas ainsi pour un « moment folklorique ». Les paysans du Maramureș ne veulent pas être des pièces de musée vivantes d’un passé révolu, mais montrer ce qu’ils ont de plus précieux et de plus beau.
 
-Cette année, les 15 et 16 avril 2023, nous avons passé Pâques dans les villages de Șurdești (pour la sainte liturgie du dimanche à l’église en bois du village, elle aussi inscrite au patrimoine mondial de l’UNESCO) et de Breb – que nous considérons comme [un lieu magique](/blog/village-breb-maramures/) pour des vacances en Roumanie.
+Cette année, les 15 et 16 avril 2023, nous avons passé Pâques dans les villages de Șurdești (pour la sainte liturgie du dimanche à l’église en bois du village, elle aussi inscrite au patrimoine mondial de l’UNESCO) et de Breb – que nous considérons comme [un lieu magique](/village-breb-maramures/) pour des vacances en Roumanie.
 
 Profitez de la vidéo et des photos !
 

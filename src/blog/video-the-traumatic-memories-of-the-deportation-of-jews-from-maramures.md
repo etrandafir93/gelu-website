@@ -19,7 +19,7 @@ The Jews who settled in the Maramureș region arrived largely following various 
 
 ## Read more
 
-- [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
-- [Surdesti wooden church: 300 years of carpentry craftsmanship](/blog/surdesti-wooden-church-maramures/)
-- [Rural MARAMUREȘ](/blog/rural-maramures/)
-- [Magical places to stay in Transylvania: BREB village](/blog/breb-village-maramures/)
+- [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/offer-maramures-transylvania-7-days/)
+- [Surdesti wooden church: 300 years of carpentry craftsmanship](/surdesti-wooden-church-maramures/)
+- [Rural MARAMUREȘ](/rural-maramures/)
+- [Magical places to stay in Transylvania: BREB village](/breb-village-maramures/)

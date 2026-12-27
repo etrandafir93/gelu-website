@@ -7,7 +7,7 @@ imageAlt: "curtea de arges monastery romania 2 (1)"
 excerpt: "150 kilometres north-east of Bucharest, Curtea de Arges is the gateway of the Transfagaran mountain road, the second capital of Wallachia in the 14th century and one of the most important and charming historical towns of"
 wordpressId: 6935
 ---
-150 kilometres north-east of Bucharest, Curtea de Arges is [the gateway of the Transfagaran mountain road](/blog/transfagarasan/), the second capital of Wallachia in the 14th century and one of the most important and charming historical towns of Romania.
+150 kilometres north-east of Bucharest, Curtea de Arges is [the gateway of the Transfagaran mountain road](/transfagarasan/), the second capital of Wallachia in the 14th century and one of the most important and charming historical towns of Romania.
 
 The Royal Town... it owes its reputation to the beautiful monastery of Curtea de Arges - a masterpiece of marble and stone. Built in 1517, with Persian, Armenian and Georgian architectural influences, this monastery was chosen in the 19th century as the burial place for the kings and queens of Romania. All of the four Romanian kings - Carol I (1839-1914), Ferdinand (1865-1927), Carol II (1893-1953) and Michael (1921-2017) - rest their eternal sleep at this monastery.
 
@@ -37,5 +37,5 @@ Basarab the Founder (1270-1352)Basarab the Founder , the first prince of the Bas
 
 ## Read more
 
-- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA - 4-day tour](/tours/transfagarasan-transylvania-4-days/)
-- [Transfagarasan. Crossing “The Alps of Transylvania”](/blog/transfagarasan/)
+- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA - 4-day tour](/offer-transfagarasan-to-transylvania-4-days/)
+- [Transfagarasan. Crossing “The Alps of Transylvania”](/transfagarasan/)

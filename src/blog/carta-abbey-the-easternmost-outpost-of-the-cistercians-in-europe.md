@@ -15,4 +15,4 @@ Close to Transylvanian Făgăraș Mountains, Cârța Abbey has been the easternm
 
 ## Read more
 
-- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/tours/transfagarasan-transylvania-4-days/)
+- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/offer-transfagarasan-to-transylvania-4-days/)

@@ -11,7 +11,7 @@ Au printemps, le village de Șurdești, au Maramureș, fête son homme le plus t
 
 C’est un rituel agraire ancien et unique, qui honore le premier père de famille parti labourer au printemps. Il est soigneusement choisi par les anciens du village deux semaines avant Pâques. Appelé _Udatoriu_ (l’homme que l’on arrose), le paysan choisi doit être marié et père d’enfants, pour que l’année soit féconde.
 
-À la fin de la messe du deuxième jour de Pâques, à [la célèbre église en bois de Șurdești (patrimoine mondial de l’UNESCO)](/fr/blog/surdesti-wooden-church-maramures/), _l’Udatoriul_ est béni par le prêtre.
+À la fin de la messe du deuxième jour de Pâques, à [la célèbre église en bois de Șurdești (patrimoine mondial de l’UNESCO)](/fr/surdesti-wooden-church-maramures/), _l’Udatoriul_ est béni par le prêtre.
 
 Loué et chanté par tous les habitants du village, le paysan est ensuite porté en procession jusque chez lui. Là, les jeunes du village doivent retrouver une pièce qu’il avait cachée auparavant dans une bûche. Une fois la pièce retrouvée, le paysan est hissé sur une petite charrette à deux roues et conduit à la rivière, où on l’arrose. À son tour, il asperge d’eau les jeunes du village.
 
@@ -31,10 +31,10 @@ Tous rentrent ensuite chez lui, où le paysan le plus travailleur du village doi
 
 ## À lire aussi
 
-- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/blog/surdesti-wooden-church-maramures/)
-- [Pâques au Maramureș](/fr/blog/sunday-easter-in-maramures/)
-- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/blog/village-breb-maramures/)
-- [Ieud – la cathédrale en bois du Maramureș](/fr/blog/ieud-wooden-church/)
-- [Le Maramureș rural](/fr/blog/rural-maramures/)
-- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/tours/maramures-saxon-heartland-7-days/)
-- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/blog/eglises-en-bois-roumanie-maramures/)
+- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/surdesti-wooden-church-maramures/)
+- [Pâques au Maramureș](/fr/sunday-easter-in-maramures/)
+- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/village-breb-maramures/)
+- [Ieud – la cathédrale en bois du Maramureș](/fr/ieud-wooden-church/)
+- [Le Maramureș rural](/fr/rural-maramures/)
+- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/offer-maramures-transylvania-7-days/)
+- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/eglises-en-bois-roumanie-maramures/)

@@ -9,12 +9,12 @@
     less: "Voir moins", more: "Lire la suite", newestIn: "Dernier récit : ", newest: "Dernier récit", play: "Lire la vidéo : ",
     place: "lieu", places: "lieux", story: "histoire", stories: "histoires", video: "vidéo", videos: "vidéos", soon: "Histoires et vidéos bientôt",
     plan: "Organiser un voyage ici", all: "Tout : ", watch: "Vidéos", storiesH: "Histoires", showAll1: "Voir les ", showAll2: " histoires", showFewer: "Voir moins",
-    none: "Rien d'ici pour le moment.", headStories: "Histoires et vidéos : ", pick: "Choisir un lieu", planUrl: "/fr/plan-my-trip/", lbLabel: "Visionneuse de documents", lbClose: "Fermer"
+    none: "Rien d'ici pour le moment.", headStories: "Histoires et vidéos : ", pick: "Choisir un lieu", planUrl: "/fr/contact/", lbLabel: "Visionneuse de documents", lbClose: "Fermer"
   } : {
     less: "Show less", more: "Read more", newestIn: "Newest in ", newest: "Newest story", play: "Play video: ",
     place: "place", places: "places", story: "story", stories: "stories", video: "video", videos: "videos", soon: "Stories and videos coming soon",
     plan: "Plan a trip here", all: "All ", watch: "Watch", storiesH: "Stories", showAll1: "Show all ", showAll2: " stories", showFewer: "Show fewer",
-    none: "Nothing from here yet.", headStories: "Stories and videos from ", pick: "Pick a place", planUrl: "/plan-my-trip/", lbLabel: "Document viewer", lbClose: "Close"
+    none: "Nothing from here yet.", headStories: "Stories and videos from ", pick: "Pick a place", planUrl: "/contact/", lbLabel: "Document viewer", lbClose: "Close"
   };
 
   // --- Mobile menu -------------------------------------------------------

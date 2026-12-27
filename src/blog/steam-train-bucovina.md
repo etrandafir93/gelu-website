@@ -29,7 +29,7 @@ The short route is 5 km long. Pulled by a small electric engine, the train stops
 
 ![moldovita-monastery-bucovina-unesco-painted-churches-romania](/assets/img/blog/steam-train-bucovina-2.jpg)
 
-The Orthodox nunnery of Moldovita's beautiful church was built in 1532 and is one of eight Romanian painted churches on the UNESCO World Heritage List.the famous Moldovita Monastery , whose painted church is [a UNESCO World Heritage Site](/blog/semantron-moldovita/).
+The Orthodox nunnery of Moldovita's beautiful church was built in 1532 and is one of eight Romanian painted churches on the UNESCO World Heritage List.the famous Moldovita Monastery , whose painted church is [a UNESCO World Heritage Site](/semantron-moldovita/).
 
 ![steam train bucovina moldovita](/assets/img/blog/steam-train-bucovina-3.jpg)
 
@@ -37,10 +37,10 @@ The Orthodox nunnery of Moldovita's beautiful church was built in 1532 and is on
 
 ## Read more
 
-- [VIDEO: An uplifting prayer call from the vibrant Semantron at MOLDOVITA!](/blog/semantron-moldovita/)
-- [The UNESCO listing for SUCEVITA is for its amazing mural painting](/blog/sucevita-unesco-masterpiece-mural-painting/)
-- [VORONET monastery, a medieval witness of piety and glory](/blog/voronet/)
-- [VIDEO. Stephen the Great’s resounding 1475 victory over the Ottomans at Vaslui](/blog/stephen-the-great-battle-of-vaslui/)
-- [A Jewish cemetery in Bukovina tells the “doctor of the poor” story of Isak Lehrer](/blog/jewish-cemetery-bucovina-doctor-of-the-poor/)
-- [IASI city is a really nice place to start or finish!](/blog/why-not-choose-iasi-to-start-or-end-your-tour-with-us/)
+- [VIDEO: An uplifting prayer call from the vibrant Semantron at MOLDOVITA!](/semantron-moldovita/)
+- [The UNESCO listing for SUCEVITA is for its amazing mural painting](/sucevita-unesco-masterpiece-mural-painting/)
+- [VORONET monastery, a medieval witness of piety and glory](/voronet/)
+- [VIDEO. Stephen the Great’s resounding 1475 victory over the Ottomans at Vaslui](/stephen-the-great-battle-of-vaslui/)
+- [A Jewish cemetery in Bukovina tells the “doctor of the poor” story of Isak Lehrer](/jewish-cemetery-bucovina-doctor-of-the-poor/)
+- [IASI city is a really nice place to start or finish!](/why-not-choose-iasi-to-start-or-end-your-tour-with-us/)
 - [Our tours, YOUR DESTINATIONS](/#tours)

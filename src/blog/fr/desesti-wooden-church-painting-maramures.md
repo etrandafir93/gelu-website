@@ -11,7 +11,7 @@ L’église en bois de Desești est réputée pour ses peintures murales intéri
 
 ![L’église en bois de Desești, Maramureș, UNESCO](/assets/img/blog/desesti-wooden-church-painting-maramures-1.jpg)
 
-Parmi les églises en bois du Maramureș, des peintures murales aussi bien conservées ne se trouvent que dans l’[église de Rogoz, la plus ancienne église en bois du Maramureș, au sud de Desești, dans le pays de Lăpuș – la porte d’entrée du Maramureș historique. Village de Rogoz](/fr/blog/rogoz-wooden-church/), et ici, à
+Parmi les églises en bois du Maramureș, des peintures murales aussi bien conservées ne se trouvent que dans l’[église de Rogoz, la plus ancienne église en bois du Maramureș, au sud de Desești, dans le pays de Lăpuș – la porte d’entrée du Maramureș historique. Village de Rogoz](/fr/rogoz-wooden-church/), et ici, à
 
 ![L’église en bois de Desești sur sa colline, Maramureș, UNESCO, Roumanie](/assets/img/blog/desesti-wooden-church-painting-maramures-3.jpg)
 
@@ -49,7 +49,7 @@ Adam et Ève au jardin d’Éden : la tentation et le châtiment.
 
 La femme répondit au serpent : Nous mangeons du fruit des arbres du jardin ; mais du fruit de l’arbre qui est au milieu du jardin, Dieu a dit : Vous n’en mangerez pas et vous n’y toucherez pas, sinon vous mourrez. Le serpent dit à la femme : Vous ne mourrez pas du tout ! Mais Dieu sait que, le jour où vous en mangerez, vos yeux s’ouvriront et vous serez comme des dieux, connaissant le bien et le mal. La femme vit que l’arbre était bon à manger, séduisant à regarder et désirable pour acquérir l’intelligence. Elle prit de son fruit et en mangea ; elle en donna aussi à son mari, qui était avec elle, et il en mangea. Alors leurs yeux à tous deux s’ouvrirent, et ils surent qu’ils étaient nus ; ils cousirent des feuilles de figuier et s’en firent des pagnes.
 
-Pour moi, l’église de Desești figure parmi les trois plus belles églises en bois du Maramureș, avec celles de [Șurdești](/fr/blog/surdesti-wooden-church-maramures/) et de [Rogoz](/fr/blog/rogoz-wooden-church/). Appelez-moi, et nous irons découvrir ensemble ce joyau de la campagne du Maramureș.
+Pour moi, l’église de Desești figure parmi les trois plus belles églises en bois du Maramureș, avec celles de [Șurdești](/fr/surdesti-wooden-church-maramures/) et de [Rogoz](/fr/rogoz-wooden-church/). Appelez-moi, et nous irons découvrir ensemble ce joyau de la campagne du Maramureș.
 
 ![L’église en bois de Desești, Maramureș, UNESCO](/assets/img/blog/desesti-wooden-church-painting-maramures-19.jpg)
 
@@ -63,13 +63,13 @@ Pour moi, l’église de Desești figure parmi les trois plus belles églises en
 
 ## À lire aussi
 
-- [Visitez l’église en bois de Desești : un festin pour les yeux](/fr/blog/wooden-church-desesti-maramures/)
-- [Qu’est-ce qui rend l’église en bois de Rogoz, au Maramureș, si particulière ?](/fr/blog/rogoz-wooden-church/)
-- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/blog/surdesti-wooden-church-maramures/)
-- [Pâques au Maramureș](/fr/blog/sunday-easter-in-maramures/)
-- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/blog/village-breb-maramures/)
-- [Vasile, la mémoire vivante du village de Breb](/fr/blog/vasile-is-the-living-memory-of-breb-village/)
-- [Ieud – la cathédrale en bois du Maramureș](/fr/blog/ieud-wooden-church/)
-- [Le Maramureș rural](/fr/blog/rural-maramures/)
-- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/tours/maramures-saxon-heartland-7-days/)
-- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/blog/eglises-en-bois-roumanie-maramures/)
+- [Visitez l’église en bois de Desești : un festin pour les yeux](/fr/wooden-church-desesti-maramures/)
+- [Qu’est-ce qui rend l’église en bois de Rogoz, au Maramureș, si particulière ?](/fr/rogoz-wooden-church/)
+- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/surdesti-wooden-church-maramures/)
+- [Pâques au Maramureș](/fr/sunday-easter-in-maramures/)
+- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/village-breb-maramures/)
+- [Vasile, la mémoire vivante du village de Breb](/fr/vasile-is-the-living-memory-of-breb-village/)
+- [Ieud – la cathédrale en bois du Maramureș](/fr/ieud-wooden-church/)
+- [Le Maramureș rural](/fr/rural-maramures/)
+- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/offer-maramures-transylvania-7-days/)
+- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/eglises-en-bois-roumanie-maramures/)

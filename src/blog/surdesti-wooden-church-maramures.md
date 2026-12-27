@@ -33,13 +33,13 @@ It was painted at the end of eighteenth century by another local - Stefan from S
 
 ## Read more
 
-- [##### Visit the Desesti wooden church to feast your eyes](/blog/wooden-church-desesti-maramures/)
-- [##### What makes the wooden church of Rogoz, Maramureș, so special?](/blog/rogoz-wooden-church/)
-- [##### The Desesti wooden church’s paintings are joyful and simple](/blog/desesti-wooden-church-painting-maramures/)
-- [##### Easter Sunday in Maramureș](/blog/sunday-easter-in-maramures/)
-- [##### Breb village. Magical place to stay in Maramureș](/blog/breb-village-maramures/)
-- [##### Vasile is the living memory of Breb village](/blog/vasile-is-the-living-memory-of-breb-village/)
-- [##### Ieud – the Wooden Cathedral of Maramureș](/blog/ieud-wooden-church/)
-- [##### Visiting Maramureș is like travelling in time...](/blog/rural-maramures/)
-- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/tours/maramures-saxon-heartland-7-days/)
-- [##### MARAMUREȘ: The wooden churches of Romanian peasants' faith](/blog/wooden-churches-maramures/)
+- [##### Visit the Desesti wooden church to feast your eyes](/wooden-church-desesti-maramures/)
+- [##### What makes the wooden church of Rogoz, Maramureș, so special?](/rogoz-wooden-church/)
+- [##### The Desesti wooden church’s paintings are joyful and simple](/desesti-wooden-church-painting-maramures/)
+- [##### Easter Sunday in Maramureș](/sunday-easter-in-maramures/)
+- [##### Breb village. Magical place to stay in Maramureș](/breb-village-maramures/)
+- [##### Vasile is the living memory of Breb village](/vasile-is-the-living-memory-of-breb-village/)
+- [##### Ieud – the Wooden Cathedral of Maramureș](/ieud-wooden-church/)
+- [##### Visiting Maramureș is like travelling in time...](/rural-maramures/)
+- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/offer-maramures-transylvania-7-days/)
+- [##### MARAMUREȘ: The wooden churches of Romanian peasants' faith](/wooden-churches-maramures/)

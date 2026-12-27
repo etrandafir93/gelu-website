@@ -7,7 +7,7 @@ imageAlt: "nature, Bucegi, télécabine, Carpates, hiver"
 excerpt: "La Transylvanie nous apparaît comme un immense plateau dominé par de vastes pâturages, bien défendu par les montagnes qui montent la garde."
 lang: fr
 ---
-Bordée au sud par les monts Făgăraș – les _Alpes de Transylvanie_, que traverse la spectaculaire route alpine [Transfăgărășan](/fr/blog/transfagarasan/) –, à l’ouest par les monts Apuseni et à l’est par les monts Harghita, la Transylvanie nous apparaît comme un immense plateau dominé par de vastes pâturages, bien défendu par les montagnes qui montent la garde.
+Bordée au sud par les monts Făgăraș – les _Alpes de Transylvanie_, que traverse la spectaculaire route alpine [Transfăgărășan](/fr/transfagarasan/) –, à l’ouest par les monts Apuseni et à l’est par les monts Harghita, la Transylvanie nous apparaît comme un immense plateau dominé par de vastes pâturages, bien défendu par les montagnes qui montent la garde.
 
 ![monts Apuseni, Carpates](/assets/img/blog/unspoiled-nature-2.jpg)
 
@@ -29,4 +29,4 @@ Bordée au sud par les monts Făgăraș – les _Alpes de Transylvanie_, que tra
 
 ## À lire aussi
 
-- [Contact us](/fr/plan-my-trip/)
+- [Contact us](/fr/contact/)

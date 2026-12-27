@@ -11,13 +11,13 @@ Prince Charles stepped in at a crucial moment to save Romanian monuments and vil
 
 Back in 1989, Prince Charles spoke up against the Romanian communist dictator Nicolae Ceaușescu, who was planning to demolish 8,000 Romanian villages and to move the peasants into apartment blocks. The future monarch of Great Britain stifled in ridicule the ”new agrarian revolution” of Nicolae Ceausescu.
 
-Most of King Charles’ ties with Romania are widely known. He bought an old Saxon household in [Viscri village](/blog/viscri/). He also has a property at the Zălan Valley.
+Most of King Charles’ ties with Romania are widely known. He bought an old Saxon household in [Viscri village](/viscri/). He also has a property at the Zălan Valley.
 
 Prince Charles found out as a child that his father had a close bond to our last Romanian monarch. Prince Consort Philip – husband of Queen Elizabeth II – and King Michael of Romania were cousins. They spent holidays together, in the ’20s. As kids, they enjoyed the Black Sea coast or the rolling hills of Transylvania.
 
 On top of that, Prince Charles has traced his roots to Transylvania and Wallachia. His grandmother, Marie of Teck, was related to a Hungarian contess from Transylvania and, by her, to the rulers of Wallachia. And this goes all the way back to [the 15th-century Wallachian Prince Vlad ”The Impaler”](https://www.snopes.com/fact-check/king-charles-vlad-the-impaler/).
 
-As regards [Prince Charles’ Romanian connection](/blog/prince-charles-supports-romanian-tourism-video/), it is still less well known an initiative he took in 1989. Unusually for a royal, Prince Charles publicly criticized the communist plan of ”villages’ systematization”. Prince Charles charged that ”President Ceausescu has embarked on the wholesale destruction of his country’s cultural and human heritage”.
+As regards [Prince Charles’ Romanian connection](/prince-charles-supports-romanian-tourism-video/), it is still less well known an initiative he took in 1989. Unusually for a royal, Prince Charles publicly criticized the communist plan of ”villages’ systematization”. Prince Charles charged that ”President Ceausescu has embarked on the wholesale destruction of his country’s cultural and human heritage”.
 
 The little-known story of one of Prince Charles’ connections with Romania: his ’89 inspiring call to save Romania’s villages
 
@@ -84,6 +84,6 @@ Back in 1989, Prince Charles spoke up against the Romanian communist dictator Ni
 ## Read more
 
 - [Our tours, YOUR DESTINATIONS](/#tours)
-- [Prince Charles supports Romanian tourism in an powerful VIDEO](/blog/prince-charles-supports-romanian-tourism-video/)
-- [Viscri became the famous of Transylvania; it captivated Prince Charles](/blog/viscri/)
-- [A moving Viscri inscription reflects a life shaped by prayer](/blog/viscri-house-inscription/)
+- [Prince Charles supports Romanian tourism in an powerful VIDEO](/prince-charles-supports-romanian-tourism-video/)
+- [Viscri became the famous of Transylvania; it captivated Prince Charles](/viscri/)
+- [A moving Viscri inscription reflects a life shaped by prayer](/viscri-house-inscription/)

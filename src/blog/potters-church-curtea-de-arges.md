@@ -17,5 +17,5 @@ While in the Royal Town of Curtea de Arges for visiting the impressive monastery
 
 ## Read more
 
-- [##### The Royal Town – Curtea de Arges](/blog/the-royal-town-curtea-de-arges/)
-- [##### Transfagarasan. Crossing “The Alps of Transylvania”](/blog/transfagarasan/)
+- [##### The Royal Town – Curtea de Arges](/the-royal-town-curtea-de-arges/)
+- [##### Transfagarasan. Crossing “The Alps of Transylvania”](/transfagarasan/)

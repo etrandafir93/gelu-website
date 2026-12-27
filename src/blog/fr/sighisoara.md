@@ -25,6 +25,6 @@ Vlad est né dans la maison jaune voisine de la célèbre tour de l’Horloge de
 
 ## À lire aussi
 
-- [Venez découvrir la culture, l’histoire et les sentiers de randonnée de la Transylvanie](/fr/blog/hiking-transylvania-rimetea-sighisoara-biertan/)
-- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/blog/rimetea-village-transylvania/)
+- [Venez découvrir la culture, l’histoire et les sentiers de randonnée de la Transylvanie](/fr/hiking-transylvania-rimetea-sighisoara-biertan/)
+- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/rimetea-village-transylvania/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)

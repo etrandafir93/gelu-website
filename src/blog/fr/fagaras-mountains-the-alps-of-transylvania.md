@@ -9,8 +9,8 @@ lang: fr
 ---
 Avec huit sommets de plus de 2 500 m, les monts Făgăraș sont les plus hauts de Roumanie. La crête de 75 km est bordée à l’ouest par la vallée de l’Olt (col de la Tour Rouge) et à l’est par le col de Bran. Le plus haut sommet est le Moldoveanu, à 2 544 m, tandis que le plus impressionnant est le Negoiu, à 2 535 m.
 
-[Sur la route de montagne TRANSFĂGĂRĂȘAN, au CŒUR de la Transylvanie SAXONNE : circuit de 4 jours (3 nuits)](/fr/tours/transfagarasan-transylvania-4-days/)
-[Traverser « les Alpes de Transylvanie »](/fr/blog/transfagarasan/)
+[Sur la route de montagne TRANSFĂGĂRĂȘAN, au CŒUR de la Transylvanie SAXONNE : circuit de 4 jours (3 nuits)](/fr/offer-transfagarasan-to-transylvania-4-days/)
+[Traverser « les Alpes de Transylvanie »](/fr/transfagarasan/)
 
 ![Făgăraș, Călțun, Negoiu](/assets/img/blog/fagaras-mountains-the-alps-of-transylvania-1.jpg)
 

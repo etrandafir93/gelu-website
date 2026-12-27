@@ -61,5 +61,5 @@ Or we can take a speedboat along the ‘Delta Highway’—the Sulina Canal—fr
 
 ## Read more
 
-- [How I became friends with the best private boat guide in the Danube Delta](/blog/private-boat-guide-danube-delta/)
+- [How I became friends with the best private boat guide in the Danube Delta](/private-boat-guide-danube-delta/)
 - [Our tours, YOUR DESTINATIONS](/#tours)

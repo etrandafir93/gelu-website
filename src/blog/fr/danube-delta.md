@@ -61,5 +61,5 @@ Ou bien nous prenons un bateau rapide sur l’« autoroute du Delta » – le 
 
 ## À lire aussi
 
-- [Mon ami, le meilleur guide en bateau du delta du Danube](/fr/blog/private-boat-guide-danube-delta/)
+- [Mon ami, le meilleur guide en bateau du delta du Danube](/fr/private-boat-guide-danube-delta/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)

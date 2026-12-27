@@ -14,7 +14,7 @@ Voyager dans le passé sans machine à remonter le temps
 
 Prière du rosaire récité quotidiennement par les femmes du village d’Ieud, dans la région de Maramureș.
 
-Outre la beauté [des églises en bois](/blog/eglises-en-bois-roumanie-maramures/) et ses paysages, mis à part le caractère unique du [« Cimetière joyeux »](/blog/merry-cemetery-sapanta-maramures/) de Sapanta, le principal attrait de Maramureș c’est ses habitants.
+Outre la beauté [des églises en bois](/eglises-en-bois-roumanie-maramures/) et ses paysages, mis à part le caractère unique du [« Cimetière joyeux »](/merry-cemetery-sapanta-maramures/) de Sapanta, le principal attrait de Maramureș c’est ses habitants.
 
 ## Aimables, chaleureux et très curieux
 
@@ -22,7 +22,7 @@ Ils vous poseront certainement la question de savoir d’où vous venez. Si vous
 
 Lors de nos tours privés dans la région de Maramureș, nous rendons souvent visite à Vasile, un chroniqueur local du village de Breb, qui collectionne des photographies et tient un journal du village depuis les années 1980, [Maria](https://www.youtube.com/shorts/ZvhOT-OcmHU),
 
-Maria, une excellente cuisinière toujours souriante, prête à nous donner des cours culinaires, Ana, qui continue de tisser à l’ancienne, ou encore [leana et ses parents](/blog/faces-maramures/), qui exploitent avec succès et rentabilité d’anciennes installations hydrauliques pour le traitement de la laine.
+Maria, une excellente cuisinière toujours souriante, prête à nous donner des cours culinaires, Ana, qui continue de tisser à l’ancienne, ou encore [leana et ses parents](/faces-maramures/), qui exploitent avec succès et rentabilité d’anciennes installations hydrauliques pour le traitement de la laine.
 
 ## Attractions
 
@@ -36,7 +36,7 @@ Nous nous arrêterons bien sûr au Cimetière joyeux de Săpânța, unique au mo
 
 À Sighetul Marmației, lieu de naissance du lauréat du prix Nobel de la paix Ellie Wiesel, nous en apprendrons également davantage sur la communauté juive qui avait laissé son empreinte dans la région avant la Seconde Guerre mondiale.
 
-Embarquez dans notre machine à voyager dans le temps pour découvrir [MARAMUREȘ et le COEUR SAXON de la Transylvanie lors d’un tour de 7 jours](/tours/maramures-saxon-heartland-7-days/), ou lors du [GRAND TOUR de 14 jours en Roumanie](/tours/transylvania-maramures-bukovina-14-days/). D’autres l’ont fait et ne le regrettent pas :
+Embarquez dans notre machine à voyager dans le temps pour découvrir [MARAMUREȘ et le COEUR SAXON de la Transylvanie lors d’un tour de 7 jours](/offer-maramures-transylvania-7-days/), ou lors du [GRAND TOUR de 14 jours en Roumanie](/14-days/). D’autres l’ont fait et ne le regrettent pas :
 
 Jetez un œil à quelques-unes des vidéos que nous avons tournées lors de nos voyages dans la région de Maramureș.
 

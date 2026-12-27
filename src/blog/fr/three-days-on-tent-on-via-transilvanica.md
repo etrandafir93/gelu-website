@@ -9,13 +9,13 @@ lang: fr
 ---
 Trois jours sous la tente sur la Via Transilvanica
 
-De [la citadelle de Sighișoara, patrimoine mondial de l’UNESCO,](/fr/blog/sighisoara/) à [l’église fortifiée de Biertan, également classée à l’UNESCO](/fr/blog/biertan/) – [le pays des Saxons](/fr/blog/the-saxon-transylvania/), au cœur de la Roumanie.
+De [la citadelle de Sighișoara, patrimoine mondial de l’UNESCO,](/fr/sighisoara/) à [l’église fortifiée de Biertan, également classée à l’UNESCO](/fr/biertan/) – [le pays des Saxons](/fr/the-saxon-transylvania/), au cœur de la Roumanie.
 
 ![Via Transilvanica – Mălâncrav](/assets/img/blog/three-days-on-tent-on-via-transilvanica-1.jpg)
 
 **Jour 1** Sighișoara – plateau de Breite (réserve de chênes multiséculaires) – village de Stejărenii
-**Jour 2** Village de Stejărenii – Criș – Florești – [village de Mălâncrav](/fr/blog/malancravs-medieval-church-frescoes/)
-**Jour 3** Village de Mălâncrav – Noul Săsesc – Copșa Mare – [village de Biertan](/fr/blog/biertan/).
+**Jour 2** Village de Stejărenii – Criș – Florești – [village de Mălâncrav](/fr/malancravs-medieval-church-frescoes/)
+**Jour 3** Village de Mălâncrav – Noul Săsesc – Copșa Mare – [village de Biertan](/fr/biertan/).
 
 ![Randonnée sur la Via Transilvanica – photo 2](/assets/img/blog/three-days-on-tent-on-via-transilvanica-2.jpg)
 
@@ -47,7 +47,7 @@ La citadelle de Sighișoara, notre point de départ sur la Via Transilvanica
 
 ## À lire aussi
 
-- [Venez découvrir la culture, l’histoire et les sentiers de randonnée de la Transylvanie](/fr/blog/hiking-transylvania-rimetea-sighisoara-biertan/)
-- [Sighișoara, la citadelle vivante](/fr/blog/sighisoara/)
-- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/blog/rimetea-village-transylvania/)
+- [Venez découvrir la culture, l’histoire et les sentiers de randonnée de la Transylvanie](/fr/hiking-transylvania-rimetea-sighisoara-biertan/)
+- [Sighișoara, la citadelle vivante](/fr/sighisoara/)
+- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/rimetea-village-transylvania/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)

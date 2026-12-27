@@ -11,7 +11,7 @@ The wooden church in Desesti is renowned for the well-preserved interior murals.
 
 ![desesti wooden church maramures unesco](/assets/img/blog/desesti-wooden-church-painting-maramures-1.jpg)
 
-Among the wooden churches of Maramureș, such well-preserved murals are found only in [church of Rogoz, the oldest wooden church of Maramureș, is south of Desesti, in the Lăpus area—the gateway to historic Maramureș. Rogoz village](/blog/rogoz-wooden-church/) , and here, in
+Among the wooden churches of Maramureș, such well-preserved murals are found only in [church of Rogoz, the oldest wooden church of Maramureș, is south of Desesti, in the Lăpus area—the gateway to historic Maramureș. Rogoz village](/rogoz-wooden-church/) , and here, in
 
 ![desesti-wooden-church-hilltop-maramures-unesco-romania](/assets/img/blog/desesti-wooden-church-painting-maramures-3.jpg)
 
@@ -49,7 +49,7 @@ Adam and Eve in the Garden of Eden - the temptation and the punishment.
 
 The woman answered the snake: We may eat of the fruit of the trees in the garden; it is only about the fruit of the tree in the middle of the garden that God said, ‘You shall not eat it or even touch it, or else you will die.’ But the snake said to the woman: You certainly will not die! God knows well that when you eat of it your eyes will be opened and you will be like gods, who know good and evil. The woman saw that the tree was good for food and pleasing to the eyes, and the tree was desirable for gaining wisdom. So she took some of its fruit and ate it; and she also gave some to her husband, who was with her, and he ate it. Then the eyes of both of them were opened, and they knew that they were naked; so they sewed fig leaves together and made loincloths for themselves.
 
-For me, the church in Desesti ranks among the top three wooden churches in Maramureș, alongside those in [Surdesti](/blog/surdesti-wooden-church-maramures/) and [Rogoz](/blog/rogoz-wooden-church/). Just give me a call, and we can discover this gem of the Maramureș countryside together.
+For me, the church in Desesti ranks among the top three wooden churches in Maramureș, alongside those in [Surdesti](/surdesti-wooden-church-maramures/) and [Rogoz](/rogoz-wooden-church/). Just give me a call, and we can discover this gem of the Maramureș countryside together.
 
 ![desesti wooden church maramures unesco](/assets/img/blog/desesti-wooden-church-painting-maramures-19.jpg)
 
@@ -63,13 +63,13 @@ For me, the church in Desesti ranks among the top three wooden churches in Maram
 
 ## Read more
 
-- [Visit the Desesti wooden church to feast your eyes](/blog/wooden-church-desesti-maramures/)
-- [What makes the wooden church of Rogoz, Maramureș, so special?](/blog/rogoz-wooden-church/)
-- [Surdesti wooden church: 300 years of carpentry craftsmanship](/blog/surdesti-wooden-church-maramures/)
-- [Easter Sunday in Maramureș](/blog/sunday-easter-in-maramures/)
-- [Breb village. Magical place to stay in Maramureș](/blog/breb-village-maramures/)
-- [Vasile is the living memory of Breb village](/blog/vasile-is-the-living-memory-of-breb-village/)
-- [##### Ieud – the Wooden Cathedral of Maramureș](/blog/ieud-wooden-church/)
-- [##### Visiting Maramureș is like travelling in time...](/blog/rural-maramures/)
-- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/tours/maramures-saxon-heartland-7-days/)
-- [##### MARAMUREȘ: The wooden churches of Romanian peasants' faith](/blog/wooden-churches-maramures/)
+- [Visit the Desesti wooden church to feast your eyes](/wooden-church-desesti-maramures/)
+- [What makes the wooden church of Rogoz, Maramureș, so special?](/rogoz-wooden-church/)
+- [Surdesti wooden church: 300 years of carpentry craftsmanship](/surdesti-wooden-church-maramures/)
+- [Easter Sunday in Maramureș](/sunday-easter-in-maramures/)
+- [Breb village. Magical place to stay in Maramureș](/breb-village-maramures/)
+- [Vasile is the living memory of Breb village](/vasile-is-the-living-memory-of-breb-village/)
+- [##### Ieud – the Wooden Cathedral of Maramureș](/ieud-wooden-church/)
+- [##### Visiting Maramureș is like travelling in time...](/rural-maramures/)
+- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/offer-maramures-transylvania-7-days/)
+- [##### MARAMUREȘ: The wooden churches of Romanian peasants' faith](/wooden-churches-maramures/)

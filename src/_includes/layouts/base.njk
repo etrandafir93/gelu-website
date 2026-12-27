@@ -6,18 +6,16 @@
 {%- set altHref = page.url | altUrl(lang or 'en') -%}
 <title>{{ title }}</title>
 <meta name="description" content="{{ description }}">
-{# While the old WordPress site is still live, search engines should treat it as the original.
-   oldPath is the matching address there; pages without one get no canonical. #}
-{% if oldPath %}<link rel="canonical" href="{{ site.url }}{{ oldPath }}">{% endif %}
+{# Every page is its own canonical. Addresses match the old WordPress site, so nothing moves when the domain switches. #}
+{% if page.url != '/404.html' %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">{% endif %}
 {% if altHref %}{% set enHref = altHref if lang == 'fr' else page.url %}{% set frHref = page.url if lang == 'fr' else altHref %}<link rel="alternate" hreflang="en" href="{{ site.url }}{{ enHref }}">
 <link rel="alternate" hreflang="fr" href="{{ site.url }}{{ frHref }}">
 <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ enHref }}">
-{% endif %}{% if lang == 'fr' and not oldPath %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">
-<meta property="og:locale" content="fr_FR">
+{% endif %}{% if lang == 'fr' %}<meta property="og:locale" content="fr_FR">
 {% endif %}<meta property="og:type" content="{{ ogType or 'website' }}">
 <meta property="og:title" content="{{ title }}">
 <meta property="og:description" content="{{ description }}">
-{% if oldPath %}<meta property="og:url" content="{{ site.url }}{{ oldPath }}">{% endif %}
+{% if page.url != '/404.html' %}<meta property="og:url" content="{{ site.url }}{{ page.url }}">{% endif %}
 {% if ogImage %}<meta property="og:image" content="{{ site.url }}{{ ogImage }}">{% endif %}
 <link rel="icon" href="/assets/img/favicon.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">

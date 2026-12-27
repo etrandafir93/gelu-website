@@ -9,7 +9,7 @@ wordpressId: 5381
 ---
 I just love Stavropoleos, the sweet little church right in the heart of the city. It’s now home to a community of nuns, and it’s a highlight of my tours of Bucharest.
 
-We usually end our guided tours of Romania with a visit to Bucharest. Once we’ve explored the incredible **[Saxon fortresses and villages](/blog/the-saxon-transylvania/)** in Transylvania, taken in the charming wooden churches in **[rural Maramureș](/blog/life-in-maramures/)**, marveled at **[Bukovina’s painted churches](/blog/voronet/)**, and soaked up the magic of the Danube Delta, what else can you show tourists in Bucharest?
+We usually end our guided tours of Romania with a visit to Bucharest. Once we’ve explored the incredible **[Saxon fortresses and villages](/the-saxon-transylvania/)** in Transylvania, taken in the charming wooden churches in **[rural Maramureș](/life-in-maramures/)**, marveled at **[Bukovina’s painted churches](/voronet/)**, and soaked up the magic of the Danube Delta, what else can you show tourists in Bucharest?
 
 Bucharest, the city once known as “Little Paris” of the Balkans, was, unfortunately, mutilated by Nicolae Ceausescu. At the end of a guided tour, a visit to the so-called People’s House/Palace of Parliament – the megalomaniac project of the last Communist dictator which whether, whether we like it or not, has becam a tourist attraction – risks spoiling the charm of Transylvania, Maramureș, Bukovina and the Danube Delta already visited. On top of all that, our tourists are getting tired at the end of the tour, too! They just want to settle their thoughts and impressions before heading home. And the lovely church of the Stavropoleos monastery of nuns is the perfect place for this.
 

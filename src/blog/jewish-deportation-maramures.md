@@ -45,9 +45,9 @@ Father Grigore Dăncuș from Botiza continues his diary notes:
 
 ## Read more
 
-- [VIDEO: The traumatic memories of the deportation of Jews from Maramureș](/blog/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/)
-- [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
-- [Surdesti wooden church: 300 years of carpentry craftsmanship](/blog/surdesti-wooden-church-maramures/)
-- [Visit the Desesti wooden church to feast your eyes](/blog/wooden-church-desesti-maramures/)
-- [Rural MARAMUREȘ](/blog/rural-maramures/)
-- [Magical places to stay in Transylvania: BREB village](/blog/breb-village-maramures/)
+- [VIDEO: The traumatic memories of the deportation of Jews from Maramureș](/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/)
+- [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/offer-maramures-transylvania-7-days/)
+- [Surdesti wooden church: 300 years of carpentry craftsmanship](/surdesti-wooden-church-maramures/)
+- [Visit the Desesti wooden church to feast your eyes](/wooden-church-desesti-maramures/)
+- [Rural MARAMUREȘ](/rural-maramures/)
+- [Magical places to stay in Transylvania: BREB village](/breb-village-maramures/)

@@ -7,7 +7,7 @@ imageAlt: "moldovita monastery semantron unesco romania (1)"
 excerpt: "Built in 1532, the church of Moldovita nunnery is among the eight painted churches on UNESCO World Heritage list."
 wordpressId: 6967
 ---
-Built in 1532 by Petru Rares, the son of the famous [Moldavian prince Stephen the Great](/blog/stephen-the-great-battle-of-vaslui/), the church of the Orthodox convent of Moldovita is among the eight Romanian painted churches included on UNESCO World Heritage list.
+Built in 1532 by Petru Rares, the son of the famous [Moldavian prince Stephen the Great](/stephen-the-great-battle-of-vaslui/), the church of the Orthodox convent of Moldovita is among the eight Romanian painted churches included on UNESCO World Heritage list.
 
 The wood piece is a _semantron_. Monks and nuns use it to call people to church before a liturgical service. All those in the monastery or the convent and nearby would know that a church service is going to start.
 
@@ -29,7 +29,7 @@ The wood piece is a _semantron_. Monks and nuns use it to call people to church 
 
 ## Read more
 
-- [The UNESCO listing for Sucevita is for its amazing mural painting](/blog/sucevita-unesco-masterpiece-mural-painting/)
-- [Stephen the Great’s resounding 1475 victory over the Ottomans at Vaslui](/blog/stephen-the-great-battle-of-vaslui/)
-- [Voronet, a medieval witness of piety and glory](/blog/voronet/)
-- [Romania, the most religious country in Europe](/blog/romania-the-most-religious-country-in-europe/)
+- [The UNESCO listing for Sucevita is for its amazing mural painting](/sucevita-unesco-masterpiece-mural-painting/)
+- [Stephen the Great’s resounding 1475 victory over the Ottomans at Vaslui](/stephen-the-great-battle-of-vaslui/)
+- [Voronet, a medieval witness of piety and glory](/voronet/)
+- [Romania, the most religious country in Europe](/romania-the-most-religious-country-in-europe/)

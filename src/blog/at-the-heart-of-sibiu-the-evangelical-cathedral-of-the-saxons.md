@@ -23,5 +23,5 @@ When you visit the evangelical cathedral, feel free to get in touch with Linus, 
 
 ## Read more
 
-- [4-DAY PRIVATE TOUR: On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/tours/transfagarasan-transylvania-4-days/)
-- [SIBIU – Hermannstadt](/blog/sibiu/)
+- [4-DAY PRIVATE TOUR: On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/offer-transfagarasan-to-transylvania-4-days/)
+- [SIBIU – Hermannstadt](/sibiu/)

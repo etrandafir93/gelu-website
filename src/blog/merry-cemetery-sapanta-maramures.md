@@ -11,11 +11,11 @@ In 1935, a local popular artist has started to carve and paint in vivid colors t
 
 It has resulted in a joyful collection of naive drawings and funny, short stories – the Merry Cemetery of Sapânta.
 
-## Read [the funniest epitaph.](/blog/epitaph-merry-cemetery/)
+## Read [the funniest epitaph.](/epitaph-merry-cemetery/)
 
 Nowadays, the local artist, Stan Ioan Patras, has his painting and epitaph carved on his cross.
 
-From Merry Cemetery, we can head to the **[Memorial to the Victims of Communism and the Resistance](/blog/sighet-memorial/)** and the **[Ellie Wiesel Memorial House](/blog/jewish-deportation-maramures/)** in the town of Sighet, as well as to the splendid **[wooden church in Desesti, a UNESCO monument](/blog/wooden-church-desesti-maramures/)** renowned for its preserved interior paintings.
+From Merry Cemetery, we can head to the **[Memorial to the Victims of Communism and the Resistance](/sighet-memorial/)** and the **[Ellie Wiesel Memorial House](/jewish-deportation-maramures/)** in the town of Sighet, as well as to the splendid **[wooden church in Desesti, a UNESCO monument](/wooden-church-desesti-maramures/)** renowned for its preserved interior paintings.
 
 over 800 epitaphs
 
@@ -23,4 +23,4 @@ A diary of Sapânta’s ordinary life (and death) in the last decades.
 
 ## Read more
 
-- [Rural Maramureș and Saxon Transylvania - 7-days tour](/tours/maramures-saxon-heartland-7-days/)
+- [Rural Maramureș and Saxon Transylvania - 7-days tour](/offer-maramures-transylvania-7-days/)

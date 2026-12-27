@@ -9,13 +9,13 @@ wordpressId: 6353
 ---
 Three days on tent on Via Transilvanica
 
-From [the UNESCO World Heritage citadel of Sighisoara](/blog/sighisoara/) to [the UNESCO fortified church of Biertan](/blog/biertan/) - [the land of Saxons](/blog/the-saxon-transylvania/) in the heart of Romania.
+From [the UNESCO World Heritage citadel of Sighisoara](/sighisoara/) to [the UNESCO fortified church of Biertan](/biertan/) - [the land of Saxons](/the-saxon-transylvania/) in the heart of Romania.
 
 ![Via Transilvanica - Malancrav](/assets/img/blog/three-days-on-tent-on-via-transilvanica-1.jpg)
 
 **Day 1** Sighisoara - Breite Plateau (multisecular oak reservation) - Stejareni village
-**Day 2** Stejareni Villae - Criș - Floresti - [Malancrav village](/blog/malancravs-medieval-church-frescoes/)
-**Day 3** Malancrav village - Noul Sasesc - Copsa Mare - [Biertan village](/blog/biertan/).
+**Day 2** Stejareni Villae - Criș - Floresti - [Malancrav village](/malancravs-medieval-church-frescoes/)
+**Day 3** Malancrav village - Noul Sasesc - Copsa Mare - [Biertan village](/biertan/).
 
 ![Hiking on Via Transilvanica – photo 2](/assets/img/blog/three-days-on-tent-on-via-transilvanica-2.jpg)
 
@@ -47,7 +47,7 @@ Sighisoara citadel, our starting point on Via Transilvanica
 
 ## Read more
 
-- [Come and check out Transylvania’s amazing culture, history and hiking trails](/blog/hiking-transylvania-rimetea-sighisoara-biertan/)
-- [Sighisoara, the living citadel](/blog/sighisoara/)
-- [Rimetea village, a stunning white-green wonder of Transylvania!](/blog/rimetea-village-transylvania/)
+- [Come and check out Transylvania’s amazing culture, history and hiking trails](/hiking-transylvania-rimetea-sighisoara-biertan/)
+- [Sighisoara, the living citadel](/sighisoara/)
+- [Rimetea village, a stunning white-green wonder of Transylvania!](/rimetea-village-transylvania/)
 - [Our tours, YOUR DESTINATIONS](/#tours)

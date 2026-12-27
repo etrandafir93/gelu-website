@@ -23,6 +23,6 @@ The slenderness and well-balanced proportions of the Ieud Valley Church earned i
 
 ## Read more
 
-- [##### Visiting Maramureș is like travelling in time...](/blog/rural-maramures/)
-- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/tours/maramures-saxon-heartland-7-days/)
-- [##### MARAMUREȘ: The wooden churches of Romanian peasants' faith](/blog/wooden-churches-maramures/)
+- [##### Visiting Maramureș is like travelling in time...](/rural-maramures/)
+- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/offer-maramures-transylvania-7-days/)
+- [##### MARAMUREȘ: The wooden churches of Romanian peasants' faith](/wooden-churches-maramures/)

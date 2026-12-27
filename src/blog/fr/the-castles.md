@@ -7,7 +7,7 @@ imageAlt: "château de Corvin"
 excerpt: "La Transylvanie est célèbre pour ses châteaux et ses forteresses : du château de Bran, austère et légendaire, au château gothique de Jean Hunyadi, grand chef militaire du Moyen Âge."
 lang: fr
 ---
-La Transylvanie est célèbre pour ses châteaux et ses forteresses : du [château de Bran](/fr/blog/bran/), austère et légendaire, au [château gothique de Jean Hunyadi](/fr/blog/hunyadi-corvin-castle/), grand chef militaire du Moyen Âge. À l’aller ou au retour de Transylvanie, nous visitons le merveilleux [château de Peleș](/fr/blog/peles-castle/), bâti à la fin du XIXe siècle.
+La Transylvanie est célèbre pour ses châteaux et ses forteresses : du [château de Bran](/fr/bran/), austère et légendaire, au [château gothique de Jean Hunyadi](/fr/hunyadi-corvin-castle/), grand chef militaire du Moyen Âge. À l’aller ou au retour de Transylvanie, nous visitons le merveilleux [château de Peleș](/fr/peles-castle/), bâti à la fin du XIXe siècle.
 
 ![Château de Corvin](/assets/img/blog/the-castles-1.jpg)
 
@@ -19,4 +19,4 @@ La Transylvanie est célèbre pour ses châteaux et ses forteresses : du [chât
 
 ## À lire aussi
 
-- [Contact us](/fr/plan-my-trip/)
+- [Contact us](/fr/contact/)

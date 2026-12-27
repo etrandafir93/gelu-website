@@ -9,4 +9,4 @@ wordpressId: 5575
 ---
 The _Noon Bell_ (the custom of ringing the church bells at noon during _Angelus_ prayer) and the _Feast of Transfiguration_ (which is observed on 6th of August) have their origins in John Hunyadi’s outstanding victory against the Ottomans at Belgrade – July 22, 1456.
 
-Worth to know: [**Facts, legends and suppositions about John Hunyadi’s ancestry**](/blog/john-hunyadi-corvin-ring-legend/)
+Worth to know: [**Facts, legends and suppositions about John Hunyadi’s ancestry**](/john-hunyadi-corvin-ring-legend/)

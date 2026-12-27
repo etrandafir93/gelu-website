@@ -15,6 +15,6 @@ The village itself is wonderful. A mixture of cultural richness, of modest and v
 
 ![Malancrav village](/assets/img/blog/malancrav-church-village-transylvania-3.jpg)
 
-[• Malancrav’s Medieval Church Frescoes](/blog/malancravs-medieval-church-frescoes/) [• Hiking on Via Transilvanica](/blog/three-days-on-tent-on-via-transilvanica/)
+[• Malancrav’s Medieval Church Frescoes](/malancravs-medieval-church-frescoes/) [• Hiking on Via Transilvanica](/three-days-on-tent-on-via-transilvanica/)
 
 ![Malancrav church fresco](/assets/img/blog/malancrav-church-village-transylvania-5.jpg)

@@ -11,7 +11,7 @@ Un cadeau royal…
 
 ![Le château des Hunyadi – Corvin – photo 1](/assets/img/blog/hunyadi-corvin-castle-1.jpg)
 
-En 1409, le roi de Hongrie Sigismond de Luxembourg anoblit l’un de ses fidèles chevaliers – [un boyard valaque nommé Voicu (Vojk)](/fr/blog/john-hunyadi-corvin-ring-legend/) – et lui donna un château à Hunedoara : le château des Hunyadi.
+En 1409, le roi de Hongrie Sigismond de Luxembourg anoblit l’un de ses fidèles chevaliers – [un boyard valaque nommé Voicu (Vojk)](/fr/john-hunyadi-corvin-ring-legend/) – et lui donna un château à Hunedoara : le château des Hunyadi.
 
 Voicu fut le père d’un grand chef militaire, Jean Hunyadi, qui devint régent de Hongrie en des temps troublés et vainquit à Belgrade le sultan de l’Empire ottoman, Mehmed II, le conquérant de Constantinople.
 

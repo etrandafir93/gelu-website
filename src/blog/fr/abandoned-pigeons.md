@@ -21,6 +21,6 @@ Depuis, contrairement à la plupart des autres oiseaux, les pigeons se sont parf
 
 Nous n’avons donc plus besoin d’eux : la volaille est plus savoureuse, nous communiquons instantanément par téléphone portable et non par petits messages, et nous traversons les océans avec le GPS. Mais ils ne le savent pas encore, alors ils continuent de venir vers nous.
 
-Ceux qui plaident pour les pigeons nous encouragent à voir le bon côté : les regarder, les observer serait particulièrement apaisant, affirment certains scientifiques. Essayons. Cela nous aidera peut-être à relâcher un peu le stress des grandes villes, comme [Bucarest](/fr/blog/stavropoleos-monastery/), Cluj-Napoca ou [Brașov](/fr/blog/brasov-kronstadt/).
+Ceux qui plaident pour les pigeons nous encouragent à voir le bon côté : les regarder, les observer serait particulièrement apaisant, affirment certains scientifiques. Essayons. Cela nous aidera peut-être à relâcher un peu le stress des grandes villes, comme [Bucarest](/fr/stavropoleos-monastery/), Cluj-Napoca ou [Brașov](/fr/brasov-kronstadt/).
 
 ![Des pigeons à Brașov](/assets/img/blog/abandoned-pigeons-1.jpg)

@@ -27,10 +27,10 @@ Pour en savoir plus : [Prince Charles pleads with Romanians to spend holidays i
 
 ## Photo : avec l’aimable autorisation d’AGERPRES
 
-[Nos circuits, vos destinations](/fr/#tours) [LE MARAMUREȘ RURAL et le CŒUR SAXON de la Transylvanie – circuit de 7 jours](/fr/tours/maramures-saxon-heartland-7-days/)
+[Nos circuits, vos destinations](/fr/#tours) [LE MARAMUREȘ RURAL et le CŒUR SAXON de la Transylvanie – circuit de 7 jours](/fr/offer-maramures-transylvania-7-days/)
 
 ## À lire aussi
 
-- [ONE WEEK full of TRANSYLVANIA - 6-day tour](/fr/tours/one-week-full-of-transylvania-6-days/)
-- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA - 4-day tour](/fr/tours/transfagarasan-transylvania-4-days/)
-- [CITADELS of TRANSYLVANIA - 3-day city break](/fr/tours/citadels-of-transylvania-3-days/)
+- [ONE WEEK full of TRANSYLVANIA - 6-day tour](/fr/offer-one-week-transylvania-6-days/)
+- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA - 4-day tour](/fr/offer-transfagarasan-to-transylvania-4-days/)
+- [CITADELS of TRANSYLVANIA - 3-day city break](/fr/offer-citadels/)

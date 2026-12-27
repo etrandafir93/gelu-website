@@ -41,7 +41,7 @@ There was a radical change in local government following the 2004 local election
 
 ![cluj orthodox cathedral](/assets/img/blog/cluj-6.jpg)
 
-Of course, similar developments took place in Oradea, [Sibiu](/blog/sibiu/), [Alba Iulia](/blog/alba-iulia-alba-carolina-fortress/), or [Blaj](/blog/blaj-the-resurgence-of-the-romanian-nation/), but none of these cities can compare to the size and extent of Cluj. Nevertheless, tnowadays, [Iasi (in the Moldavia region of northeastern Romania)](/blog/why-not-choose-iasi-to-start-or-end-your-tour-with-us/) and Timisoara (in the southwestern region of Banat) are academic metropolises that follow Cluj's model of development. In fact, these three major cities also have the largest regional international airports in Romania.
+Of course, similar developments took place in Oradea, [Sibiu](/sibiu/), [Alba Iulia](/alba-iulia-alba-carolina-fortress/), or [Blaj](/blaj-the-resurgence-of-the-romanian-nation/), but none of these cities can compare to the size and extent of Cluj. Nevertheless, tnowadays, [Iasi (in the Moldavia region of northeastern Romania)](/why-not-choose-iasi-to-start-or-end-your-tour-with-us/) and Timisoara (in the southwestern region of Banat) are academic metropolises that follow Cluj's model of development. In fact, these three major cities also have the largest regional international airports in Romania.
 
 ![cluj](/assets/img/blog/cluj-7.jpg)
 

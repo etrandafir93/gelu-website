@@ -17,5 +17,5 @@ lang: fr
 
 ## À lire aussi
 
-- [Mălâncrav, un village vivant](/fr/blog/malancrav-church-village-transylvania/)
-- [Randonnée sur la Via Transilvanica](/fr/blog/three-days-on-tent-on-via-transilvanica/)
+- [Mălâncrav, un village vivant](/fr/malancrav-church-village-transylvania/)
+- [Randonnée sur la Via Transilvanica](/fr/three-days-on-tent-on-via-transilvanica/)

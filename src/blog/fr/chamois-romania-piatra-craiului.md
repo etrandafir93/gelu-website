@@ -19,7 +19,7 @@ Regardez donc nos photos !
 
 ![Un chamois sauvé par des secouristes, Bucegi, Roumanie](/assets/img/blog/chamois-romania-piatra-craiului-2.jpg)
 
-**[Un chamois sauvé par des secouristes dans les Carpates](/fr/blog/carpathian-chamois-saved-rescuers-bucegi/)**
+**[Un chamois sauvé par des secouristes dans les Carpates](/fr/carpathian-chamois-saved-rescuers-bucegi/)**
 Ioan et Vlad, père et fils, sont venus à la rescousse et ont sauvé le pauvre chamois à la patte cassée. Il avait une fracture ouverte et aucune chance de survivre plus de deux jours dans cette zone infestée d’ours, craignait Ioan Adamuță…
 
 -

@@ -8,7 +8,7 @@ excerpt: "Curtea de Arges est une ancienne capitale de la Principauté de Valach
 wordpressId: 7278
 lang: fr
 ---
-À 150 kilomètres au nord-est de Bucarest, Curtea de Arges est une ancienne capitale de la Principauté de Valachie au XIVe siècle, l'une des villes historiques les plus charmantes et les plus remarquables de Roumanie et [la porte d'entrée de la spectaculaire route de haute altitude Transfagasaran](/blog/transfagarasan/).
+À 150 kilomètres au nord-est de Bucarest, Curtea de Arges est une ancienne capitale de la Principauté de Valachie au XIVe siècle, l'une des villes historiques les plus charmantes et les plus remarquables de Roumanie et [la porte d'entrée de la spectaculaire route de haute altitude Transfagasaran](/transfagarasan/).
 
 Curtea de Arges doit également sa réputation de " Ville royale " à la belle église épiscopale, un chef-d'œuvre de marbre et de pierre. Bâtie en 1517, avec des apports architecturaux perses, arméniens et géorgiens, cette église a été choisie au XIXe siècle comme nécropole royale. Les quatre rois roumains - Carol I (1839-1914), Ferdinand (1865-1927), Carol II (1893-1953) et Michael (1921-2017) - et leurs reines - Élisabeth (1843-1916), Marie (1875-1938), Hélène (1896-1982) et Anne (1923-2016) - y reposent de leur sommeil éternel.
 
@@ -38,5 +38,5 @@ Basarab le Fondateur (1270-1352)Basarab le Fondateur ,, premier prince de la Mai
 
 ## Read more
 
-- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA - 4-day tour](/tours/transfagarasan-transylvania-4-days/)
-- [Transfagarasan. Crossing “The Alps of Transylvania”](/blog/transfagarasan/)
+- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA - 4-day tour](/offer-transfagarasan-to-transylvania-4-days/)
+- [Transfagarasan. Crossing “The Alps of Transylvania”](/transfagarasan/)

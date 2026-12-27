@@ -33,7 +33,7 @@ In the twilight of his years, the Moldavian Prince told his Venetian doctor: ”
 
 ## The story of Voronet
 
-In 1476, one year after the resounding victory of Stephen against the Turks at Vaslui ([the Battle of _Podul Înalt_](/blog/stephen-the-great-battle-of-vaslui/)), a 120,000 strong Ottoman army led by Sultan Mehmed II in person invaded Moldova. The Conqueror of Constantinople was thirst to revenge the slaughter of his 45,000 soldiers during the Vaslui battle the year before and to punish the impertinent _Giaour_ Voivode who was ruling the Princedom of Moldova, and refused to pay tribute and to handover _Chilia_ port.
+In 1476, one year after the resounding victory of Stephen against the Turks at Vaslui ([the Battle of _Podul Înalt_](/stephen-the-great-battle-of-vaslui/)), a 120,000 strong Ottoman army led by Sultan Mehmed II in person invaded Moldova. The Conqueror of Constantinople was thirst to revenge the slaughter of his 45,000 soldiers during the Vaslui battle the year before and to punish the impertinent _Giaour_ Voivode who was ruling the Princedom of Moldova, and refused to pay tribute and to handover _Chilia_ port.
 
 Stephen was then defeated by Mehmet the Conqueror in the Battle of Razboieni (July 26, 1476). The place has since also be known as _the White Valley_ - _Valea Alba_ - due to the piles of dead bones which remained on the battlefield for two more decades.
 

@@ -36,4 +36,4 @@ Johann Schaas eventually ended his journey on this earth by setting off to meet 
 
 ## Read more
 
-- [The Saxon fortified churches of Transylvania](/blog/the-saxon-transylvania/)
+- [The Saxon fortified churches of Transylvania](/the-saxon-transylvania/)

@@ -35,7 +35,7 @@ Né à la fin du XVIIIe siècle,
 
 ![Le chanoine Basiliu Rațiu de Nagylak, Noșlac](/assets/img/blog/casa-ratiu-turda-4.jpg)
 
-Basiliu Rațiu (1783-1870)Basiliu Rațiu, premier chanoine du [chapitre de la cathédrale de Blaj](/fr/blog/blaj-the-resurgence-of-the-romanian-nation/), est considéré comme l’ancêtre de la famille Rațiu moderne.
+Basiliu Rațiu (1783-1870)Basiliu Rațiu, premier chanoine du [chapitre de la cathédrale de Blaj](/fr/blaj-the-resurgence-of-the-romanian-nation/), est considéré comme l’ancêtre de la famille Rațiu moderne.
 
 ![L’église des Rațiu](/assets/img/blog/casa-ratiu-turda-5.jpg)
 
@@ -58,7 +58,7 @@ Ioan Rațiu (1828-1902)Ioan Rațiu devint président du Parti national roumain, 
 
 ![L’empereur François-Joseph d’Autriche](/assets/img/blog/casa-ratiu-turda-8.jpg)
 
-François-Joseph (1830-1916), empereur d’Autriche-Hongrie. Des extrémistes hongrois ont saccagé sa maison de Turda en 1892. La famille Rațiu dut quitter la ville et se réfugia un temps à [Sibiu](/fr/blog/sibiu/).
+François-Joseph (1830-1916), empereur d’Autriche-Hongrie. Des extrémistes hongrois ont saccagé sa maison de Turda en 1892. La famille Rațiu dut quitter la ville et se réfugia un temps à [Sibiu](/fr/sibiu/).
 
 ![Les auteurs du Mémorandum de 1892](/assets/img/blog/casa-ratiu-turda-9.jpg)
 
@@ -93,7 +93,7 @@ Elisabeth Pilkington (1921-2016). En exil, il devint un homme d’affaires prosp
 
 À Londres, Ion Rațiu a lancé l’« Union mondiale des Roumains libres », la plus importante organisation des Roumains en exil. Il était en contact étroit avec d’autres dirigeants exilés des pays communistes – ici en 1963 avec le général polonais en exil Władysław Anders – et avec des dirigeants du monde libre, comme Margaret Thatcher
 
-En 1990, après cinq décennies d’exil, Ion Rațiu est rentré en Roumanie et s’est présenté sans succès à la présidence au nom de l’ancien Parti national paysan roumain que son ancêtre Ioan Rațiu avait dirigé un siècle plus tôt. Mais les Roumains ont vite regretté cette candidature malheureuse. Aujourd’hui, pleins d’amertume et de regret, ils l’appellent « [le meilleur président que nous n’ayons jamais eu](/fr/blog/ion-ratiu/) ».
+En 1990, après cinq décennies d’exil, Ion Rațiu est rentré en Roumanie et s’est présenté sans succès à la présidence au nom de l’ancien Parti national paysan roumain que son ancêtre Ioan Rațiu avait dirigé un siècle plus tôt. Mais les Roumains ont vite regretté cette candidature malheureuse. Aujourd’hui, pleins d’amertume et de regret, ils l’appellent « [le meilleur président que nous n’ayons jamais eu](/fr/ion-ratiu/) ».
 
 ![Ion Rațiu](/assets/img/blog/casa-ratiu-turda-14.jpg)
 
@@ -129,7 +129,7 @@ L’héritage démocratique d’Ion Rațiu et la mémoire de toute la famille Ra
 ## À lire aussi
 
 - [Our tours, yours destinations](/fr/#tours)
-- [RURAL MARAMUREȘ and the SAXON HEARTLAND of Transylvania - 7-day tour](/fr/tours/maramures-saxon-heartland-7-days/)
-- [ONE WEEK full of TRANSYLVANIA - 6-day tour](/fr/tours/one-week-full-of-transylvania-6-days/)
-- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA - 4-day tour](/fr/tours/transfagarasan-transylvania-4-days/)
-- [CITADELS of TRANSYLVANIA - 3-day city break](/fr/tours/citadels-of-transylvania-3-days/)
+- [RURAL MARAMUREȘ and the SAXON HEARTLAND of Transylvania - 7-day tour](/fr/offer-maramures-transylvania-7-days/)
+- [ONE WEEK full of TRANSYLVANIA - 6-day tour](/fr/offer-one-week-transylvania-6-days/)
+- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA - 4-day tour](/fr/offer-transfagarasan-to-transylvania-4-days/)
+- [CITADELS of TRANSYLVANIA - 3-day city break](/fr/offer-citadels/)

@@ -23,5 +23,5 @@ Quand vous visiterez la cathédrale évangélique, n’hésitez pas à contacter
 
 ## À lire aussi
 
-- [4-DAY PRIVATE TOUR: On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/fr/tours/transfagarasan-transylvania-4-days/)
-- [Sereine, charmante et profondément enracinée dans l’histoire, Sibiu est la plus belle ville de Transylvanie](/fr/blog/sibiu/)
+- [4-DAY PRIVATE TOUR: On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/fr/offer-transfagarasan-to-transylvania-4-days/)
+- [Sereine, charmante et profondément enracinée dans l’histoire, Sibiu est la plus belle ville de Transylvanie](/fr/sibiu/)

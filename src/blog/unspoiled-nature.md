@@ -7,7 +7,7 @@ imageAlt: "nature bucegi cable-car winter carpathian"
 excerpt: "Transylvania appears to us as a huge plateau dominated by large pastures, well defended by the mountains who stand guard."
 wordpressId: 5253
 ---
-Bordered to the south by the Fagaras Mountains - the _Alps of Transylvania_ which are crossed by the spectacular [Transfagarasan](/blog/transfagarasan/) alpine road, to the west - by the Apuseni Mountains, and to the east - by Harghita Mountains, Transylvania appears to us as a huge plateau dominated by large pastures, well defended by the mountains who stand guard.
+Bordered to the south by the Fagaras Mountains - the _Alps of Transylvania_ which are crossed by the spectacular [Transfagarasan](/transfagarasan/) alpine road, to the west - by the Apuseni Mountains, and to the east - by Harghita Mountains, Transylvania appears to us as a huge plateau dominated by large pastures, well defended by the mountains who stand guard.
 
 ![Apuseni mountains carpathian](/assets/img/blog/unspoiled-nature-2.jpg)
 
@@ -29,4 +29,4 @@ Bordered to the south by the Fagaras Mountains - the _Alps of Transylvania_ whic
 
 ## Read more
 
-- [Contact us](/plan-my-trip/)
+- [Contact us](/contact/)

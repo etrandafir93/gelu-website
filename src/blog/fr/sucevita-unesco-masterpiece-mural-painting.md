@@ -9,7 +9,7 @@ lang: fr
 ---
 Parmi les célèbres églises peintes de Bucovine, le monastère de Sucevița est l’une des dernières à avoir été peintes.
 
-La peinture du monastère de Sucevița date de 1601. Soit 64 ans après celle de [Moldovița](/fr/blog/semantron-moldovita/) (1537) et 54 ans après la fresque de [Voroneț](/fr/blog/voronet/) (1547).
+La peinture du monastère de Sucevița date de 1601. Soit 64 ans après celle de [Moldovița](/fr/semantron-moldovita/) (1537) et 54 ans après la fresque de [Voroneț](/fr/voronet/) (1547).
 
 ## C’est le testament de l’art moldave
 
@@ -37,6 +37,6 @@ L’évêque métropolite orthodoxe Gheorghe Movilă, l’un des fondateurs du m
 
 ## À lire aussi
 
-- [VIDÉO. L’éclatante victoire d’Étienne le Grand sur les Ottomans à Vaslui, en 1475](/fr/blog/stephen-the-great-battle-of-vaslui/)
-- [Voroneț, témoin médiéval de piété et de gloire](/fr/blog/voronet/)
-- [La Roumanie, pays le plus religieux d’Europe](/fr/blog/romania-the-most-religious-country-in-europe/)
+- [VIDÉO. L’éclatante victoire d’Étienne le Grand sur les Ottomans à Vaslui, en 1475](/fr/stephen-the-great-battle-of-vaslui/)
+- [Voroneț, témoin médiéval de piété et de gloire](/fr/voronet/)
+- [La Roumanie, pays le plus religieux d’Europe](/fr/romania-the-most-religious-country-in-europe/)

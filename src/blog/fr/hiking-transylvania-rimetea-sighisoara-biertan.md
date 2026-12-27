@@ -33,7 +33,7 @@ Jour 2. Cluj – village de Rimetea. Randonnée dans les gorges de Turda**
 
 ![Randonnée en Transylvanie, Rimetea, sommet de Piatra Secuiului](/assets/img/blog/hiking-transylvania-rimetea-sighisoara-biertan-4.jpg)
 
-Une journée de randonnée sur un sentier de deux heures à travers [les gorges de Turda](<https://wondersoftransylvania.com/wonder/turda-gorge >). Après avoir exploré les gorges de Turda, nous pique-niquons, puis nous roulons jusqu’au [village de Rimetea, un lieu magique](/fr/blog/rimetea-village-transylvania/). Rimetea est l’un des plus beaux villages de Roumanie, avec
+Une journée de randonnée sur un sentier de deux heures à travers [les gorges de Turda](<https://wondersoftransylvania.com/wonder/turda-gorge >). Après avoir exploré les gorges de Turda, nous pique-niquons, puis nous roulons jusqu’au [village de Rimetea, un lieu magique](/fr/rimetea-village-transylvania/). Rimetea est l’un des plus beaux villages de Roumanie, avec
 
 ![Venez découvrir la culture, l’histoire et les sentiers de randonnée de la Transylvanie – photo 5](/assets/img/blog/hiking-transylvania-rimetea-sighisoara-biertan-5.jpg)
 
@@ -46,7 +46,7 @@ Jour 3. Village de Rimetea – citadelle de Sighișoara (UNESCO). Randonnée au 
 
 Nous partons gravir le [pic Piatra Secuiului](<https://wondersoftransylvania.com/wonder/piatra-secuiului >), qui veille sur le village de Rimetea et offre des vues exceptionnelles sur le village et le plateau transylvain.
 
-Puis, l’après-midi, nous roulons deux heures jusqu’à [la ville de Sighișoara](/fr/blog/sighisoara/), dont
+Puis, l’après-midi, nous roulons deux heures jusqu’à [la ville de Sighișoara](/fr/sighisoara/), dont
 
 ![Randonnée en Transylvanie, citadelle de Sighișoara](/assets/img/blog/hiking-transylvania-rimetea-sighisoara-biertan-7.jpg)
 
@@ -68,7 +68,7 @@ Le matin, nous visitons
 
 Joyau caché de la Transylvanie, le château Bethlen se dresse juste sur le sentier de la Via Transilvanica : le château Bethlen, dans le village de Criș.
 Puis nous marchons sur la Via Transilvanica, [de Criș au village de Mălâncrav – 13 km, 4 h](https://www.outdooractive.com/en/route/hiking-trail/transylvania/cris-floresti-malancrav-13km-on-via-transilvanica-terra-saxonum/330731786/).
-En fin d’après-midi, nous découvrons [le merveilleux village de Mălâncrav](/fr/blog/malancrav-church-village-transylvania/), qui compte encore une communauté saxonne importante (une centaine de personnes) et une [belle église fortifiée aux fresques médiévales](/fr/blog/malancravs-medieval-church-frescoes/), construite vers 1300.
+En fin d’après-midi, nous découvrons [le merveilleux village de Mălâncrav](/fr/malancrav-church-village-transylvania/), qui compte encore une communauté saxonne importante (une centaine de personnes) et une [belle église fortifiée aux fresques médiévales](/fr/malancravs-medieval-church-frescoes/), construite vers 1300.
 Nous pouvons passer la nuit à Mălâncrav – le [manoir Apafi](< https://www.experiencetransylvania.ro/guesthouse/malancrav-apafi-manor/>), où le prince Charles lui-même séjournait, serait un excellent choix – ou rentrer en voiture (30 minutes) à Sighișoara.
 
 Jour 6. Randonnée Mălâncrav – Biertan. Route de Biertan à Sibiu**
@@ -79,7 +79,7 @@ Randonnée sur l’[itinéraire de la Via Transilvanica Mălâncrav – village 
 
 ![Randonnée en Transylvanie – Mălâncrav – Biertan](/assets/img/blog/hiking-transylvania-rimetea-sighisoara-biertan-12.jpg)
 
-sentier, nous arrivons à [l’église fortifiée de Biertan, classée à l’UNESCO](/fr/blog/biertan/). Après la visite, il reste 1 h 30 de route jusqu’à Sibiu. Nous profitons de la soirée à Sibiu, l’une des plus belles villes de Transylvanie, bâtie par la communauté saxonne au Moyen Âge.
+sentier, nous arrivons à [l’église fortifiée de Biertan, classée à l’UNESCO](/fr/biertan/). Après la visite, il reste 1 h 30 de route jusqu’à Sibiu. Nous profitons de la soirée à Sibiu, l’une des plus belles villes de Transylvanie, bâtie par la communauté saxonne au Moyen Âge.
 Pour dormir à Sibiu, de bonnes options sont l’[Art Hotel](https://www.arthotel.ro/index.php/en/about/), la [Casa Luxemburg](https://www.casaluxemburg.ro/) ou le [MyContinental](https://mycontinental-sibiu.continentalhotels.ro/en) (économique).
 
 \*À Biertan, au lieu de rouler jusqu’à Sibiu à la fin de la randonnée, on peut aussi dormir près de Biertan – avec la possibilité d’un excellent dîner traditionnel et d’une dégustation de vins à la [Villa Rihuini](<https://www.tripadvisor.com/Hotel_Review-g9980574-d15555251-Reviews-Villa_Rihuini_Eco_Wine_House_Transylvania-Richis_Sibiu_County_Central_Romania_Transy.html >) – ou même rentrer à Sighișoara (30 minutes de route).
@@ -102,7 +102,7 @@ Ce jour-là, le transfert pour le vol de départ peut être assuré. De Sibiu, i
 
 ## À lire aussi
 
-- [Randonnée sur la Via Transilvanica](/fr/blog/three-days-on-tent-on-via-transilvanica/)
-- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/blog/rimetea-village-transylvania/)
-- [Sighișoara, la citadelle vivante](/fr/blog/sighisoara/)
+- [Randonnée sur la Via Transilvanica](/fr/three-days-on-tent-on-via-transilvanica/)
+- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/rimetea-village-transylvania/)
+- [Sighișoara, la citadelle vivante](/fr/sighisoara/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)

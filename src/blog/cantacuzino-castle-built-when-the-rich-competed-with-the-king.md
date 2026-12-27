@@ -29,7 +29,7 @@ In order to be close to the king, many wealthy boyars also began to build beauti
 
 ## _Nababul_ had a more beautiful view than the King
 
-_Nababul_ did not set out to build a castle larger than Peles. The short time he lived after the inauguration in 1911 did not allow him either to gather art or furniture collections that could rival those of Peles. However, it is said that _Nababul_ liked to boast that he enjoyed a more spectacular view from Cantacuzino Castle in Bușteni than King Carol I did from Peleș Castle in Sinaia. This is, in fact, perfectly true: the view of the rocky cliffs of the [Bucegi Mountains](/blog/bucegi-mountains/) in Bușteni is truly impressive.
+_Nababul_ did not set out to build a castle larger than Peles. The short time he lived after the inauguration in 1911 did not allow him either to gather art or furniture collections that could rival those of Peles. However, it is said that _Nababul_ liked to boast that he enjoyed a more spectacular view from Cantacuzino Castle in Bușteni than King Carol I did from Peleș Castle in Sinaia. This is, in fact, perfectly true: the view of the rocky cliffs of the [Bucegi Mountains](/bucegi-mountains/) in Bușteni is truly impressive.
 
 ## From Nababul residence to Wednesday's school Nevermore Academy
 
@@ -41,6 +41,6 @@ Much of the filming for the series [Wednesday (based on the Addams Family franch
 
 ## Read more
 
-- [Peles Castle is a stunning showcase of the beauty of royal Romania!](/blog/peles-castle/)
-- [The Bran Castle](/blog/bran/)
-- [Brasov (Kronstadt)](/blog/brasov-kronstadt/)
+- [Peles Castle is a stunning showcase of the beauty of royal Romania!](/peles-castle/)
+- [The Bran Castle](/bran/)
+- [Brasov (Kronstadt)](/brasov-kronstadt/)

@@ -17,5 +17,5 @@ Only 25 kilometres away from Sighisoara fortress, the Lutheran church of the sma
 
 ## Read more
 
-- [Amazing Gothic Fresco! And a Lively Village](/blog/malancrav-church-village-transylvania/)
-- [Hiking on Via Transilvanica](/blog/three-days-on-tent-on-via-transilvanica/)
+- [Amazing Gothic Fresco! And a Lively Village](/malancrav-church-village-transylvania/)
+- [Hiking on Via Transilvanica](/three-days-on-tent-on-via-transilvanica/)

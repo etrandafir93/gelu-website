@@ -7,7 +7,6 @@ export default function (eleventyConfig) {
   // Prefixes links and images when the site lives in a subfolder (--pathprefix).
   eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
-  eleventyConfig.addPassthroughCopy({ "src/_redirects": "_redirects" });
 
   const isLive = (p) => !p.data.draft;
   const byDate = (a, b) => b.date - a.date;

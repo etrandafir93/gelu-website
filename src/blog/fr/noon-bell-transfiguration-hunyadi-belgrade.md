@@ -9,4 +9,4 @@ lang: fr
 ---
 La _cloche de midi_ (la coutume de sonner les cloches des églises à midi pour la prière de l’_Angélus_) et la _fête de la Transfiguration_ (célébrée le 6 août) trouvent leur origine dans l’éclatante victoire de Jean Hunyadi sur les Ottomans à Belgrade, le 22 juillet 1456.
 
-À savoir : [**Faits, légendes et hypothèses sur les ascendants de Jean Hunyadi**](/fr/blog/john-hunyadi-corvin-ring-legend/)
+À savoir : [**Faits, légendes et hypothèses sur les ascendants de Jean Hunyadi**](/fr/john-hunyadi-corvin-ring-legend/)

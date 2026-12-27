@@ -25,6 +25,6 @@ The Orthodox ceremonies and prayers for the departed are particularly impressive
 
 ## Read more
 
-- [##### Visiting Maramureș is like travelling in time...](/blog/rural-maramures/)
-- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/tours/maramures-saxon-heartland-7-days/)
-- [##### MARAMUREȘ: The wooden cathedrals of the Romanian peasants faith](/blog/wooden-churches-maramures/)
+- [##### Visiting Maramureș is like travelling in time...](/rural-maramures/)
+- [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/offer-maramures-transylvania-7-days/)
+- [##### MARAMUREȘ: The wooden cathedrals of the Romanian peasants faith](/wooden-churches-maramures/)

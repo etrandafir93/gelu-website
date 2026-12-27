@@ -13,7 +13,7 @@ On our journeys through Bukovina, we often find ourselves in the village of Vama
 
 ![moldovita-monastery-bucovina-unesco-painted-churches-romania](/assets/img/blog/jewish-cemetery-bucovina-doctor-of-the-poor-1.jpg)
 
-The Orthodox nunnery of Moldovita's beautiful church was built in 1532 and is one of eight Romanian painted churches on the UNESCO World Heritage List.the magnificent Moldovita Monastery , [a UNESCO World Heritage Site](/blog/semantron-moldovita/). The village is famous for its egg decorating tradition, but also for its wealth. As its name suggests—Vama means customs—it was a border town between the Principality of Moldavia and the Austrian Empire (after the latter received Bukovina from the Ottomans).
+The Orthodox nunnery of Moldovita's beautiful church was built in 1532 and is one of eight Romanian painted churches on the UNESCO World Heritage List.the magnificent Moldovita Monastery , [a UNESCO World Heritage Site](/semantron-moldovita/). The village is famous for its egg decorating tradition, but also for its wealth. As its name suggests—Vama means customs—it was a border town between the Principality of Moldavia and the Austrian Empire (after the latter received Bukovina from the Ottomans).
 
 In the fall of 2025, with a group of Israeli tourists, I searched for the old Jewish cemetery in the village of Vama. The Jewish cemetery is now located in a hard-to-reach and overgrown area. This hillside area was cut off from the old village site by the rerouting of the busy national road, built during the communist regime.
 
@@ -39,6 +39,6 @@ Isak Leher died in 1971. At the end of the 1970s, three Jews still lived in the 
 
 ## Read more
 
-- [VIDEO: The traumatic memories of the deportation of Jews from Maramureș](/blog/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/)
-- [Jewish deportation from Maramureș witnessed by a local pastor](/blog/jewish-deportation-maramures/)
+- [VIDEO: The traumatic memories of the deportation of Jews from Maramureș](/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/)
+- [Jewish deportation from Maramureș witnessed by a local pastor](/jewish-deportation-maramures/)
 - [Our tours, YOUR DESTINATIONS](/#tours)

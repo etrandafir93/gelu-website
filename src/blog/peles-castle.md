@@ -22,4 +22,4 @@ King Carol I built the Peles Castle between 1873-1914 as his summer residence in
 ## Read more
 
 - [Our tours, YOUR DESTINATIONS](/#tours)
-- [Prince Charles supports Romanian tourism in an powerful VIDEO](/blog/prince-charles-supports-romanian-tourism-video/)
+- [Prince Charles supports Romanian tourism in an powerful VIDEO](/prince-charles-supports-romanian-tourism-video/)

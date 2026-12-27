@@ -11,13 +11,13 @@ Le prince Charles est intervenu à un moment crucial pour sauver les monuments e
 
 En 1989, le prince Charles s’est élevé contre le dictateur communiste roumain Nicolae Ceaușescu, qui projetait de raser 8 000 villages roumains et de reloger les paysans dans des immeubles collectifs. Le futur roi de Grande-Bretagne a tourné en ridicule la « nouvelle révolution agraire » de Ceaușescu.
 
-La plupart des liens du roi Charles avec la Roumanie sont bien connus. Il a acheté une ancienne maison saxonne dans le [village de Viscri](/fr/blog/viscri/). Il possède aussi une propriété dans la vallée de Zălan.
+La plupart des liens du roi Charles avec la Roumanie sont bien connus. Il a acheté une ancienne maison saxonne dans le [village de Viscri](/fr/viscri/). Il possède aussi une propriété dans la vallée de Zălan.
 
 Enfant, le prince Charles a découvert que son père entretenait des liens étroits avec notre dernier roi de Roumanie. Le prince consort Philip – époux de la reine Elizabeth II – et le roi Michel de Roumanie étaient cousins. Ils ont passé des vacances ensemble dans les années 1920. Enfants, ils profitaient du littoral de la mer Noire ou des collines ondulées de Transylvanie.
 
 Mieux encore, le prince Charles fait remonter ses racines jusqu’à la Transylvanie et la Valachie. Sa grand-mère, Mary de Teck, était apparentée à une comtesse hongroise de Transylvanie et, par elle, aux princes de Valachie. Cette lignée remonte jusqu’à [Vlad « l’Empaleur », prince de Valachie au XVe siècle](https://www.snopes.com/fact-check/king-charles-vlad-the-impaler/).
 
-Parmi [les liens du prince Charles avec la Roumanie](/fr/blog/prince-charles-supports-romanian-tourism-video/), il est une initiative de 1989 encore peu connue. Fait inhabituel pour un membre d’une famille royale, le prince Charles a publiquement critiqué le plan communiste de « systématisation des villages ». Il a accusé : « Le président Ceaușescu s’est lancé dans la destruction pure et simple du patrimoine culturel et humain de son pays. »
+Parmi [les liens du prince Charles avec la Roumanie](/fr/prince-charles-supports-romanian-tourism-video/), il est une initiative de 1989 encore peu connue. Fait inhabituel pour un membre d’une famille royale, le prince Charles a publiquement critiqué le plan communiste de « systématisation des villages ». Il a accusé : « Le président Ceaușescu s’est lancé dans la destruction pure et simple du patrimoine culturel et humain de son pays. »
 
 L’histoire méconnue d’un des liens du prince Charles avec la Roumanie : son appel de 1989 pour sauver les villages roumains
 
@@ -84,6 +84,6 @@ En 1989, le prince Charles s’est élevé contre le dictateur communiste roumai
 ## À lire aussi
 
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)
-- [Le prince Charles soutient le tourisme roumain dans une vidéo saisissante](/fr/blog/prince-charles-supports-romanian-tourism-video/)
-- [Viscri est devenu célèbre en Transylvanie ; il a séduit le prince Charles](/fr/blog/viscri/)
-- [Une émouvante inscription de Viscri reflète une vie rythmée par la prière](/fr/blog/viscri-house-inscription/)
+- [Le prince Charles soutient le tourisme roumain dans une vidéo saisissante](/fr/prince-charles-supports-romanian-tourism-video/)
+- [Viscri est devenu célèbre en Transylvanie ; il a séduit le prince Charles](/fr/viscri/)
+- [Une émouvante inscription de Viscri reflète une vie rythmée par la prière](/fr/viscri-house-inscription/)

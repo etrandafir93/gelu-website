@@ -21,7 +21,7 @@ Bâtie sur la colline rocheuse de l’archange saint Michel,
 
 ![L’abbaye de Cârța, Transylvanie](/assets/img/blog/cisnadioara-church-sibiu-3.jpg)
 
-Près des monts Făgăraș de Transylvanie, l’abbaye de Cârța fut le monastère cistercien le plus à l’est d’Europe. l’église fut confiée en 1223 à l’abbaye cistercienne de Cârța, 50 km plus à l’ouest, dont on peut encore voir les ruines aujourd’hui. Pendant plus de deux siècles, elle appartint aux cisterciens, et Cisnădioara fut un lieu de pèlerinage. Mais après la dissolution de l’[abbaye cistercienne de Cârța](/fr/blog/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/), puis la Réforme, et plus tard la perte de l’importance stratégique des forteresses de colline, l’église a peu à peu été négligée. Elle est cependant restée célèbre pour son architecture romane, inchangée au fil des siècles, et
+Près des monts Făgăraș de Transylvanie, l’abbaye de Cârța fut le monastère cistercien le plus à l’est d’Europe. l’église fut confiée en 1223 à l’abbaye cistercienne de Cârța, 50 km plus à l’ouest, dont on peut encore voir les ruines aujourd’hui. Pendant plus de deux siècles, elle appartint aux cisterciens, et Cisnădioara fut un lieu de pèlerinage. Mais après la dissolution de l’[abbaye cistercienne de Cârța](/fr/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/), puis la Réforme, et plus tard la perte de l’importance stratégique des forteresses de colline, l’église a peu à peu été négligée. Elle est cependant restée célèbre pour son architecture romane, inchangée au fil des siècles, et
 
 ![L’acoustique de Cisnădioara](/assets/img/blog/cisnadioara-church-sibiu-4.jpg)
 
@@ -37,9 +37,9 @@ En visitant Cisnădioara avec des collègues du chœur de la cathédrale gréco-
 
 ## À lire aussi
 
-- [Sereine, charmante et profondément enracinée dans l’histoire, Sibiu est la plus belle ville de Transylvanie](/fr/blog/sibiu/)
-- [Le monastère cistercien le plus à l’est d’Europe se trouvait en Transylvanie](/fr/blog/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/)
-- [La Transfăgărășan. Traverser les « Alpes de Transylvanie »](/fr/blog/transfagarasan/)
-- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/blog/rimetea-village-transylvania/)
-- [Sighișoara, la citadelle vivante](/fr/blog/sighisoara/)
+- [Sereine, charmante et profondément enracinée dans l’histoire, Sibiu est la plus belle ville de Transylvanie](/fr/sibiu/)
+- [Le monastère cistercien le plus à l’est d’Europe se trouvait en Transylvanie](/fr/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/)
+- [La Transfăgărășan. Traverser les « Alpes de Transylvanie »](/fr/transfagarasan/)
+- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/rimetea-village-transylvania/)
+- [Sighișoara, la citadelle vivante](/fr/sighisoara/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)

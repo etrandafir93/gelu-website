@@ -35,7 +35,7 @@ Born at the end of 18th century,
 
 ![Canonicul Basiliu Rațiu De Nagylak Noșlac](/assets/img/blog/casa-ratiu-turda-4.jpg)
 
-Basiliu Rațiu (1783-1870)Basiliu Rațiu , the first canon of the [Cathedral Chapter of Blaj](/blog/blaj-the-resurgence-of-the-romanian-nation/), is considered the forefather of the modern Rațiu family.
+Basiliu Rațiu (1783-1870)Basiliu Rațiu , the first canon of the [Cathedral Chapter of Blaj](/blaj-the-resurgence-of-the-romanian-nation/), is considered the forefather of the modern Rațiu family.
 
 ![biserica ratestilor](/assets/img/blog/casa-ratiu-turda-5.jpg)
 
@@ -58,7 +58,7 @@ Ioan Rațiu (1828-1902)Ioan Rațiu , became the president of the Romanian Nation
 
 ![Emperor Franz Joseph Austria](/assets/img/blog/casa-ratiu-turda-8.jpg)
 
-Franz Josef (1830-1916)Austro-Hungarian Emperor Franz Josef . Hungarian extremists ransacked his house in Turda in 1892. Rațiu family had to leave the town and took refuge for a while in [Sibiu](/blog/sibiu/).
+Franz Josef (1830-1916)Austro-Hungarian Emperor Franz Josef . Hungarian extremists ransacked his house in Turda in 1892. Rațiu family had to leave the town and took refuge for a while in [Sibiu](/sibiu/).
 
 ![Memorandum 1892 Authors](/assets/img/blog/casa-ratiu-turda-9.jpg)
 
@@ -93,7 +93,7 @@ Elisabeth Pilkington (1921-2016)Elisabeth Pilkington . In exile, he turned into 
 
 In London, Ion Ratiu launched ”The World Union of Free Romanians”, the most important organisation of the Romanians in exile. He was in close contact with other exiled leaders from Communist countries - pictured above in 1963 with exiled Polish General Wladyslaw Anders - and the leaders of the Free World, such as Margaret Thatcher
 
-In 1990, after five decades of exile, Ion Ratiu returned to Romania and unsuccessfully run for the presidency on behalf of the old Romanian National Peasant Party his forefather, Ioan Rațiu, had led one century before. However, Romanians soon regretted Ion Rațiu's ill-fated quest for the presidency. Now, feeling bitter and sorry, they use to call him ”[the best president we never had](/blog/ion-ratiu/)”.
+In 1990, after five decades of exile, Ion Ratiu returned to Romania and unsuccessfully run for the presidency on behalf of the old Romanian National Peasant Party his forefather, Ioan Rațiu, had led one century before. However, Romanians soon regretted Ion Rațiu's ill-fated quest for the presidency. Now, feeling bitter and sorry, they use to call him ”[the best president we never had](/ion-ratiu/)”.
 
 ![ion ratiu](/assets/img/blog/casa-ratiu-turda-14.jpg)
 
@@ -129,7 +129,7 @@ Ion Rațiu's democratic legacy and the memory of the entire Rațiu family from T
 ## Read more
 
 - [Our tours, yours destinations](/#tours)
-- [RURAL MARAMUREȘ and the SAXON HEARTLAND of Transylvania - 7-day tour](/tours/maramures-saxon-heartland-7-days/)
-- [ONE WEEK full of TRANSYLVANIA - 6-day tour](/tours/one-week-full-of-transylvania-6-days/)
-- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA - 4-day tour](/tours/transfagarasan-transylvania-4-days/)
-- [CITADELS of TRANSYLVANIA - 3-day city break](/tours/citadels-of-transylvania-3-days/)
+- [RURAL MARAMUREȘ and the SAXON HEARTLAND of Transylvania - 7-day tour](/offer-maramures-transylvania-7-days/)
+- [ONE WEEK full of TRANSYLVANIA - 6-day tour](/offer-one-week-transylvania-6-days/)
+- [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA - 4-day tour](/offer-transfagarasan-to-transylvania-4-days/)
+- [CITADELS of TRANSYLVANIA - 3-day city break](/offer-citadels/)

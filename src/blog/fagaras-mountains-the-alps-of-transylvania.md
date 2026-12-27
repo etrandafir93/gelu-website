@@ -9,8 +9,8 @@ wordpressId: 6397
 ---
 With eight peaks exceeding 2,500 m, Fagaras mountains are the highest in Romania. The 75 km mountain ridge is bordered in the west by the valley of the Olt River (Red Tower Pass) and in the east by Bran Pass. The highest peak is Moldoveanu, with 2.544 m (8,346 ft), while the most impressive is Negoiu - 2,535 m (8,317 ft).
 
-[On TRANSFAGARASAN Mountain Road to the HEART of SAXON TRANSYLVANIA - 4 day-tour (3 overnights)](/tours/transfagarasan-transylvania-4-days/)
-[Crossing “The Alps of Transylvania”](/blog/transfagarasan/)
+[On TRANSFAGARASAN Mountain Road to the HEART of SAXON TRANSYLVANIA - 4 day-tour (3 overnights)](/offer-transfagarasan-to-transylvania-4-days/)
+[Crossing “The Alps of Transylvania”](/transfagarasan/)
 
 ![fagaras caltun negoiu](/assets/img/blog/fagaras-mountains-the-alps-of-transylvania-1.jpg)
 

@@ -32,9 +32,9 @@ This way, for long tours, it avoids crossing the Southern Carpathians twice, bac
 ## Read more
 
 - [Our tours, YOUR DESTINATIONS](/#tours)
-- [VIDEO: An uplifting prayer call from the vibrant Semantron at MOLDOVITA!](/blog/semantron-moldovita/)
-- [The UNESCO listing for SUCEVITA is for its amazing mural painting](/blog/sucevita-unesco-masterpiece-mural-painting/)
-- [VORONET monastery, a medieval witness of piety and glory](/blog/voronet/)
-- [VIDEO. Stephen the Great’s resounding 1475 victory over the Ottomans at Vaslui](/blog/stephen-the-great-battle-of-vaslui/)
-- [A Jewish cemetery in Bukovina tells the “doctor of the poor” story of Isak Lehrer](/blog/jewish-cemetery-bucovina-doctor-of-the-poor/)
-- [The 140-year-old Bukovina steam train is attracting more tourists](/blog/steam-train-bucovina/)
+- [VIDEO: An uplifting prayer call from the vibrant Semantron at MOLDOVITA!](/semantron-moldovita/)
+- [The UNESCO listing for SUCEVITA is for its amazing mural painting](/sucevita-unesco-masterpiece-mural-painting/)
+- [VORONET monastery, a medieval witness of piety and glory](/voronet/)
+- [VIDEO. Stephen the Great’s resounding 1475 victory over the Ottomans at Vaslui](/stephen-the-great-battle-of-vaslui/)
+- [A Jewish cemetery in Bukovina tells the “doctor of the poor” story of Isak Lehrer](/jewish-cemetery-bucovina-doctor-of-the-poor/)
+- [The 140-year-old Bukovina steam train is attracting more tourists](/steam-train-bucovina/)

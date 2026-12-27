@@ -23,7 +23,7 @@ Reflet des belles maisons blanches aujourd’hui restaurées, l’ancienne prosp
 
 Situé près des pittoresques gorges de Turda, Rimetea est une excellente destination de randonnée vers le sommet de Piatra Secuiului, les ruines de la forteresse médiévale du village voisin de Colțești, les anciennes mines de minerai de fer, ou la Grotte des Étudiants – on dit que c’est là que des étudiants hongrois trouvèrent refuge en janvier 1849, pendant la révolution hongroise, quand la forteresse d’Aiud fut dévastée par les forces roumaines, alors alliées à l’armée impériale autrichienne.
 
-Rimetea est une excellente étape sur le trajet assez long entre [Sibiu](/fr/blog/sibiu/) et le [Maramureș](/blog/venez-decouvrir-lunivers-des-paysans-de-maramures/). Sur les circuits plus longs, quand je dois « couper » cette longue route entre Sibiu et [le village magique de Breb](/blog/village-breb-maramures/), je recommande toujours Rimetea comme lieu de séjour aux voyageurs qui préfèrent un endroit tranquille à Cluj, la ville la plus dynamique de Roumanie.
+Rimetea est une excellente étape sur le trajet assez long entre [Sibiu](/fr/sibiu/) et le [Maramureș](/venez-decouvrir-lunivers-des-paysans-de-maramures/). Sur les circuits plus longs, quand je dois « couper » cette longue route entre Sibiu et [le village magique de Breb](/village-breb-maramures/), je recommande toujours Rimetea comme lieu de séjour aux voyageurs qui préfèrent un endroit tranquille à Cluj, la ville la plus dynamique de Roumanie.
 
 ![Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte ! – photo 2](/assets/img/blog/rimetea-village-transylvania-3.jpg)
 
@@ -33,10 +33,10 @@ Rimetea est une excellente étape sur le trajet assez long entre [Sibiu](/fr/blo
 
 ## À lire aussi
 
-- [Venez découvrir la culture, l’histoire et les sentiers de randonnée de la Transylvanie](/fr/blog/hiking-transylvania-rimetea-sighisoara-biertan/)
+- [Venez découvrir la culture, l’histoire et les sentiers de randonnée de la Transylvanie](/fr/hiking-transylvania-rimetea-sighisoara-biertan/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)
-- [Cluj est un excellent point de départ en Transylvanie](/blog/cluj-est-un-excellent-point-de-depart-en-transylvanie/)
-- [Sighișoara, la citadelle vivante](/fr/blog/sighisoara/)
-- [Sereine, charmante et profondément enracinée dans l’histoire, Sibiu est la plus belle ville de Transylvanie](/fr/blog/sibiu/)
-- [Brașov, la ville que j’aime le plus](/fr/blog/brasov-kronstadt/)
-- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/blog/village-breb-maramures/)
+- [Cluj est un excellent point de départ en Transylvanie](/cluj-est-un-excellent-point-de-depart-en-transylvanie/)
+- [Sighișoara, la citadelle vivante](/fr/sighisoara/)
+- [Sereine, charmante et profondément enracinée dans l’histoire, Sibiu est la plus belle ville de Transylvanie](/fr/sibiu/)
+- [Brașov, la ville que j’aime le plus](/fr/brasov-kronstadt/)
+- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/village-breb-maramures/)

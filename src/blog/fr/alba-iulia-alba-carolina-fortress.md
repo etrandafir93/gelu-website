@@ -25,5 +25,5 @@ La cathédrale catholique Saint-Michel d’Alba Iulia
 
 ## À lire aussi
 
-- [Le corbeau, l’anneau, le roi : les légendes de Jean Hunyadi](/fr/blog/john-hunyadi-corvin-ring-legend/)
-- [La cloche de midi et la fête de la Transfiguration – les héritages de la victoire de Jean Hunyadi sur les Turcs à Belgrade, en 1456](/fr/blog/noon-bell-transfiguration-hunyadi-belgrade/)
+- [Le corbeau, l’anneau, le roi : les légendes de Jean Hunyadi](/fr/john-hunyadi-corvin-ring-legend/)
+- [La cloche de midi et la fête de la Transfiguration – les héritages de la victoire de Jean Hunyadi sur les Turcs à Belgrade, en 1456](/fr/noon-bell-transfiguration-hunyadi-belgrade/)

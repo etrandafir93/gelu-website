@@ -11,7 +11,7 @@ A Royal Gift…
 
 ![The Hunyadi – Corvin Castle – photo 1](/assets/img/blog/hunyadi-corvin-castle-1.jpg)
 
-In 1409, the Hungarian king Sigismund of Luxembourg ennobled one of his faithful knights – [a Wallachian boyar named Voicu (Vojk)](/blog/john-hunyadi-corvin-ring-legend/) – and gave him a castle from Hunedoara – the Hunyadi Castle.
+In 1409, the Hungarian king Sigismund of Luxembourg ennobled one of his faithful knights – [a Wallachian boyar named Voicu (Vojk)](/john-hunyadi-corvin-ring-legend/) – and gave him a castle from Hunedoara – the Hunyadi Castle.
 
 Voicu was the father of a great millitary leader, John Hunyadi, who became the regent of Hungary during turbulent times and defeated in Belgrade the Sultan of the Ottoman empire, Mehmed II, the conqueror of Constantinople.
 

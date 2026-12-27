@@ -9,4 +9,4 @@ wordpressId: 5445
 ---
 The ancestry of John Hunyadi (Corvin): facts, legends and suppositions.
 
-Worth reading: [**The Noon Bell and the Feast of Transfiguration – two legacies of John Hunyadi’s victory over the Turks**](/blog/noon-bell-transfiguration-hunyadi-belgrade/)
+Worth reading: [**The Noon Bell and the Feast of Transfiguration – two legacies of John Hunyadi’s victory over the Turks**](/noon-bell-transfiguration-hunyadi-belgrade/)

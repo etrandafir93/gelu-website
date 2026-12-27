@@ -33,7 +33,7 @@ Au crépuscule de sa vie, le prince moldave confia à son médecin vénitien : 
 
 ## L’histoire de Voroneț
 
-En 1476, un an après l’éclatante victoire d’Étienne contre les Turcs à Vaslui ([la bataille de _Podul Înalt_](/fr/blog/stephen-the-great-battle-of-vaslui/)), une armée ottomane de 120 000 hommes, menée en personne par le sultan Mehmed II, envahit la Moldavie. Le conquérant de Constantinople avait soif de venger le massacre de ses 45 000 soldats lors de la bataille de Vaslui l’année précédente et de punir l’impertinent voïvode _giaour_ qui gouvernait la principauté de Moldavie, refusait de payer tribut et de livrer le port de _Chilia_.
+En 1476, un an après l’éclatante victoire d’Étienne contre les Turcs à Vaslui ([la bataille de _Podul Înalt_](/fr/stephen-the-great-battle-of-vaslui/)), une armée ottomane de 120 000 hommes, menée en personne par le sultan Mehmed II, envahit la Moldavie. Le conquérant de Constantinople avait soif de venger le massacre de ses 45 000 soldats lors de la bataille de Vaslui l’année précédente et de punir l’impertinent voïvode _giaour_ qui gouvernait la principauté de Moldavie, refusait de payer tribut et de livrer le port de _Chilia_.
 
 Étienne fut alors vaincu par Mehmed le Conquérant à la bataille de Războieni (26 juillet 1476). Le lieu est depuis connu aussi comme _la Vallée Blanche_ – _Valea Albă_ – à cause des amas d’ossements restés sur le champ de bataille pendant deux décennies encore.
 
