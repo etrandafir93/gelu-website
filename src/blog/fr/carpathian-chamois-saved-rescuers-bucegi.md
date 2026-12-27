@@ -21,4 +21,4 @@ Deux jours de rencontres rapprochées avec des chamois familiers, qui vivent sur
 
 ## À lire aussi
 
-- [The Curious Chamois of Piatra Craiului](/fr/blog/chamois-romania-piatra-craiului/)
+- [Les chamois curieux de Piatra Craiului](/fr/blog/chamois-romania-piatra-craiului/)

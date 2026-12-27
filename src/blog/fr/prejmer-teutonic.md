@@ -28,9 +28,9 @@ L’église fortifiée de Prejmer est un témoignage des fortifications des Saxo
 ## À lire aussi
 
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)
-- [BRASOV is the city I love most](/fr/blog/brasov-kronstadt/)
-- [SIGHISOARA, the living citadel](/fr/blog/sighisoara/)
-- [SIBIU, the city founded by a German furrier in the 12th century](/fr/blog/sibiu/)
-- [CLUJ is a great place to start or finish our tours](/blog/cluj-est-un-excellent-point-de-depart-en-transylvanie/)
-- [Rimetea village, a stunning white-green wonder of Transylvania!](/fr/blog/rimetea-village-transylvania/)
-- [Breb village: perfect Stay&Enjoy Maramureș](/blog/village-breb-maramures/)
+- [Brașov, la ville que j’aime le plus](/fr/blog/brasov-kronstadt/)
+- [Sighișoara, la citadelle vivante](/fr/blog/sighisoara/)
+- [Sereine, charmante et profondément enracinée dans l’histoire, Sibiu est la plus belle ville de Transylvanie](/fr/blog/sibiu/)
+- [Cluj est un excellent point de départ en Transylvanie](/blog/cluj-est-un-excellent-point-de-depart-en-transylvanie/)
+- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/blog/rimetea-village-transylvania/)
+- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/blog/village-breb-maramures/)

@@ -17,5 +17,5 @@ lang: fr
 
 ## À lire aussi
 
-- [Amazing Gothic Fresco! And a Lively Village](/fr/blog/malancrav-church-village-transylvania/)
-- [Hiking on Via Transilvanica](/fr/blog/three-days-on-tent-on-via-transilvanica/)
+- [Mălâncrav, un village vivant](/fr/blog/malancrav-church-village-transylvania/)
+- [Randonnée sur la Via Transilvanica](/fr/blog/three-days-on-tent-on-via-transilvanica/)

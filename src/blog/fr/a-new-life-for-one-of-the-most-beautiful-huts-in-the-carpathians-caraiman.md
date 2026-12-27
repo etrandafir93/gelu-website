@@ -23,5 +23,5 @@ Fin juillet 2023, juste avant la réouverture officielle au public, Alexandru To
 
 ## À lire aussi
 
-- [Bucegi Mountains](/fr/blog/bucegi-mountains/)
+- [Les monts Bucegi](/fr/blog/bucegi-mountains/)
 - [4-DAY PRIVATE TOUR: On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/fr/tours/transfagarasan-transylvania-4-days/)

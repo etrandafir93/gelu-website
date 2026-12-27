@@ -17,6 +17,6 @@ Pendant environ une heure, de Câmpina à Brașov, les vues sur les massifs des 
 
 ## À lire aussi
 
-- [Bucegi Mountains](/fr/blog/bucegi-mountains/)
-- [Unspoiled nature](/fr/blog/unspoiled-nature/)
+- [Les monts Bucegi](/fr/blog/bucegi-mountains/)
+- [Une nature intacte. Les Carpates](/fr/blog/unspoiled-nature/)
 - [On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/fr/tours/transfagarasan-transylvania-4-days/)

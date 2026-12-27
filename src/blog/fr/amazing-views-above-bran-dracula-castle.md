@@ -39,8 +39,8 @@ Bien sûr, on peut aussi partir d’ici pour des randonnées en montagne – cer
 
 ## À lire aussi
 
-- [Brasov (Kronstadt)](/fr/blog/brasov-kronstadt/)
-- [Bran (Dracula) castle](/fr/blog/bran/)
-- [Sibiu, the city founded by a German furrier in the 12th century](/fr/blog/sibiu/)
-- [Sighisoara, the living citadel](/fr/blog/sighisoara/)
+- [Brașov, la ville que j’aime le plus](/fr/blog/brasov-kronstadt/)
+- [Le château de Bran](/fr/blog/bran/)
+- [Sereine, charmante et profondément enracinée dans l’histoire, Sibiu est la plus belle ville de Transylvanie](/fr/blog/sibiu/)
+- [Sighișoara, la citadelle vivante](/fr/blog/sighisoara/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)

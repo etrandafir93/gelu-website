@@ -37,9 +37,9 @@ En visitant Cisnădioara avec des collègues du chœur de la cathédrale gréco-
 
 ## À lire aussi
 
-- [Serene, charming and deeply rooted in history, Sibiu is Transylvania’s most beautiful city](/fr/blog/sibiu/)
-- [Carta Abbey – Cistercians’ easternmost outpost in Europe](/fr/blog/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/)
-- [Transfagarasan. Crossing “The Alps of Transylvania”](/fr/blog/transfagarasan/)
-- [Rimetea village, a stunning white-green wonder of Transylvania!](/fr/blog/rimetea-village-transylvania/)
-- [Sighisoara, the living citadel](/fr/blog/sighisoara/)
+- [Sereine, charmante et profondément enracinée dans l’histoire, Sibiu est la plus belle ville de Transylvanie](/fr/blog/sibiu/)
+- [Le monastère cistercien le plus à l’est d’Europe se trouvait en Transylvanie](/fr/blog/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/)
+- [La Transfăgărășan. Traverser les « Alpes de Transylvanie »](/fr/blog/transfagarasan/)
+- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/blog/rimetea-village-transylvania/)
+- [Sighișoara, la citadelle vivante](/fr/blog/sighisoara/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)

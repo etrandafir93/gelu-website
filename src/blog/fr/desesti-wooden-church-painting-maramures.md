@@ -63,13 +63,13 @@ Pour moi, l’église de Desești figure parmi les trois plus belles églises en
 
 ## À lire aussi
 
-- [Visit the Desesti wooden church to feast your eyes](/fr/blog/wooden-church-desesti-maramures/)
-- [What makes the wooden church of Rogoz, Maramureș, so special?](/fr/blog/rogoz-wooden-church/)
-- [Surdesti wooden church: 300 years of carpentry craftsmanship](/fr/blog/surdesti-wooden-church-maramures/)
-- [Easter Sunday in Maramureș](/fr/blog/sunday-easter-in-maramures/)
-- [Breb village. Magical place to stay in Maramureș](/blog/village-breb-maramures/)
-- [Vasile is the living memory of Breb village](/fr/blog/vasile-is-the-living-memory-of-breb-village/)
-- [##### Ieud – the Wooden Cathedral of Maramureș](/fr/blog/ieud-wooden-church/)
-- [##### Visiting Maramureș is like travelling in time...](/fr/blog/rural-maramures/)
+- [Visitez l’église en bois de Desești : un festin pour les yeux](/fr/blog/wooden-church-desesti-maramures/)
+- [Qu’est-ce qui rend l’église en bois de Rogoz, au Maramureș, si particulière ?](/fr/blog/rogoz-wooden-church/)
+- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/blog/surdesti-wooden-church-maramures/)
+- [Pâques au Maramureș](/fr/blog/sunday-easter-in-maramures/)
+- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/blog/village-breb-maramures/)
+- [Vasile, la mémoire vivante du village de Breb](/fr/blog/vasile-is-the-living-memory-of-breb-village/)
+- [Ieud – la cathédrale en bois du Maramureș](/fr/blog/ieud-wooden-church/)
+- [Le Maramureș rural](/fr/blog/rural-maramures/)
 - [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/tours/maramures-saxon-heartland-7-days/)
-- [##### MARAMUREȘ: The wooden churches of Romanian peasants' faith](/blog/eglises-en-bois-roumanie-maramures/)
+- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/blog/eglises-en-bois-roumanie-maramures/)

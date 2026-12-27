@@ -20,5 +20,5 @@ Mais ces inscriptions ne donnent pas seulement une date : elles ont aussi une f
 ## À lire aussi
 
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)
-- [Prince Charles supports Romanian tourism in an powerful VIDEO](/fr/blog/prince-charles-supports-romanian-tourism-video/)
-- [Viscri became the famous of Transylvania; it captivated Prince Charles](/fr/blog/viscri/)
+- [Le prince Charles soutient le tourisme roumain dans une vidéo saisissante](/fr/blog/prince-charles-supports-romanian-tourism-video/)
+- [Viscri est devenu célèbre en Transylvanie ; il a séduit le prince Charles](/fr/blog/viscri/)

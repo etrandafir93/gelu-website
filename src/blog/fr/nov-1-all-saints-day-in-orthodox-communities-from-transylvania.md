@@ -25,6 +25,6 @@ Les cérémonies et prières orthodoxes pour les défunts sont particulièrement
 
 ## À lire aussi
 
-- [##### Visiting Maramureș is like travelling in time...](/fr/blog/rural-maramures/)
+- [Le Maramureș rural](/fr/blog/rural-maramures/)
 - [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/tours/maramures-saxon-heartland-7-days/)
-- [##### MARAMUREȘ: The wooden cathedrals of the Romanian peasants faith](/blog/eglises-en-bois-roumanie-maramures/)
+- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/blog/eglises-en-bois-roumanie-maramures/)

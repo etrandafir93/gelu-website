@@ -22,4 +22,4 @@ Le roi Carol Ier a fait construire le château de Peleș entre 1873 et 1914 comm
 ## À lire aussi
 
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)
-- [Prince Charles supports Romanian tourism in an powerful VIDEO](/fr/blog/prince-charles-supports-romanian-tourism-video/)
+- [Le prince Charles soutient le tourisme roumain dans une vidéo saisissante](/fr/blog/prince-charles-supports-romanian-tourism-video/)

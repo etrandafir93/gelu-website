@@ -37,6 +37,6 @@ L’évêque métropolite orthodoxe Gheorghe Movilă, l’un des fondateurs du m
 
 ## À lire aussi
 
-- [Stephen the Great’s resounding 1475 victory over the Ottomans at Vaslui](/fr/blog/stephen-the-great-battle-of-vaslui/)
-- [Voronet, a medieval witness of piety and glory](/fr/blog/voronet/)
-- [Romania, the most religious country in Europe](/fr/blog/romania-the-most-religious-country-in-europe/)
+- [VIDÉO. L’éclatante victoire d’Étienne le Grand sur les Ottomans à Vaslui, en 1475](/fr/blog/stephen-the-great-battle-of-vaslui/)
+- [Voroneț, témoin médiéval de piété et de gloire](/fr/blog/voronet/)
+- [La Roumanie, pays le plus religieux d’Europe](/fr/blog/romania-the-most-religious-country-in-europe/)

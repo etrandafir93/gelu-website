@@ -45,10 +45,10 @@ La table des ancêtres garde la mémoire des aïeux de la communauté de Rogoz. 
 
 ## À lire aussi
 
-- [Surdesti wooden church: 300 years of carpentry craftsmanship](/fr/blog/surdesti-wooden-church-maramures/)
-- [Easter Sunday in Maramureș](/fr/blog/sunday-easter-in-maramures/)
-- [Breb village. Magical place to stay in Maramureș](/blog/village-breb-maramures/)
-- [##### Ieud – the Wooden Cathedral of Maramureș](/fr/blog/ieud-wooden-church/)
-- [##### Visiting Maramureș is like travelling in time...](/fr/blog/rural-maramures/)
+- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/blog/surdesti-wooden-church-maramures/)
+- [Pâques au Maramureș](/fr/blog/sunday-easter-in-maramures/)
+- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/blog/village-breb-maramures/)
+- [Ieud – la cathédrale en bois du Maramureș](/fr/blog/ieud-wooden-church/)
+- [Le Maramureș rural](/fr/blog/rural-maramures/)
 - [##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/tours/maramures-saxon-heartland-7-days/)
-- [##### MARAMUREȘ: The wooden churches of Romanian peasants' faith](/blog/eglises-en-bois-roumanie-maramures/)
+- [On trouve de magnifiques églises en bois à Maramureș, en Roumanie](/blog/eglises-en-bois-roumanie-maramures/)

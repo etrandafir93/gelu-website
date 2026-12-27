@@ -102,7 +102,7 @@ Ce jour-là, le transfert pour le vol de départ peut être assuré. De Sibiu, i
 
 ## À lire aussi
 
-- [Three days on tent on Via Transilvanica, from Sighisoara to Biertan](/fr/blog/three-days-on-tent-on-via-transilvanica/)
-- [Rimetea village, a stunning white-green wonder of Transylvania!](/fr/blog/rimetea-village-transylvania/)
-- [Sighisoara, the living citadel](/fr/blog/sighisoara/)
+- [Randonnée sur la Via Transilvanica](/fr/blog/three-days-on-tent-on-via-transilvanica/)
+- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/blog/rimetea-village-transylvania/)
+- [Sighișoara, la citadelle vivante](/fr/blog/sighisoara/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)

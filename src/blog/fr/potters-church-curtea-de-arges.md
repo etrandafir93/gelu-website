@@ -17,5 +17,5 @@ Quand vous êtes dans la ville royale de Curtea de Argeș pour visiter l’impre
 
 ## À lire aussi
 
-- [##### The Royal Town – Curtea de Arges](/blog/curtea-de-arges-la-ville-royale/)
-- [##### Transfagarasan. Crossing “The Alps of Transylvania”](/fr/blog/transfagarasan/)
+- [Curtea de Arges, la ville royale](/blog/curtea-de-arges-la-ville-royale/)
+- [La Transfăgărășan. Traverser les « Alpes de Transylvanie »](/fr/blog/transfagarasan/)

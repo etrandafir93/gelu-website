@@ -32,9 +32,9 @@ Ainsi, pour les longs circuits, on évite de traverser deux fois, à l’aller e
 ## À lire aussi
 
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)
-- [VIDEO: An uplifting prayer call from the vibrant Semantron at MOLDOVITA!](/fr/blog/semantron-moldovita/)
-- [The UNESCO listing for SUCEVITA is for its amazing mural painting](/fr/blog/sucevita-unesco-masterpiece-mural-painting/)
-- [VORONET monastery, a medieval witness of piety and glory](/fr/blog/voronet/)
-- [VIDEO. Stephen the Great’s resounding 1475 victory over the Ottomans at Vaslui](/fr/blog/stephen-the-great-battle-of-vaslui/)
-- [A Jewish cemetery in Bukovina tells the “doctor of the poor” story of Isak Lehrer](/fr/blog/jewish-cemetery-bucovina-doctor-of-the-poor/)
-- [The 140-year-old Bukovina steam train is attracting more tourists](/fr/blog/steam-train-bucovina/)
+- [Un appel à la prière vibrant, porté par le simandre de Moldovița !](/fr/blog/semantron-moldovita/)
+- [Sucevița est classée à l’UNESCO pour ses étonnantes peintures murales](/fr/blog/sucevita-unesco-masterpiece-mural-painting/)
+- [Voroneț, témoin médiéval de piété et de gloire](/fr/blog/voronet/)
+- [VIDÉO. L’éclatante victoire d’Étienne le Grand sur les Ottomans à Vaslui, en 1475](/fr/blog/stephen-the-great-battle-of-vaslui/)
+- [Un cimetière juif de Bucovine raconte l’histoire du « médecin des pauvres », Isak Lehrer](/fr/blog/jewish-cemetery-bucovina-doctor-of-the-poor/)
+- [Le train à vapeur de Bucovine, vieux de 140 ans, attire de plus en plus de touristes](/fr/blog/steam-train-bucovina/)

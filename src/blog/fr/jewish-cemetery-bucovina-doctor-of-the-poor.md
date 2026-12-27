@@ -39,6 +39,6 @@ Isak Lehrer est mort en 1971. À la fin des années 1970, trois Juifs vivaient e
 
 ## À lire aussi
 
-- [VIDEO: The traumatic memories of the deportation of Jews from Maramureș](/fr/blog/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/)
-- [Jewish deportation from Maramureș witnessed by a local pastor](/fr/blog/jewish-deportation-maramures/)
+- [VIDÉO : les souvenirs traumatisants de la déportation des Juifs du Maramureș](/fr/blog/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/)
+- [La déportation des Juifs du Maramureș vue par un prêtre local](/fr/blog/jewish-deportation-maramures/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)

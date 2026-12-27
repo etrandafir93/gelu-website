@@ -41,6 +41,6 @@ Une grande partie du tournage de la série [Mercredi (inspirée de la franchise 
 
 ## À lire aussi
 
-- [Peles Castle is a stunning showcase of the beauty of royal Romania!](/fr/blog/peles-castle/)
-- [The Bran Castle](/fr/blog/bran/)
-- [Brasov (Kronstadt)](/fr/blog/brasov-kronstadt/)
+- [Le château de Peleș, une superbe vitrine de la beauté de la Roumanie royale !](/fr/blog/peles-castle/)
+- [Le château de Bran](/fr/blog/bran/)
+- [Brașov, la ville que j’aime le plus](/fr/blog/brasov-kronstadt/)

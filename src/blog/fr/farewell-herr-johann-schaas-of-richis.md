@@ -36,4 +36,4 @@ Johann Schaas a fini son voyage sur cette terre en partant à la rencontre de no
 
 ## À lire aussi
 
-- [The Saxon fortified churches of Transylvania](/fr/blog/the-saxon-transylvania/)
+- [La Transylvanie saxonne](/fr/blog/the-saxon-transylvania/)

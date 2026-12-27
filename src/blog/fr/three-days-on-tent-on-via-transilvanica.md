@@ -47,7 +47,7 @@ La citadelle de Sighișoara, notre point de départ sur la Via Transilvanica
 
 ## À lire aussi
 
-- [Come and check out Transylvania’s amazing culture, history and hiking trails](/fr/blog/hiking-transylvania-rimetea-sighisoara-biertan/)
-- [Sighisoara, the living citadel](/fr/blog/sighisoara/)
-- [Rimetea village, a stunning white-green wonder of Transylvania!](/fr/blog/rimetea-village-transylvania/)
+- [Venez découvrir la culture, l’histoire et les sentiers de randonnée de la Transylvanie](/fr/blog/hiking-transylvania-rimetea-sighisoara-biertan/)
+- [Sighișoara, la citadelle vivante](/fr/blog/sighisoara/)
+- [Venez à Rimetea, joyau caché de Transylvanie, merveille blanche et verte !](/fr/blog/rimetea-village-transylvania/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)

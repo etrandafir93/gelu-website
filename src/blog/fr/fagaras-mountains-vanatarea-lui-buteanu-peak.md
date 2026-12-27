@@ -21,5 +21,5 @@ Près de la route de montagne Transfăgărășan, à 1 h 30–2 h du lac et du r
 
 ## À lire aussi
 
-- [Transfagarasan. Crossing “The Alps of Transylvania”](/fr/blog/transfagarasan/)
+- [La Transfăgărășan. Traverser les « Alpes de Transylvanie »](/fr/blog/transfagarasan/)
 - [4-DAY PRIVATE TOUR: On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/fr/tours/transfagarasan-transylvania-4-days/)

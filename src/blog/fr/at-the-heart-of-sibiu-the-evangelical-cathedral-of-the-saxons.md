@@ -24,4 +24,4 @@ Quand vous visiterez la cathédrale évangélique, n’hésitez pas à contacter
 ## À lire aussi
 
 - [4-DAY PRIVATE TOUR: On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/fr/tours/transfagarasan-transylvania-4-days/)
-- [SIBIU – Hermannstadt](/fr/blog/sibiu/)
+- [Sereine, charmante et profondément enracinée dans l’histoire, Sibiu est la plus belle ville de Transylvanie](/fr/blog/sibiu/)

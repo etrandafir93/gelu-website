@@ -23,10 +23,10 @@ Biltiu-Dancuș a placé la Nativité dans l’étable (alors que la grotte est l
 
 ## À lire aussi
 
-- [Visiting Maramureș is like travelling in time...](/fr/blog/rural-maramures/)
+- [Le Maramureș rural](/fr/blog/rural-maramures/)
 - [Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour](/fr/tours/maramures-saxon-heartland-7-days/)
-- [Ieud – the Wooden Cathedral of Maramureș](/fr/blog/ieud-wooden-church/)
-- [Voronet, a medieval witness of piety and glory](/fr/blog/voronet/)
-- [Blaj, the sacred place of the national resurgence of Romania](/fr/blog/blaj-the-resurgence-of-the-romanian-nation/)
-- [Stavropoleos monastery. The Jewel within the very heart of the city](/fr/blog/stavropoleos-monastery/)
-- [A life rhythmed by prayers. A touching inscription on a Viscri house](/fr/blog/viscri-house-inscription/)
+- [Ieud – la cathédrale en bois du Maramureș](/fr/blog/ieud-wooden-church/)
+- [Voroneț, témoin médiéval de piété et de gloire](/fr/blog/voronet/)
+- [Blaj, la renaissance de la nation roumaine](/fr/blog/blaj-the-resurgence-of-the-romanian-nation/)
+- [Stavropoleos : le joyau au cœur de la ville](/fr/blog/stavropoleos-monastery/)
+- [Une émouvante inscription de Viscri reflète une vie rythmée par la prière](/fr/blog/viscri-house-inscription/)

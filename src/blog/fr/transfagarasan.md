@@ -27,4 +27,4 @@ _[• Sur la route de montagne TRANSFĂGĂRĂȘAN jusqu’au CŒUR de la TRANSYL
 
 ## À lire aussi
 
-- [• Sibiu (Hermanstadt)](/fr/blog/sibiu/)
+- [Sereine, charmante et profondément enracinée dans l’histoire, Sibiu est la plus belle ville de Transylvanie](/fr/blog/sibiu/)

@@ -23,8 +23,8 @@ L’étude de l’Académie de 2020 confirme deux autres études internationales
 
 ## À lire aussi
 
-- [Voronet, a medieval witness of piety and glory](/fr/blog/voronet/)
-- [Blaj, the sacred place of the national resurgence of Romania](/fr/blog/blaj-the-resurgence-of-the-romanian-nation/)
-- [Carta Abbey – Cistercians’ easternmost outpost in Europe](/fr/blog/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/)
-- [Stavropoleos monastery. The Jewel within the very heart of the city](/fr/blog/stavropoleos-monastery/)
-- [A life rhythmed by prayers. A touching inscription on a Viscri house](/fr/blog/viscri-house-inscription/)
+- [Voroneț, témoin médiéval de piété et de gloire](/fr/blog/voronet/)
+- [Blaj, la renaissance de la nation roumaine](/fr/blog/blaj-the-resurgence-of-the-romanian-nation/)
+- [Le monastère cistercien le plus à l’est d’Europe se trouvait en Transylvanie](/fr/blog/carta-abbey-the-easternmost-outpost-of-the-cistercians-in-europe/)
+- [Stavropoleos : le joyau au cœur de la ville](/fr/blog/stavropoleos-monastery/)
+- [Une émouvante inscription de Viscri reflète une vie rythmée par la prière](/fr/blog/viscri-house-inscription/)

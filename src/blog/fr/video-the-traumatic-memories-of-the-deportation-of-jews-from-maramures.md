@@ -20,6 +20,6 @@ Les Juifs installés dans la région du Maramureș y sont arrivés en grande par
 ## À lire aussi
 
 - [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/fr/tours/maramures-saxon-heartland-7-days/)
-- [Surdesti wooden church: 300 years of carpentry craftsmanship](/fr/blog/surdesti-wooden-church-maramures/)
-- [Rural MARAMUREȘ](/fr/blog/rural-maramures/)
-- [Magical places to stay in Transylvania: BREB village](/blog/village-breb-maramures/)
+- [L’incroyable église de Surdești : 300 ans de savoir-faire charpentier](/fr/blog/surdesti-wooden-church-maramures/)
+- [Le Maramureș rural](/fr/blog/rural-maramures/)
+- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/blog/village-breb-maramures/)

@@ -29,7 +29,7 @@ Cette pièce de bois est un _simandre_. Moines et moniales s’en servent pour a
 
 ## À lire aussi
 
-- [The UNESCO listing for Sucevita is for its amazing mural painting](/fr/blog/sucevita-unesco-masterpiece-mural-painting/)
-- [Stephen the Great’s resounding 1475 victory over the Ottomans at Vaslui](/fr/blog/stephen-the-great-battle-of-vaslui/)
-- [Voronet, a medieval witness of piety and glory](/fr/blog/voronet/)
-- [Romania, the most religious country in Europe](/fr/blog/romania-the-most-religious-country-in-europe/)
+- [Sucevița est classée à l’UNESCO pour ses étonnantes peintures murales](/fr/blog/sucevita-unesco-masterpiece-mural-painting/)
+- [VIDÉO. L’éclatante victoire d’Étienne le Grand sur les Ottomans à Vaslui, en 1475](/fr/blog/stephen-the-great-battle-of-vaslui/)
+- [Voroneț, témoin médiéval de piété et de gloire](/fr/blog/voronet/)
+- [La Roumanie, pays le plus religieux d’Europe](/fr/blog/romania-the-most-religious-country-in-europe/)

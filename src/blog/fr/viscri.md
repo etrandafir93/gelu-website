@@ -19,5 +19,5 @@ Souvenirs d’été – VISCRI
 
 ## À lire aussi
 
-- [A life rhythmed by prayers – a touching inscription on a XIX century house](/fr/blog/viscri-house-inscription/)
-- [Romanian villages: Prince Charles stood up to comrade Ceausescu](/fr/blog/prince-charles-ceausescu-villages-systematisation/)
+- [Une émouvante inscription de Viscri reflète une vie rythmée par la prière](/fr/blog/viscri-house-inscription/)
+- [Villages roumains : quand le prince Charles a tenu tête au camarade Ceaușescu](/fr/blog/prince-charles-ceausescu-villages-systematisation/)

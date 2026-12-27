@@ -84,6 +84,6 @@ En 1989, le prince Charles s’est élevé contre le dictateur communiste roumai
 ## À lire aussi
 
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)
-- [Prince Charles supports Romanian tourism in an powerful VIDEO](/fr/blog/prince-charles-supports-romanian-tourism-video/)
-- [Viscri became the famous of Transylvania; it captivated Prince Charles](/fr/blog/viscri/)
-- [A moving Viscri inscription reflects a life shaped by prayer](/fr/blog/viscri-house-inscription/)
+- [Le prince Charles soutient le tourisme roumain dans une vidéo saisissante](/fr/blog/prince-charles-supports-romanian-tourism-video/)
+- [Viscri est devenu célèbre en Transylvanie ; il a séduit le prince Charles](/fr/blog/viscri/)
+- [Une émouvante inscription de Viscri reflète une vie rythmée par la prière](/fr/blog/viscri-house-inscription/)

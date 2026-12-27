@@ -33,10 +33,10 @@ Rimetea est une excellente étape sur le trajet assez long entre [Sibiu](/fr/blo
 
 ## À lire aussi
 
-- [Come and check out Transylvania’s amazing culture, history and HIKING trails](/fr/blog/hiking-transylvania-rimetea-sighisoara-biertan/)
+- [Venez découvrir la culture, l’histoire et les sentiers de randonnée de la Transylvanie](/fr/blog/hiking-transylvania-rimetea-sighisoara-biertan/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)
-- [CLUJ is a great place to start or finish our tours](/blog/cluj-est-un-excellent-point-de-depart-en-transylvanie/)
-- [SIGHISOARA, the living citadel](/fr/blog/sighisoara/)
-- [SIBIU, the city founded by a German furrier in the 12th century](/fr/blog/sibiu/)
-- [BRASOV is the city I love most](/fr/blog/brasov-kronstadt/)
-- [Breb village: perfect Stay&Enjoy Maramureș](/blog/village-breb-maramures/)
+- [Cluj est un excellent point de départ en Transylvanie](/blog/cluj-est-un-excellent-point-de-depart-en-transylvanie/)
+- [Sighișoara, la citadelle vivante](/fr/blog/sighisoara/)
+- [Sereine, charmante et profondément enracinée dans l’histoire, Sibiu est la plus belle ville de Transylvanie](/fr/blog/sibiu/)
+- [Brașov, la ville que j’aime le plus](/fr/blog/brasov-kronstadt/)
+- [Rendez-vous à Breb pour découvrir la vie rurale de Maramureș](/blog/village-breb-maramures/)

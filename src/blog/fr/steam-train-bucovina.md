@@ -37,10 +37,10 @@ La belle église du couvent orthodoxe de Moldovița, bâtie en 1532, est l’une
 
 ## À lire aussi
 
-- [VIDEO: An uplifting prayer call from the vibrant Semantron at MOLDOVITA!](/fr/blog/semantron-moldovita/)
-- [The UNESCO listing for SUCEVITA is for its amazing mural painting](/fr/blog/sucevita-unesco-masterpiece-mural-painting/)
-- [VORONET monastery, a medieval witness of piety and glory](/fr/blog/voronet/)
-- [VIDEO. Stephen the Great’s resounding 1475 victory over the Ottomans at Vaslui](/fr/blog/stephen-the-great-battle-of-vaslui/)
-- [A Jewish cemetery in Bukovina tells the “doctor of the poor” story of Isak Lehrer](/fr/blog/jewish-cemetery-bucovina-doctor-of-the-poor/)
-- [IASI city is a really nice place to start or finish!](/fr/blog/why-not-choose-iasi-to-start-or-end-your-tour-with-us/)
+- [Un appel à la prière vibrant, porté par le simandre de Moldovița !](/fr/blog/semantron-moldovita/)
+- [Sucevița est classée à l’UNESCO pour ses étonnantes peintures murales](/fr/blog/sucevita-unesco-masterpiece-mural-painting/)
+- [Voroneț, témoin médiéval de piété et de gloire](/fr/blog/voronet/)
+- [VIDÉO. L’éclatante victoire d’Étienne le Grand sur les Ottomans à Vaslui, en 1475](/fr/blog/stephen-the-great-battle-of-vaslui/)
+- [Un cimetière juif de Bucovine raconte l’histoire du « médecin des pauvres », Isak Lehrer](/fr/blog/jewish-cemetery-bucovina-doctor-of-the-poor/)
+- [Iași, un excellent point de départ ou d’arrivée !](/fr/blog/why-not-choose-iasi-to-start-or-end-your-tour-with-us/)
 - [Our tours, YOUR DESTINATIONS](/fr/#tours)
