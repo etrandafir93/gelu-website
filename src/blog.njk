@@ -40,14 +40,5 @@ ogImage: /assets/img/john-boat-guide.jpg
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 36px 24px; align-items: start">
 {%- set hideUrl = featured.url %}{%- for post in posts %}{% include "partials/post-card.njk" %}{%- endfor %}
 </div>
-{%- set fr = collections.postsFr %}
-{% if fr | length %}
-<div style="display: flex; flex-direction: column; gap: 16px; padding-top: 24px; border-top: 1px solid #E2D9CA" lang="fr">
-<h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 28px">En français</h2>
-<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 32px">
-{%- for post in fr %}<li style="padding: 14px 0; border-bottom: 1px solid #E2D9CA"><a href="{{ post.url }}" style="font-family: 'Fraunces', Georgia, serif; font-size: 19px; color: #2A2724; text-decoration: none">{{ post.data.title }}</a></li>{%- endfor %}
-</ul>
-</div>
-{% endif %}
 </section>
 </main>
