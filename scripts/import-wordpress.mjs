@@ -117,7 +117,9 @@ async function main() {
     image = await saveImage(image, p.slug, 0);
 
     // The API often returns only an intro for page-builder posts, so always append the builder content too.
-    const html = p.content.rendered + "\n" + (await fromBuilder(p.link));
+    const built = await fromBuilder(p.link);
+    // BUILDER_ONLY=1: when the builder has the story, skip the API copy (it can repeat the mobile version).
+    const html = process.env.BUILDER_ONLY && built.trim() ? built : p.content.rendered + "\n" + built;
     let md = td.turndown(html)
       .replace(/^.*(Posted on Tripadvisor|Verified by Trustindex|Based on \d+ reviews).*$/gim, "")
       .replace(/\n{3,}/g, "\n\n").trim();

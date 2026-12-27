@@ -21,5 +21,9 @@ After the fall of Communism in 1989, Ion Ratiu returned to Romania. He was elect
 
 In 1990, Ion Ratiu had an unsuccessful bid for the presidency. He was later regretted by the people as ”the best President Romanians never had”.
 
+> The essence of democracy could be resumed in one, single phrase: I shall fight until my last drop of the blood for your right to disagree with me.
+
+Ion Ratiu remained famous for his commitment to freedom of speech and democracy when he was paraphrasing Voltaire during the 1990 electoral campaign against the old Communist apparatchik, Ion Iliescu.
+
 Ion Ratiu was a negotiator of Romania's accession to NATO, a great supporter of rule of law, democracy, freedom of speech in Romania and worldwide.
 

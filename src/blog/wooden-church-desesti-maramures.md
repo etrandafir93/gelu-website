@@ -7,79 +7,25 @@ imageAlt: "desesti wooden church painting 1 maramures romania unesco"
 excerpt: "Among the eight UNESCO World Heritage wooden churches of Maramureș, the wooden church in Desesti stands out for its special, beautiful paintings."
 wordpressId: 7291
 ---
-Among the eight wooden churches in Maramureș that are part of the UNESCO World Heritage, the wooden church in Desesti stands out for its special painting, its valuable majestic icons, but also for its particular beautiful setting – on the top of the hill, in the middle of a cemetery.
+Among the eight wooden churches in Maramures that are part of the UNESCO World Heritage, the wooden church in Desesti stands out for its special painting, its valuable majestic icons, but also for its particular beautiful setting - on the top of the hill, in the middle of a cemetery.
 
-![Ceiling of Desesti wooden church](/assets/img/blog/wooden-church-desesti-maramures-4.jpg)
+![Ceiling of Desesti wooden church](/assets/img/blog/wooden-church-desesti-maramures-1.jpg)
 
-Like most wooden churches in Maramureș, the one in Desesti was built in the 18th century, after the last Tatar raid in Central Europe.
+As with most wooden churches in Maramures, the villagers built the wooden church in Desesti in the 18th century, after the last Tatar raid into Transylvania and central Europe.
 
-![Iconostas Desesti wooden church Ponehalschi](/assets/img/blog/wooden-church-desesti-maramures-5.jpg)
-
-The church mural painting is well-preserved. It was painted in 1780 by a well-known painter of the time, Radu Munteanu, from nearby Țara Lăpușului, with the help of an apprentice from the village of Desesti, Gheorghe.
-
-The majestic icons from Desesti – the four most precious icons placed on the iconostasis – are the work of another famous artist of the time, Alexandru Ponehalschi.
-
-![Desesti ponehalschi icon](/assets/img/blog/wooden-church-desesti-maramures-6.jpg)
-
-Born in present-day Ukraine, probably of Polish origins, talented and prolific (scholars believe he painted around 800 icons), Alexandru Ponehalschi painted Romanian churches in Maramureș for almost four decades (between 1746-1782).
-
-At the church’s entrance, in the pronaos or the ”women’s church” as it is also called (because women attend the holy mass from here), the Last Judgment is, as usual in the Byzantine tradition, presented.
-
-A specific place, generous in space and original in its scenes, is given to the representation of Hell. The Hunger, Plague, or Death are painted as tools of retribution. Next to them there are painted some types of sinners – like the liar who has his tongue ripped out, or the cheating miller who hangs his millstone around his neck – drawn by the raging waters of the river of fire that wastes them into the mouth of Leviathan – the sea monster from the Book of Job. 250 years ago, the painter Radu Munteanu also portrayed what he considered to be the damned nations of his time: Turks and Tatars, Jews, but also Austrians/Germans and even Franks.
-
-![Desesti wooden church ponehalschi](/assets/img/blog/wooden-church-desesti-maramures-7.jpg)
-
-![Ceiling of Desesti wooden church](/assets/img/blog/wooden-church-desesti-maramures-8.jpg)
-
-![Iconostas Desesti wooden church Ponehalschi](/assets/img/blog/wooden-church-desesti-maramures-9.jpg)
-
-The church mural painting is well-preserved. It was painted in 1780 by a well-known painter of the time, Radu Munteanu, from nearby Țara Lăpușului, with the help of an apprentice of him from the village of Desesti, Gheorghe.
-
-![Desesti ponehalschi icon](/assets/img/blog/wooden-church-desesti-maramures-10.jpg)
-
-![Desesti wooden church ponehalschi](/assets/img/blog/wooden-church-desesti-maramures-11.jpg)
-
-A small family business, we offer the best experiences of Transylvania, this Romanian and European region so rich in history and cultural heritage, with an exceptional, unspoiled natural environment.
-
-![Ceiling of Desesti wooden church](/assets/img/blog/wooden-church-desesti-maramures-18.jpg)
-
-![Iconostas Desesti wooden church Ponehalschi](/assets/img/blog/wooden-church-desesti-maramures-19.jpg)
-
-![Desesti ponehalschi icon](/assets/img/blog/wooden-church-desesti-maramures-20.jpg)
-
-At the church’s entrance, in the pronaos or in the ”women’s church” as it is also called (because women attend the holy mass from here), the Last Judgment is, as usual in the Byzantine tradition, presented.
-
-## Depiction of the Last Judgment and Hell
-
-![Desesti wooden church ponehalschi](/assets/img/blog/wooden-church-desesti-maramures-21.jpg)
-
-![Ceiling of Desesti wooden church](/assets/img/blog/wooden-church-desesti-maramures-22.jpg)
-
-![Iconostas Desesti wooden church Ponehalschi](/assets/img/blog/wooden-church-desesti-maramures-23.jpg)
-
-The church mural painting is well-preserved. It was painted in 1780 by a well-known painter of the time, Radu Munteanu, from nearby Țara Lăpușului, with the help of his apprentice from the village of Desesti, Gheorghe.
-
-![Desesti ponehalschi icon](/assets/img/blog/wooden-church-desesti-maramures-24.jpg)
-
-## Depiction of the Last Judgment and Hell
-
-![Desesti wooden church ponehalschi](/assets/img/blog/wooden-church-desesti-maramures-25.jpg)
-
-![Ceiling of Desesti wooden church](/assets/img/blog/wooden-church-desesti-maramures-32.jpg)
-
-As with most wooden churches in Maramureș, the villagers built the wooden church in Desesti in the 18th century, after the last Tatar raid into Transylvania and central Europe.
-
-![Iconostas Desesti wooden church Ponehalschi](/assets/img/blog/wooden-church-desesti-maramures-33.jpg)
+![Iconostas Desesti wooden church Ponehalschi](/assets/img/blog/wooden-church-desesti-maramures-2.jpg)
 
 The church mural painting is in great shape. In 1780, Radu Munteanu, a well-known painter from nearby Țara Lăpușului, painted the interior of the Desesti church with the help of his apprentice from the village, Gheorghe.
 
 Another well-known artist from the same period, Alexandru Ponehalschi, painted the so-called majestic icons, which are the four most precious icons placed on the iconostasis.
 
-![Desesti ponehalschi icon](/assets/img/blog/wooden-church-desesti-maramures-34.jpg)
+![Desesti ponehalschi icon](/assets/img/blog/wooden-church-desesti-maramures-3.jpg)
 
-Born in present-day Ukraine, probably of Polish origins, Alexandru Ponehalschi was a very talented and prolific artist. Scholars say he painted around 800 icons! For almost four decades (between 1746-1782), Ponehalschi painted Romanian churches in Maramureș.
+Born in present-day Ukraine, probably of Polish origins, Alexandru Ponehalschi was a very talented and prolific artist. Scholars say he painted around 800 icons! For almost four decades (between 1746-1782), Ponehalschi painted Romanian churches in Maramures.
 
 ## Depiction of the Last Judgment and Hell
+
+At the church's entrance, in the pronaos or in the "women's church" as it is also called (because women attend the holy mass from here), the Last Judgment is, as usual in the Byzantine tradition, presented.
 
 The local artists here have given a specific place, with generous space and original scenes, to the representation of Hell. The Hunger, the Plague, and the Death were painted as tools of retribution.
 
@@ -87,21 +33,15 @@ Next to them, the painters of Desesti church painted various types of sinners, s
 
 Two hundred and fifty years ago, the painter Radu Munteanu also painted what he saw as the damned nations of his time: Turks and Tatars, Jews, but also Austrians/Germans and even Franks.
 
-![Desesti wooden church ponehalschi](/assets/img/blog/wooden-church-desesti-maramures-35.jpg)
+![Desesti wooden church ponehalschi](/assets/img/blog/wooden-church-desesti-maramures-4.jpg)
 
-![Ceiling of Desesti wooden church](/assets/img/blog/wooden-church-desesti-maramures-36.jpg)
+![wooden church maramures desesti sfanta parascheva pictura ponehalschi](/assets/img/blog/wooden-church-desesti-maramures-5.jpg)
 
-![Iconostas Desesti wooden church Ponehalschi](/assets/img/blog/wooden-church-desesti-maramures-37.jpg)
-
-![Desesti ponehalschi icon](/assets/img/blog/wooden-church-desesti-maramures-38.jpg)
-
-## Depiction of the Last Judgment and Hell
-
-![Desesti wooden church ponehalschi](/assets/img/blog/wooden-church-desesti-maramures-39.jpg)
+Desesti"Men's church" seen from the "women's church"
 
 ## Read more
 
-- [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/offer-maramures-transylvania-7-days/)
+- [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMURES and the SAXON HEARTLAND of Transylvania](/offer-maramures-transylvania-7-days/)
 - [Surdesti wooden church: 300 years of carpentry craftsmanship](/surdesti-wooden-church-maramures/)
-- [Rural MARAMUREȘ](/rural-maramures/)
+- [Rural MARAMURES](/rural-maramures/)
 - [Magical places to stay in Transylvania: BREB village](/breb-village-maramures/)
