@@ -5,6 +5,10 @@
    "All stories"
   ],
   [
+   "operator",
+   "From a tour operator"
+  ],
+  [
    "doors",
    "Doors opened"
   ],
@@ -34,6 +38,22 @@
   ]
  ],
  "items": [
+  {
+   "name": "Krystyna",
+   "meta": "London, UK · Transylvania, 4 days · Oct 2026",
+   "ta": true,
+   "src": "Tripadvisor",
+   "url": "https://www.tripadvisor.com/ShowUserReviews-g294458-d20831637-r1082785520-Transylvanian_Tours-Bucharest.html",
+   "tags": [
+    "operator",
+    "food",
+    "care",
+    "friend"
+   ],
+   "tagText": "From a tour operator · Food & homes · Looked after · Like a friend",
+   "hl": "I work in the industry, and I know how much the right local partner matters",
+   "text": "“We organise travel all over the world, but with only a couple of us having visited Romania before, we wanted someone who could take us beyond the obvious sights. Gelu did exactly that. […] Some of my favourite memories are of sitting around the kitchen table, sharing a home-cooked meal and talking to local people about their lives and traditions. […] By the end, Gelu felt less like a guide and more like someone travelling alongside us.”"
+  },
   {
    "name": "Jane S",
    "meta": "Houston, US · Maramureș & Transylvania · 2026",

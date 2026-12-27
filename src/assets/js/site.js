@@ -265,3 +265,40 @@
     render();
   }
 })();
+
+/* Lightbox: any link with data-lightbox opens its image full screen */
+(function () {
+  var links = document.querySelectorAll("a[data-lightbox]");
+  if (!links.length) return;
+  var box = document.createElement("div");
+  box.className = "lightbox";
+  box.hidden = true;
+  box.setAttribute("role", "dialog");
+  box.setAttribute("aria-modal", "true");
+  box.setAttribute("aria-label", "Document viewer");
+  box.innerHTML = '<button type="button" class="lightbox__close" aria-label="Close">&times;</button><img alt="">';
+  document.body.appendChild(box);
+  var img = box.querySelector("img");
+  var closeBtn = box.querySelector("button");
+  var last = null;
+  function open(a) {
+    last = a;
+    var thumb = a.querySelector("img");
+    img.src = a.getAttribute("href");
+    img.alt = thumb ? thumb.alt : "";
+    box.hidden = false;
+    document.documentElement.style.overflow = "hidden";
+    closeBtn.focus();
+  }
+  function close() {
+    box.hidden = true;
+    img.removeAttribute("src");
+    document.documentElement.style.overflow = "";
+    if (last) last.focus();
+  }
+  links.forEach(function (a) {
+    a.addEventListener("click", function (e) { e.preventDefault(); open(a); });
+  });
+  box.addEventListener("click", function (e) { if (e.target !== img) close(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !box.hidden) close(); });
+})();
