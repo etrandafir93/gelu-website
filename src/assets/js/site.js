@@ -356,3 +356,42 @@
   scan();
   new MutationObserver(function () { scan(); }).observe(document.body, { childList: true, subtree: true });
 })();
+
+/* In-page anchor links (e.g. "Tours"): glide to the section with an eased animation instead of jumping */
+(function () {
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var raf = null;
+  function ease(t) { return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+  function glide(target) {
+    var from = window.pageYOffset;
+    var to = Math.max(0, Math.round(target.getBoundingClientRect().top + from));
+    var dist = to - from;
+    if (!dist) return;
+    var dur = Math.min(1400, Math.max(700, Math.abs(dist) * 0.6));
+    var t0 = null;
+    if (raf) cancelAnimationFrame(raf);
+    function stop() { if (raf) { cancelAnimationFrame(raf); raf = null; } }
+    window.addEventListener("wheel", stop, { once: true, passive: true });
+    window.addEventListener("touchstart", stop, { once: true, passive: true });
+    function step(ts) {
+      if (t0 === null) t0 = ts;
+      var p = Math.min(1, (ts - t0) / dur);
+      window.scrollTo(0, from + dist * ease(p));
+      if (p < 1) raf = requestAnimationFrame(step); else raf = null;
+    }
+    raf = requestAnimationFrame(step);
+  }
+  document.addEventListener("click", function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest("a[href*='#']");
+    if (!a) return;
+    var u;
+    try { u = new URL(a.getAttribute("href"), location.href); } catch (_) { return; }
+    if (u.origin !== location.origin || u.pathname !== location.pathname || !u.hash || u.hash.length < 2) return;
+    var target = document.getElementById(decodeURIComponent(u.hash.slice(1)));
+    if (!target) return;
+    e.preventDefault();
+    glide(target);
+    if (history.pushState) history.pushState(null, "", u.hash);
+  });
+})();
