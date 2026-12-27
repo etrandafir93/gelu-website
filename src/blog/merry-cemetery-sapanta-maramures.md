@@ -1,7 +1,7 @@
 ---
 title: "Merry Cemetery"
 date: 2019-01-04
-categories: ["Maramures"]
+categories: ["Maramureș"]
 image: "/assets/img/blog/merry-cemetery-sapanta-maramures.jpg"
 imageAlt: "Merry Cemetery Sapanta"
 excerpt: "A joyful collection of naive drawings and funny, short stories, carved on the wooden crosses in this unique, merry cemeterry."
@@ -31,4 +31,4 @@ A diary of Sapânta’s ordinary life (and death) in the last decades.
 
 ![Merry Cemetery](http://127.0.0.1/wordpress/wp-content/uploads/2018/10/Merry_Cemetery_Sapanta_Maramures_Transylvania_Romania_square400px.jpg)
 
-[Rural Maramures and Saxon Transylvania - 7-days tour](/tours/maramures-saxon-heartland-7-days/)
+[Rural Maramureș and Saxon Transylvania - 7-days tour](/tours/maramures-saxon-heartland-7-days/)

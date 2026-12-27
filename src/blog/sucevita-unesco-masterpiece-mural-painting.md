@@ -19,7 +19,7 @@ wordpressId: 7583
 
 ### At Sucevita Monastery, the impressive painting on the north wall welcomes you right at the entrance!
 
-#### The painting on the north wall at the other painted churches in Bucovina has largely disappeared because it is exposed to the weather, but at Sucevita it has survived. Today, it shows the _Ladder of Virtues_, which represents the fight between good and evil, and the journey towards virtue, but also the fall into sin.
+#### The painting on the north wall at the other painted churches in Bukovina has largely disappeared because it is exposed to the weather, but at Sucevita it has survived. Today, it shows the _Ladder of Virtues_, which represents the fight between good and evil, and the journey towards virtue, but also the fall into sin.
 
 It is based on a treatise called _[Ladder of Divine Ascent](https://www.oca.org/reflections/fr.-steven-kostoff/the-ladder-of-divine-ascent-for-us-today)_. In the 7th century, John Climacus, a monk who later became the abbot of the Sinai monastery, described spiritual life as a ladder that is climbed step by step.
 

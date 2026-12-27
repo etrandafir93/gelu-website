@@ -1,10 +1,10 @@
 ---
 title: "Visit the Desesti wooden church to feast your eyes"
 date: 2024-08-31
-categories: ["Maramures","Wooden Churches"]
+categories: ["Maramureș","Wooden Churches"]
 image: "/assets/img/blog/wooden-church-desesti-maramures.jpg"
 imageAlt: "desesti wooden church painting 1 maramures romania unesco"
-excerpt: "Among the eight UNESCO World Heritage wooden churches of Maramures, the wooden church in Desesti stands out for its special, beautiful paintings."
+excerpt: "Among the eight UNESCO World Heritage wooden churches of Maramureș, the wooden church in Desesti stands out for its special, beautiful paintings."
 wordpressId: 7291
 ---
 ![gelu trandafir surdesti maramures transylvania tour guide romania](/assets/img/blog/wooden-church-desesti-maramures-1.jpg)  
@@ -60,7 +60,7 @@ auto
   
 TEXT cu H4  
 
-### Among the eight wooden churches in Maramures that are part of the UNESCO World Heritage, the wooden church in Desesti stands out for its special painting, its valuable majestic icons, but also for its particular beautiful setting – on the top of the hill, in the middle of a cemetery.
+### Among the eight wooden churches in Maramureș that are part of the UNESCO World Heritage, the wooden church in Desesti stands out for its special painting, its valuable majestic icons, but also for its particular beautiful setting – on the top of the hill, in the middle of a cemetery.
 
   
   
@@ -71,7 +71,7 @@ TEXT cu H4
   
   
 
-#### Like most wooden churches in Maramures, the one in Desesti was built in the 18th century, after the last Tatar raid in Central Europe.  
+#### Like most wooden churches in Maramureș, the one in Desesti was built in the 18th century, after the last Tatar raid in Central Europe.  
   
   
   
@@ -92,7 +92,7 @@ The majestic icons from Desesti – the four most precious icons placed on the i
   
   
   
-Born in present-day Ukraine, probably of Polish origins, talented and prolific (scholars believe he painted around 800 icons), Alexandru Ponehalschi painted Romanian churches in Maramures for almost four decades (between 1746-1782).  
+Born in present-day Ukraine, probably of Polish origins, talented and prolific (scholars believe he painted around 800 icons), Alexandru Ponehalschi painted Romanian churches in Maramureș for almost four decades (between 1746-1782).  
   
   
   
@@ -106,7 +106,7 @@ A specific place, generous in space and original in its scenes, is given to the 
   
   
   
-##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMURES and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
+##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
 
   
   
@@ -118,7 +118,7 @@ A specific place, generous in space and original in its scenes, is given to the 
   
   
   
-##### [Rural MARAMURES](/blog/rural-maramures/)
+##### [Rural MARAMUREȘ](/blog/rural-maramures/)
 
   
   
@@ -146,7 +146,7 @@ no-repeat;left top;;
 auto  
   
 INTRO cu H3  
-Among the eight wooden churches in Maramures that are part of the UNESCO World Heritage, the wooden church in Desesti stands out for its special painting, its valuable majestic icons, but also for its particular beautiful setting – on the top of the hill, in the middle of a cemetery.  
+Among the eight wooden churches in Maramureș that are part of the UNESCO World Heritage, the wooden church in Desesti stands out for its special painting, its valuable majestic icons, but also for its particular beautiful setting – on the top of the hill, in the middle of a cemetery.  
   
   
 left  
@@ -180,7 +180,7 @@ The majestic icons from Desesti – the four most precious icons placed on the i
   
   
   
-Born in present-day Ukraine, probably of Polish origins, talented and prolific (scholars believe he painted around 800 icons), Alexandru Ponehalschi painted Romanian churches in Maramures for almost four decades (between 1746-1782).  
+Born in present-day Ukraine, probably of Polish origins, talented and prolific (scholars believe he painted around 800 icons), Alexandru Ponehalschi painted Romanian churches in Maramureș for almost four decades (between 1746-1782).  
   
   
   
@@ -194,7 +194,7 @@ A specific place, generous in space and original in its scenes, is given to the 
   
   
   
-##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMURES and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
+##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
 
   
   
@@ -206,7 +206,7 @@ A specific place, generous in space and original in its scenes, is given to the 
   
   
   
-##### [Rural MARAMURES](/blog/rural-maramures/)
+##### [Rural MARAMUREȘ](/blog/rural-maramures/)
 
   
   
@@ -330,7 +330,7 @@ auto
   
 TEXT cu H4  
 
-### Among the eight wooden churches in Maramures that are part of the UNESCO World Heritage, the wooden church in Desesti stands out for its special painting, its valuable majestic icons, but also for its particular beautiful setting – on the top of the hill, in the middle of a cemetery.
+### Among the eight wooden churches in Maramureș that are part of the UNESCO World Heritage, the wooden church in Desesti stands out for its special painting, its valuable majestic icons, but also for its particular beautiful setting – on the top of the hill, in the middle of a cemetery.
 
   
   
@@ -341,7 +341,7 @@ TEXT cu H4
   
   
 
-#### Like most wooden churches in Maramures, the one in Desesti was built in the 18th century, after the last Tatar raid in Central Europe.  
+#### Like most wooden churches in Maramureș, the one in Desesti was built in the 18th century, after the last Tatar raid in Central Europe.  
   
   
   
@@ -362,7 +362,7 @@ The majestic icons from Desesti – the four most precious icons placed on the i
   
   
   
-Born in present-day Ukraine, probably of Polish origins, talented and prolific (scholars believe he painted around 800 icons), Alexandru Ponehalschi painted Romanian churches in Maramures for almost four decades (between 1746-1782).  
+Born in present-day Ukraine, probably of Polish origins, talented and prolific (scholars believe he painted around 800 icons), Alexandru Ponehalschi painted Romanian churches in Maramureș for almost four decades (between 1746-1782).  
   
   
   
@@ -384,7 +384,7 @@ At the church\\’s entrance, in the pronaos or in the \\”women\\’s church\\
   
   
   
-##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMURES and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
+##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
 
   
   
@@ -396,7 +396,7 @@ At the church\\’s entrance, in the pronaos or in the \\”women\\’s church\\
   
   
   
-##### [Rural MARAMURES](/blog/rural-maramures/)
+##### [Rural MARAMUREȘ](/blog/rural-maramures/)
 
   
   
@@ -425,7 +425,7 @@ auto
   
 INTRO cu H3  
 
-### Among the eight wooden churches in Maramures that are part of the UNESCO World Heritage, the wooden church in Desesti stands out for its special painting, its valuable majestic icons, but also for its particular beautiful setting – on the top of the hill, in the middle of a cemetery.
+### Among the eight wooden churches in Maramureș that are part of the UNESCO World Heritage, the wooden church in Desesti stands out for its special painting, its valuable majestic icons, but also for its particular beautiful setting – on the top of the hill, in the middle of a cemetery.
 
   
   
@@ -461,7 +461,7 @@ The majestic icons from Desesti – the four most precious icons placed on the i
   
   
   
-Born in present-day Ukraine, probably of Polish origins, talented and prolific (scholars believe he painted around 800 icons), Alexandru Ponehalschi painted Romanian churches in Maramures for almost four decades (between 1746-1782).  
+Born in present-day Ukraine, probably of Polish origins, talented and prolific (scholars believe he painted around 800 icons), Alexandru Ponehalschi painted Romanian churches in Maramureș for almost four decades (between 1746-1782).  
   
   
   
@@ -483,7 +483,7 @@ At the church\\’s entrance, in the pronaos or in the \\”women\\’s church\\
   
   
   
-##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMURES and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
+##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
 
   
   
@@ -495,7 +495,7 @@ At the church\\’s entrance, in the pronaos or in the \\”women\\’s church\\
   
   
   
-##### [Rural MARAMURES](/blog/rural-maramures/)
+##### [Rural MARAMUREȘ](/blog/rural-maramures/)
 
   
   
@@ -622,7 +622,7 @@ auto
   
 TEXT cu H4  
 
-### Among the eight wooden churches in Maramures that are part of the UNESCO World Heritage, the wooden church in Desesti stands out for its special painting, its valuable majestic icons, but also for its particular beautiful setting – on the top of the hill, in the middle of a cemetery.
+### Among the eight wooden churches in Maramureș that are part of the UNESCO World Heritage, the wooden church in Desesti stands out for its special painting, its valuable majestic icons, but also for its particular beautiful setting – on the top of the hill, in the middle of a cemetery.
 
   
   
@@ -633,7 +633,7 @@ TEXT cu H4
   
   
 
-#### As with most wooden churches in Maramures, the villagers built the wooden church in Desesti in the 18th century, after the last Tatar raid into Transylvania and central Europe.  
+#### As with most wooden churches in Maramureș, the villagers built the wooden church in Desesti in the 18th century, after the last Tatar raid into Transylvania and central Europe.  
   
   
   
@@ -652,7 +652,7 @@ Another well-known artist from the same period, Alexandru Ponehalschi, painted t
   
   
   
-Born in present-day Ukraine, probably of Polish origins, Alexandru Ponehalschi was a very talented and prolific artist. Scholars say he painted around 800 icons! For almost four decades (between 1746-1782), Ponehalschi painted Romanian churches in Maramures.  
+Born in present-day Ukraine, probably of Polish origins, Alexandru Ponehalschi was a very talented and prolific artist. Scholars say he painted around 800 icons! For almost four decades (between 1746-1782), Ponehalschi painted Romanian churches in Maramureș.  
   
   
   
@@ -682,7 +682,7 @@ Two hundred and fifty years ago, the painter Radu Munteanu also painted what he 
   
   
   
-##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMURES and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
+##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
 
   
   
@@ -694,7 +694,7 @@ Two hundred and fifty years ago, the painter Radu Munteanu also painted what he 
   
   
   
-##### [Rural MARAMURES](/blog/rural-maramures/)
+##### [Rural MARAMUREȘ](/blog/rural-maramures/)
 
   
   
@@ -723,7 +723,7 @@ auto
   
 INTRO cu H3  
 
-### Among the eight wooden churches in Maramures that are part of the UNESCO World Heritage, the wooden church in Desesti stands out for its special painting, its valuable majestic icons, but also for its particular beautiful setting – on the top of the hill, in the middle of a cemetery.
+### Among the eight wooden churches in Maramureș that are part of the UNESCO World Heritage, the wooden church in Desesti stands out for its special painting, its valuable majestic icons, but also for its particular beautiful setting – on the top of the hill, in the middle of a cemetery.
 
   
   
@@ -738,7 +738,7 @@ TEXT cu H4
   
   
 
-#### As with most wooden churches in Maramures, the villagers built the wooden church in Desesti in the 18th century, after the last Tatar raid into Transylvania and central Europe.  
+#### As with most wooden churches in Maramureș, the villagers built the wooden church in Desesti in the 18th century, after the last Tatar raid into Transylvania and central Europe.  
   
   
   
@@ -757,7 +757,7 @@ Another well-known artist from the same period, Alexandru Ponehalschi, painted t
   
   
   
-Born in present-day Ukraine, probably of Polish origins, Alexandru Ponehalschi was a very talented and prolific artist. Scholars say he painted around 800 icons! For almost four decades (between 1746-1782), Ponehalschi painted Romanian churches in Maramures.  
+Born in present-day Ukraine, probably of Polish origins, Alexandru Ponehalschi was a very talented and prolific artist. Scholars say he painted around 800 icons! For almost four decades (between 1746-1782), Ponehalschi painted Romanian churches in Maramureș.  
   
   
   
@@ -787,7 +787,7 @@ Two hundred and fifty years ago, the painter Radu Munteanu also painted what he 
   
   
   
-##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMURES and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
+##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
 
   
   
@@ -799,7 +799,7 @@ Two hundred and fifty years ago, the painter Radu Munteanu also painted what he 
   
   
   
-##### [Rural MARAMURES](/blog/rural-maramures/)
+##### [Rural MARAMUREȘ](/blog/rural-maramures/)
 
   
   

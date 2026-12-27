@@ -1,7 +1,7 @@
 ---
-title: "Jewish deportation from Maramures witnessed by a local pastor"
+title: "Jewish deportation from Maramureș witnessed by a local pastor"
 date: 2024-10-04
-categories: ["History and Religion","Maramures"]
+categories: ["History and Religion","Maramureș"]
 image: "/assets/img/blog/jewish-deportation-maramures.jpg"
 imageAlt: "jewish deportation maramures village ellie wiesel museum"
 excerpt: ""
@@ -66,7 +66,7 @@ auto
   
 TEXT cu H4  
 
-## A shame for humanity, Jewish deportation was also a tragedy for rural Maramures. A village priest noted in his diary about the forced removal of his countrymen.
+## A shame for humanity, Jewish deportation was also a tragedy for rural Maramureș. A village priest noted in his diary about the forced removal of his countrymen.
 
   
   
@@ -97,7 +97,7 @@ On March 26, he records:
   
   
   
-The next entry in the diary is dated April 16, 1944. Thus he captures the actual moments of the deportation of his fellow Jews – people of modest means, with whom they had shared the good and the bad. And so he bears witness to the tragedies that took place in the villages of Maramures during those shameful days for humanity.  
+The next entry in the diary is dated April 16, 1944. Thus he captures the actual moments of the deportation of his fellow Jews – people of modest means, with whom they had shared the good and the bad. And so he bears witness to the tragedies that took place in the villages of Maramureș during those shameful days for humanity.  
   
   
   
@@ -171,13 +171,13 @@ Father Grigore Dăncuș from Botiza continues his diary notes:
   
   
   
-##### [VIDEO: The traumatic memories of the deportation of Jews from Maramures](/blog/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/)
+##### [VIDEO: The traumatic memories of the deportation of Jews from Maramureș](/blog/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/)
 
   
   
   
   
-##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMURES and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
+##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
 
   
   
@@ -197,7 +197,7 @@ Father Grigore Dăncuș from Botiza continues his diary notes:
   
   
   
-##### [Rural MARAMURES](/blog/rural-maramures/)
+##### [Rural MARAMUREȘ](/blog/rural-maramures/)
 
   
   
@@ -213,7 +213,7 @@ auto
   
 INTRO cu H3  
 
-## A shame for humanity, Jewish deportation was also a tragedy for rural Maramures. A village priest noted in his diary about the forced removal of his countrymen.
+## A shame for humanity, Jewish deportation was also a tragedy for rural Maramureș. A village priest noted in his diary about the forced removal of his countrymen.
 
   
   
@@ -254,7 +254,7 @@ On March 26, the local pastor records:
   
   
   
-The next entry in the diary is dated April 16, 1944. Thus he captures the actual moments of the deportation of his fellow Jews – people of modest means, with whom they had shared the good and the bad. And so he bears witness to the tragedies that took place in the villages of Maramures during those shameful days for humanity.  
+The next entry in the diary is dated April 16, 1944. Thus he captures the actual moments of the deportation of his fellow Jews – people of modest means, with whom they had shared the good and the bad. And so he bears witness to the tragedies that took place in the villages of Maramureș during those shameful days for humanity.  
   
   
   
@@ -328,13 +328,13 @@ Father Grigore Dăncuș from Botiza continues his diary notes:
   
   
   
-##### [VIDEO: The traumatic memories of the deportation of Jews from Maramures](/blog/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/)
+##### [VIDEO: The traumatic memories of the deportation of Jews from Maramureș](/blog/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/)
 
   
   
   
   
-##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMURES and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
+##### [7-DAY PRIVATE TOUR: Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
 
   
   
@@ -354,7 +354,7 @@ Father Grigore Dăncuș from Botiza continues his diary notes:
   
   
   
-##### [Rural MARAMURES](/blog/rural-maramures/)
+##### [Rural MARAMUREȘ](/blog/rural-maramures/)
 
   
   

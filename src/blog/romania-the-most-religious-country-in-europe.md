@@ -34,7 +34,7 @@ The 2020 Academy research confirms two other former international studies that i
 
 [A life rhythmed by prayers. A touching inscription on a Viscri house](/blog/viscri-house-inscription/)
 
-### Christian worship in [Maramures](/blog/rural-maramures/)
+### Christian worship in [Maramureș](/blog/rural-maramures/)
 
   
 

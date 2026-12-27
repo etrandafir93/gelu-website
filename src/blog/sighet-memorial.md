@@ -1,9 +1,9 @@
 ---
 title: "The Sighet Memorial"
 date: 2018-10-28
-categories: ["Maramures"]
+categories: ["Maramureș"]
 image: "/assets/img/blog/sighet-memorial.jpg"
-imageAlt: "Maramures - sighet prison memorial"
+imageAlt: "Maramureș - sighet prison memorial"
 excerpt: "Sighet Memorial. The dreaded Communist prison has been converted in a Memorial to the victims and the resistance against dictatorship."
 wordpressId: 2615
 ---
@@ -19,7 +19,7 @@ Three Greek-catholic bishops – Frentiu, Suciu and Chinezu – and a Latin bish
 
 ##### **Iuliu Maniu**, a Romanian statesmen of great integrity, one of the artisans of the 1918 unification of Transylvania with Romania and leader of the anticommunist resistance during Soviet occupation, died in this prison, age 80.
 
-![Iuliu Maniu](/assets/img/blog/sighet-memorial-1.jpg)![Sighet Memorial Iuliu Maniu Maramures](/assets/img/blog/sighet-memorial-2.jpg)
+![Iuliu Maniu](/assets/img/blog/sighet-memorial-1.jpg)![Sighet Memorial Iuliu Maniu Maramureș](/assets/img/blog/sighet-memorial-2.jpg)
 
 52
 
@@ -33,8 +33,8 @@ The deceased were buried in a common grave, three kilometers away from Sighet.
 
 ##### [The Merry Cemetery, being cool about death](/blog/merry-cemetery-sapanta-maramures/)
 
-##### [Visiting Maramures is like travelling in time…](/blog/rural-maramures/)
+##### [Visiting Maramureș is like travelling in time…](/blog/rural-maramures/)
 
-##### [Rural Maramures & the Saxon heartland of Transylvania – 7-day tour](/tours/maramures-saxon-heartland-7-days/)
+##### [Rural Maramureș & the Saxon heartland of Transylvania – 7-day tour](/tours/maramures-saxon-heartland-7-days/)
 
-##### [MARAMURES: The wooden cathedrals of the Romanian peasants faith](/blog/wooden-churches-maramures/)
+##### [MARAMUREȘ: The wooden cathedrals of the Romanian peasants faith](/blog/wooden-churches-maramures/)

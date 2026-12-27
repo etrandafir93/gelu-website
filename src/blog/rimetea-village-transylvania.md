@@ -39,7 +39,7 @@ Rimetea is an excellent stopover on the rather long journey between [Sibiu](/blo
 
 ##### [BRASOV is the city I love most](/blog/brasov-kronstadt/)
 
-##### [Breb village: perfect Stay&Enjoy Maramures](/blog/breb-village-maramures/)
+##### [Breb village: perfect Stay&Enjoy Maramureș](/blog/breb-village-maramures/)
 
 [![](/assets/img/blog/rimetea-village-transylvania-2.jpg)](/assets/img/blog/rimetea-village-transylvania-3.jpg)
 

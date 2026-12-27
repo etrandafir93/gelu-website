@@ -1,7 +1,7 @@
 ---
 title: "The Wooden church with 12-star crowned woman of the Revelation"
 date: 2026-11-20
-categories: ["History and Religion","Maramures","Wooden Churches"]
+categories: ["History and Religion","Maramureș","Wooden Churches"]
 image: "/assets/img/blog/the-wooden-church-with-12-star-crowned-woman-of-the-revelation.jpg"
 imageAlt: "12-star crowned woman book of revelation"
 excerpt: "The EU flag itself is inspired by this vision from the Revelation: a 12-star crowned woman, clothed with the sun, the moon at her feet."
@@ -45,35 +45,35 @@ The dragon stood before the woman about to give birth, to devour her child when 
 
 ##### [Visit the Desesti wooden church to feast your eyes](/blog/wooden-church-desesti-maramures/)
 
-##### [What makes the wooden church of Rogoz, Maramures, so special?](/blog/rogoz-wooden-church/)
+##### [What makes the wooden church of Rogoz, Maramureș, so special?](/blog/rogoz-wooden-church/)
 
-##### [Easter Sunday in Maramures](/blog/sunday-easter-in-maramures/)
+##### [Easter Sunday in Maramureș](/blog/sunday-easter-in-maramures/)
 
-##### [Breb village. Magical place to stay in Maramures](/blog/breb-village-maramures/)
+##### [Breb village. Magical place to stay in Maramureș](/blog/breb-village-maramures/)
 
 ##### [Vasile is the living memory of Breb village](/blog/vasile-is-the-living-memory-of-breb-village/)
 
 [
 
-##### Ieud – the Wooden Cathedral of Maramures
+##### Ieud – the Wooden Cathedral of Maramureș
 
 ](/blog/ieud-wooden-church/)
 
 [
 
-##### Visiting Maramures is like travelling in time...
+##### Visiting Maramureș is like travelling in time...
 
 ](/blog/rural-maramures/)
 
 [
 
-##### Rural Maramures & the Saxon heartland of Transylvania - 7-day tour
+##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour
 
 ](/tours/maramures-saxon-heartland-7-days/)
 
 [
 
-##### MARAMURES: The wooden churches of Romanian peasants' faith
+##### MARAMUREȘ: The wooden churches of Romanian peasants' faith
 
 ](/blog/wooden-churches-maramures/)
 

@@ -1008,7 +1008,7 @@
    "hasTrips": true,
    "links": [
     {
-     "label": "BREB Village is the perfect place to stay in Maramures!",
+     "label": "BREB Village is the perfect place to stay in Maramureș!",
      "href": "/blog/breb-village-maramures/"
     },
     {
@@ -1016,19 +1016,19 @@
      "href": "/blog/vasile-is-the-living-memory-of-breb-village/"
     },
     {
-     "label": "Rendez-vous à Breb pour découvrir la vie rurale de Maramures",
+     "label": "Rendez-vous à Breb pour découvrir la vie rurale de Maramureș",
      "href": "/blog/village-breb-maramures/"
     },
     {
-     "label": "Rural Maramures",
+     "label": "Rural Maramureș",
      "href": "/blog/rural-maramures/"
     },
     {
-     "label": "Come and discover the world of the Maramures peasants!",
+     "label": "Come and discover the world of the Maramureș peasants!",
      "href": "/blog/life-in-maramures/"
     },
     {
-     "label": "Easter Sunday in Maramures",
+     "label": "Easter Sunday in Maramureș",
      "href": "/blog/sunday-easter-in-maramures/"
     }
    ],
@@ -1071,11 +1071,11 @@
      "href": "/blog/surdesti-wooden-church-maramures/"
     },
     {
-     "label": "Celebrate the hardest-working farmer – ”Udatoriul” from Surdesti (Maramures)",
+     "label": "Celebrate the hardest-working farmer – ”Udatoriul” from Surdesti (Maramureș)",
      "href": "/blog/celebrate-the-hardest-working-farmer-udatoriul-from-surdesti-maramures/"
     },
     {
-     "label": "What makes the wooden church of Rogoz, Maramures, so special?",
+     "label": "What makes the wooden church of Rogoz, Maramureș, so special?",
      "href": "/blog/rogoz-wooden-church/"
     },
     {
@@ -1173,15 +1173,15 @@
      "href": "/blog/sighet-memorial/"
     },
     {
-     "label": "Jewish deportation from Maramures witnessed by a local pastor",
+     "label": "Jewish deportation from Maramureș witnessed by a local pastor",
      "href": "/blog/jewish-deportation-maramures/"
     },
     {
-     "label": "VIDEO: The traumatic memories of the deportation of Jews from Maramures",
+     "label": "VIDEO: The traumatic memories of the deportation of Jews from Maramureș",
      "href": "/blog/video-the-traumatic-memories-of-the-deportation-of-jews-from-maramures/"
     },
     {
-     "label": "Ilie Lazar, the Romanian legendary hero of Maramures",
+     "label": "Ilie Lazar, the Romanian legendary hero of Maramureș",
      "href": "/blog/ilie-lazar-maramures/"
     },
     {
@@ -1224,15 +1224,15 @@
    "hasTrips": true,
    "links": [
     {
-     "label": "Ieud – the Wooden Cathedral of Maramures",
+     "label": "Ieud – the Wooden Cathedral of Maramureș",
      "href": "/blog/ieud-wooden-church/"
     },
     {
-     "label": "The beautiful wooden churches of Romania are in Maramures",
+     "label": "The beautiful wooden churches of Romania are in Maramureș",
      "href": "/blog/wooden-churches-maramures/"
     },
     {
-     "label": "On trouve de magnifiques églises en bois à Maramures, en Roumanie",
+     "label": "On trouve de magnifiques églises en bois à Maramureș, en Roumanie",
      "href": "/blog/eglises-en-bois-roumanie-maramures/"
     }
    ],
@@ -1266,7 +1266,7 @@
    "hasTrips": true,
    "links": [
     {
-     "label": "The 140-year-old Bucovina steam train is attracting more tourists",
+     "label": "The 140-year-old Bukovina steam train is attracting more tourists",
      "href": "/blog/steam-train-bucovina/"
     },
     {
@@ -1342,7 +1342,7 @@
      "href": "/blog/voronet/"
     },
     {
-     "label": "A Jewish cemetery in Bucovina tells the “doctor of the poor” story of Isak Lehrer",
+     "label": "A Jewish cemetery in Bukovina tells the “doctor of the poor” story of Isak Lehrer",
      "href": "/blog/jewish-cemetery-bucovina-doctor-of-the-poor/"
     }
    ],
@@ -1423,7 +1423,7 @@
    "hasImg": true,
    "noImg": false,
    "alt": "Iași",
-   "text": "The cultural capital of Romania, and an easy place to start or finish a trip to Bucovina's painted churches.",
+   "text": "The cultural capital of Romania, and an easy place to start or finish a trip to Bukovina's painted churches.",
    "trips": [],
    "tripLinks": [],
    "hasTrips": false,
@@ -1855,7 +1855,7 @@
   },
   {
    "id": "bucovina",
-   "name": "Bucovina & Moldavia",
+   "name": "Bukovina & Moldavia",
    "left": 64,
    "top": 21,
    "imgPin": "voronet",
@@ -1873,7 +1873,7 @@
    "text": "Painted monasteries with frescoes nearly five centuries old, a steam train in the forest, and the old Moldavian capital of Iași.",
    "color": "#3A62A8",
    "lines": [
-    "Bucovina &",
+    "Bukovina &",
     "Moldavia"
    ],
    "lx": 680,

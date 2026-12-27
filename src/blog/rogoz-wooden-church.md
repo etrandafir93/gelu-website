@@ -1,9 +1,9 @@
 ---
-title: "What makes the wooden church of Rogoz, Maramures, so special?"
+title: "What makes the wooden church of Rogoz, Maramureș, so special?"
 date: 2026-09-25
 categories: []
 image: "/assets/img/blog/rogoz-wooden-church.jpg"
-imageAlt: "Rogoz wooden church Maramures"
+imageAlt: "Rogoz wooden church Maramureș"
 excerpt: ""
 wordpressId: 7793
 ---
@@ -11,7 +11,7 @@ wordpressId: 7793
 
 ![Rogoz wooden church entrance](/assets/img/blog/rogoz-wooden-church-1.jpg)
 
-#### Thus, unlike other churches in Maramures, ![Rogoz wooden church Maramures](/assets/img/blog/rogoz-wooden-church-2.jpg)The oldest wooden church of Maramuresthe one in Rogoz survived the devastation and arson perpetrated by the last Tatar invasion of 1717. This final invasion of northern Transylvania—a maneuver staged by the Tatars to aid their Ottoman allies, who were pressed by the Austrians along the Danube—had a lesser impact on this area of Lăpus, at the entrance to the Maramureș region. That is why the vast majority of the wooden churches in Maramureș were built after 1717, but not this one, which was erected back in 1663.
+#### Thus, unlike other churches in Maramureș, ![Rogoz wooden church Maramureș](/assets/img/blog/rogoz-wooden-church-2.jpg)The oldest wooden church of Maramuresthe one in Rogoz survived the devastation and arson perpetrated by the last Tatar invasion of 1717. This final invasion of northern Transylvania—a maneuver staged by the Tatars to aid their Ottoman allies, who were pressed by the Austrians along the Danube—had a lesser impact on this area of Lăpus, at the entrance to the Maramureș region. That is why the vast majority of the wooden churches in Maramureș were built after 1717, but not this one, which was erected back in 1663.
 
 But ![Rogoz\_wooden-church-inscription](/assets/img/blog/rogoz-wooden-church-3.jpg)In Romanian, using Cyrillic characters, a reference to an earlier Tatar invasion, from 1661 the words carved into the wood just above the church’s entrance serve as a reminder of the harsh fate that befell the wooden churches in the area. The church was built in 1663, as it is written, “when Transylvania was under subjugation”: that is, after the Tatar raid of 1661, when the village’s ancient church had been set on fire.
 
@@ -33,32 +33,32 @@ A simple and ingenious ventilation system—with low-level holes drilled into th
 
 ##### [Surdesti wooden church: 300 years of carpentry craftsmanship](/blog/surdesti-wooden-church-maramures/)
 
-##### [Easter Sunday in Maramures](/blog/sunday-easter-in-maramures/)
+##### [Easter Sunday in Maramureș](/blog/sunday-easter-in-maramures/)
 
-##### [Breb village. Magical place to stay in Maramures](/blog/breb-village-maramures/)
+##### [Breb village. Magical place to stay in Maramureș](/blog/breb-village-maramures/)
 
 [
 
-##### Ieud – the Wooden Cathedral of Maramures
+##### Ieud – the Wooden Cathedral of Maramureș
 
 ](/blog/ieud-wooden-church/)
 
 [
 
-##### Visiting Maramures is like travelling in time...
+##### Visiting Maramureș is like travelling in time...
 
 ](/blog/rural-maramures/)
 
 [
 
-##### Rural Maramures & the Saxon heartland of Transylvania - 7-day tour
+##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour
 
 ](/tours/maramures-saxon-heartland-7-days/)
 
 [
 
-##### MARAMURES: The wooden churches of Romanian peasants' faith
+##### MARAMUREȘ: The wooden churches of Romanian peasants' faith
 
 ](/blog/wooden-churches-maramures/)
 
-![Rogoz wooden church - Maramures](/assets/img/blog/rogoz-wooden-church-5.jpg)
+![Rogoz wooden church - Maramureș](/assets/img/blog/rogoz-wooden-church-5.jpg)

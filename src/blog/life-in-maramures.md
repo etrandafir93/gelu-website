@@ -1,31 +1,31 @@
 ---
-title: "Come and discover the world of the Maramures peasants!"
+title: "Come and discover the world of the Maramureș peasants!"
 date: 2019-07-18
-categories: ["Maramures","People of Transylvania"]
+categories: ["Maramureș","People of Transylvania"]
 image: "/assets/img/blog/life-in-maramures.jpeg"
 imageAlt: "udatoriu surdesti maramures wooden church"
-excerpt: "Isolated by the mountains, Maramures has better preserved old crafts, customs and traditions, and a strong religious devotion."
+excerpt: "Isolated by the mountains, Maramureș has better preserved old crafts, customs and traditions, and a strong religious devotion."
 wordpressId: 2689
 ---
 ## Travelling in time without a time machine.
 
-![Maramures, Ieud.](/assets/img/blog/life-in-maramures-1.jpg)
+![Maramureș, Ieud.](/assets/img/blog/life-in-maramures-1.jpg)
 
-Daily prayer of the Rosary by local women from Ieud village, Maramures.
+Daily prayer of the Rosary by local women from Ieud village, Maramureș.
 
-#### Besides the beauty of the [wooden churches](/blog/wooden-churches-maramures/) and the landscapes, aside from the unicity of Sapanta’s [Merry Cemetery](/blog/merry-cemetery-sapanta-maramures/), one of the main attractions of Maramures rests with its people.
+#### Besides the beauty of the [wooden churches](/blog/wooden-churches-maramures/) and the landscapes, aside from the unicity of Sapanta’s [Merry Cemetery](/blog/merry-cemetery-sapanta-maramures/), one of the main attractions of Maramureș rests with its people.
 
 ### Friendly, warm, and very curious people
 
 #### They will definitely ask you where you are from. If you are American, they will tell you about a cousin or nephew of theirs who lives in Chicago, hoping you might know them. For them, the outside world—whether it’s New York, Bucharest, Budapest, or the first village or town in the neighboring county—is “over the hill.” If the owner isn’t home, you’ll often be told that they’re “over the hill.” Most likely, he is busy with something—shopping or at the doctor in the city of Baia Mare, across the mountains but only 40 km away, but he could just as easily be working in Italy or Bucharest.
 
-#### On our private tours in Maramures, we often visit Vasile, a local chronicler of the village of Breb, who collects photographs and has been writing a diary of the village since the 1980s, [Maria](https://www.youtube.com/shorts/ZvhOT-OcmHU), an amazing and ever-smiling cook, always ready to give us a cooking class, Ana, who still weaves cloth in the traditional way, or [Ileana and her parents](/blog/faces-maramures/), who still successfully and profitably use ancient water-powered wool processing installations.
+#### On our private tours in Maramureș, we often visit Vasile, a local chronicler of the village of Breb, who collects photographs and has been writing a diary of the village since the 1980s, [Maria](https://www.youtube.com/shorts/ZvhOT-OcmHU), an amazing and ever-smiling cook, always ready to give us a cooking class, Ana, who still weaves cloth in the traditional way, or [Ileana and her parents](/blog/faces-maramures/), who still successfully and profitably use ancient water-powered wool processing installations.
 
 ### Attractions
 
-#### Isolated by the mountains, this remote Romanian region was less affected by the Communist aggression and the madness of the forced collectivization. Therefore, Maramures has better preserved old crafts, customs and traditions, and a strong religious devotion.
+#### Isolated by the mountains, this remote Romanian region was less affected by the Communist aggression and the madness of the forced collectivization. Therefore, Maramureș has better preserved old crafts, customs and traditions, and a strong religious devotion.
 
-#### While touring Maramures villages you’ll discover its people and grasp how Europe was long ago. We visit the splendid [wooden churches of the UNESCO World Heritage](/blog/wooden-churches-maramures/). We stop, for example, at the [wooden church of Surdesti](/blog/surdesti-wooden-church-maramures/), built by local craftsmen more than 300 years ago, which until recently was the tallest wooden church in the world.
+#### While touring Maramureș villages you’ll discover its people and grasp how Europe was long ago. We visit the splendid [wooden churches of the UNESCO World Heritage](/blog/wooden-churches-maramures/). We stop, for example, at the [wooden church of Surdesti](/blog/surdesti-wooden-church-maramures/), built by local craftsmen more than 300 years ago, which until recently was the tallest wooden church in the world.
 
 #### Another highlight is the [wooden church in Desesti](/blog/wooden-church-desesti-maramures/), famous for its beautiful and well-preserved mural paintings.
 
@@ -35,7 +35,7 @@ Daily prayer of the Rosary by local women from Ieud village, Maramures.
 
 #### At [Sighetu Marmației, the birthplace of Nobel Peace Prize laureate Ellie Wiesel](/blog/jewish-deportation-maramures/), we also discover more about the Jewish community which left its mark on the area before the Second World War.
 
-#### [Join our time-travel machine to discover MARAMURES and the SAXON HEARTLAND of Transylvania in a 7-day tour](/tours/maramures-saxon-heartland-7-days/), or [the GREAT 14-day TOUR of Romania](/tours/transylvania-maramures-bukovina-14-days/).
+#### [Join our time-travel machine to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania in a 7-day tour](/tours/maramures-saxon-heartland-7-days/), or [the GREAT 14-day TOUR of Romania](/tours/transylvania-maramures-bukovina-14-days/).
 
 #### Others did it, and they do not regret it:
 
@@ -45,7 +45,7 @@ Daily prayer of the Rosary by local women from Ieud village, Maramures.
 
 <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2FprivatetoursinRomania%2Fvideos%2F722133724885862%2F&show_text=1&width=560" loading="lazy" allowfullscreen></iframe>
 
-[![Maramures Ieud wooden church rosary greek-catholic](/assets/img/blog/life-in-maramures-2.jpg)](/assets/img/blog/life-in-maramures-3.jpg)
+[![Maramureș Ieud wooden church rosary greek-catholic](/assets/img/blog/life-in-maramures-2.jpg)](/assets/img/blog/life-in-maramures-3.jpg)
 
 [![wooden church maramures rogoz unesco](/assets/img/blog/life-in-maramures-4.jpg)](/assets/img/blog/life-in-maramures-5.jpg)
 

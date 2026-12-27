@@ -1,7 +1,7 @@
 ---
-title: "Rendez-vous à Breb pour découvrir la vie rurale de Maramures"
+title: "Rendez-vous à Breb pour découvrir la vie rurale de Maramureș"
 date: 2026-02-23
-categories: ["Magical Places","Maramures"]
+categories: ["Magical Places","Maramureș"]
 image: "/assets/img/blog/village-breb-maramures.jpg"
 imageAlt: "breb 9 maramures"
 excerpt: "Le village de Breb, dans le Maramureș, est le village qui a le mieux préservé ses maisons en bois traditionnelles."
@@ -14,7 +14,7 @@ yours destinations](/#tours)
 
   
 
-##### [RURAL MARAMURES and the SAXON HEARTLAND of Transylvania - 7-day tour](/tours/maramures-saxon-heartland-7-days/)
+##### [RURAL MARAMUREȘ and the SAXON HEARTLAND of Transylvania - 7-day tour](/tours/maramures-saxon-heartland-7-days/)
 
 [ONE WEEK full of TRANSYLVANIA - 6-day tour](/tours/one-week-full-of-transylvania-6-days/)
 
@@ -25,21 +25,21 @@ yours destinations](/#tours)
 ### Lieux magiques où séjourner en Transylvanie
 
 VILLAGE DE BREB  
-Maramures
+Maramureș
 
-Niché dans une vallée au pied des montagnes, **à l'écart des routes** nationales et départementales, parmi les villages de Maramures, le village de Breb est celui qui réussit le mieux à conserver **ses vieilles maisons en bois traditionnelles**.
+Niché dans une vallée au pied des montagnes, **à l'écart des routes** nationales et départementales, parmi les villages de Maramureș, le village de Breb est celui qui réussit le mieux à conserver **ses vieilles maisons en bois traditionnelles**.
 
-**Lors de mon premier voyage** dans la région, il y a longtemps, pour explorer Maramures en profondeur et rechercher les meilleurs hébergements, **je n'ai pas réussi à m'y rendre** ...
+**Lors de mon premier voyage** dans la région, il y a longtemps, pour explorer Maramureș en profondeur et rechercher les meilleurs hébergements, **je n'ai pas réussi à m'y rendre** ...
 
 ![breb priest easter maramures](/assets/img/blog/village-breb-maramures-1.jpg)
 
-Easter in Breb, Maramures
+Easter in Breb, Maramureș
 
 #### Je voyageais avec mon frère. Il avait une voiture chic, puissante, mais basse. Les routes étaient en très mauvais état. Nous n'avons pas pris le risque.
 
 Un an ou deux plus tard, il m'a appelé, triomphant, pour me dire : « Écoute, j'ai réussi à me rendre à **Breb**. C'est tout simplement **fantastique** ! »!
 
-Mais beaucoup de choses ont changé depuis. La plupart des petites routes locales de Maramures ont été réhabilitées ou pavées \[grâce aux fonds européens, d'ailleurs\] et il est désormais très agréable de les rouler. Mais Breb, Dieu merci, n'a pas changé. C'est toujours le même beau village, avec ses nombreuses maisons en bois restaurées et préservées.
+Mais beaucoup de choses ont changé depuis. La plupart des petites routes locales de Maramureș ont été réhabilitées ou pavées \[grâce aux fonds européens, d'ailleurs\] et il est désormais très agréable de les rouler. Mais Breb, Dieu merci, n'a pas changé. C'est toujours le même beau village, avec ses nombreuses maisons en bois restaurées et préservées.
 
 Dans le passé, la mauvaise infrastructure avait isolé le village, épargnant ainsi une grande partie de ce qui avait le plus de valeur.
 
@@ -49,7 +49,7 @@ Dans le passé, la mauvaise infrastructure avait isolé le village, épargnant a
 
 La _Crête du Coq_, une crête rocheuse en haut de Breb
 
-#### Aujourd'hui, et peut-être plus encore que dans les autres villages de Maramures, les habitants ont pris conscience de la valeur de leur patrimoine rural. Cette prise de conscience a mené à une multiplication des maisons-pensions, tout en préservant la spécificité locale.
+#### Aujourd'hui, et peut-être plus encore que dans les autres villages de Maramureș, les habitants ont pris conscience de la valeur de leur patrimoine rural. Cette prise de conscience a mené à une multiplication des maisons-pensions, tout en préservant la spécificité locale.
 
 Ce regain d'intérêt et la notoriété du village sont également dus à quelques Anglais enthousiastes qui se sont investis de manière admirable pour sauver et restaurer certaines maisons du village.
 
@@ -80,9 +80,9 @@ Non, je lui ai dit. Nous nous étions vraiment éloignés du parcours et nous av
 **Je serais ravi de vous guider et de les découvrir ensemble !**  
 Il suffit de me laisser un MESSAGE à... gelutrandafir \[at\] yahoo.com ou contactez-moi sur WhatsApp.
 
-#### [Time travel machine: 7-day tour to discover MARAMURES and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
+#### [Time travel machine: 7-day tour to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
 
-[The beautiful faces of Maramures: Ileana, the hard working lady of Sârbi village](/blog/faces-maramures/)
+[The beautiful faces of Maramureș: Ileana, the hard working lady of Sârbi village](/blog/faces-maramures/)
 
 Share
 

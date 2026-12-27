@@ -35,6 +35,6 @@ The fortified church in Prejmer stands as a testament to Transylvanian Saxon for
 
 ##### [Rimetea village, a stunning white-green wonder of Transylvania!](/blog/rimetea-village-transylvania/)
 
-##### [Breb village: perfect Stay&Enjoy Maramures](/blog/breb-village-maramures/)
+##### [Breb village: perfect Stay&Enjoy Maramureș](/blog/breb-village-maramures/)
 
 ![teutonic Prejmer church ceiling](/assets/img/blog/prejmer-teutonic-2.jpg)

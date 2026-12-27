@@ -3,7 +3,7 @@ title: "Nov.1 All Saints’ Day in Orthodox communities from Transylvania"
 date: 2019-11-02
 categories: ["History and Religion"]
 image: "/assets/img/blog/nov-1-all-saints-day-in-orthodox-communities-from-transylvania.jpg"
-imageAlt: "All Saints Sapanta Maramures"
+imageAlt: "All Saints Sapanta Maramureș"
 excerpt: ""
 wordpressId: 6024
 ---
@@ -15,25 +15,25 @@ The Orthodox ceremonies and prayers for the departed are particularly impressive
 
 <iframe src="https://www.youtube.com/embed/op-_m6lfR8U?start=64" loading="lazy" allowfullscreen></iframe>
 
-#### All Saints's Day at Merry Cemetery, Sapanta, Maramures
+#### All Saints's Day at Merry Cemetery, Sapanta, Maramureș
 
 ![Nov.1 All Saints’ Day in Orthodox communities from Transylvania](/assets/img/blog/nov-1-all-saints-day-in-orthodox-communities-from-transylvania-1.jpg)
 
 [
 
-##### Visiting Maramures is like travelling in time...
+##### Visiting Maramureș is like travelling in time...
 
 ](/blog/rural-maramures/)
 
 [
 
-##### Rural Maramures & the Saxon heartland of Transylvania - 7-day tour
+##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour
 
 ](/tours/maramures-saxon-heartland-7-days/)
 
 [
 
-##### MARAMURES: The wooden cathedrals of the Romanian peasants faith
+##### MARAMUREȘ: The wooden cathedrals of the Romanian peasants faith
 
 ](/blog/wooden-churches-maramures/)  
 

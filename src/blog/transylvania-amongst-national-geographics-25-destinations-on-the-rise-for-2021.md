@@ -16,7 +16,7 @@ wordpressId: 6468
 Therefore, 2021 would be the perfect occasion to take revenge over last year's lost opportunities. With ”its pastoral, old-Europe feel” and ”culturally complicated mix of Magyars, Saxons, Székelys, and Wallachians”, Transylvania is a recommended destination for this year.
 
   
-[Our tours, yours destinations](/#tours) [RURAL MARAMURES and the SAXON HEARTLAND of Transylvania - 7-day tour](/tours/maramures-saxon-heartland-7-days/)
+[Our tours, yours destinations](/#tours) [RURAL MARAMUREȘ and the SAXON HEARTLAND of Transylvania - 7-day tour](/tours/maramures-saxon-heartland-7-days/)
 
 [ONE WEEK full of TRANSYLVANIA - 6-day tour](/tours/one-week-full-of-transylvania-6-days/)
 

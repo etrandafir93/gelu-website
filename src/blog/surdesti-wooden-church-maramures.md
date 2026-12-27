@@ -1,13 +1,13 @@
 ---
 title: "The incredibile Surdesti church: 300 years of carpentry craftsmanship"
 date: 2021-11-19
-categories: ["Maramures","Wooden Churches"]
+categories: ["Maramureș","Wooden Churches"]
 image: "/assets/img/blog/surdesti-wooden-church-maramures.jpg"
 imageAlt: "surdesti wooden church unesco maramures transylvania romania thumbnail (1)"
-excerpt: "The wooden church of Surdesti village stands out as majestic and elegant among the traditional, centuries-old Maramures churches."
+excerpt: "The wooden church of Surdesti village stands out as majestic and elegant among the traditional, centuries-old Maramureș churches."
 wordpressId: 6985
 ---
-### With its 54 meters tower and a total of 72 meters height, a two-level portal and thedramatic mural paintings of the nave, inspired from the Old Testament and the Book of Revelation, the wooden church of Surdesti village stands out as majestic and elegant among the traditional, centuries-old Maramures churches.
+### With its 54 meters tower and a total of 72 meters height, a two-level portal and thedramatic mural paintings of the nave, inspired from the Old Testament and the Book of Revelation, the wooden church of Surdesti village stands out as majestic and elegant among the traditional, centuries-old Maramureș churches.
 
 #### On November 8, 2021 - the feast of its patron saints, the Saint Archangels Michael and Gabriel - the wooden church of Surdesti celebrated 300 years of existence.
 
@@ -27,7 +27,7 @@ It was painted at the end of eighteenth century by another local - Stefan from S
 
 [
 
-##### What makes the wooden church of Rogoz, Maramures, so special?
+##### What makes the wooden church of Rogoz, Maramureș, so special?
 
 ](/blog/rogoz-wooden-church/)
 
@@ -39,13 +39,13 @@ It was painted at the end of eighteenth century by another local - Stefan from S
 
 [
 
-##### Easter Sunday in Maramures
+##### Easter Sunday in Maramureș
 
 ](/blog/sunday-easter-in-maramures/)
 
 [
 
-##### Breb village. Magical place to stay in Maramures
+##### Breb village. Magical place to stay in Maramureș
 
 ](/blog/breb-village-maramures/)
 
@@ -57,25 +57,25 @@ It was painted at the end of eighteenth century by another local - Stefan from S
 
 [
 
-##### Ieud – the Wooden Cathedral of Maramures
+##### Ieud – the Wooden Cathedral of Maramureș
 
 ](/blog/ieud-wooden-church/)
 
 [
 
-##### Visiting Maramures is like travelling in time...
+##### Visiting Maramureș is like travelling in time...
 
 ](/blog/rural-maramures/)
 
 [
 
-##### Rural Maramures & the Saxon heartland of Transylvania - 7-day tour
+##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour
 
 ](/tours/maramures-saxon-heartland-7-days/)
 
 [
 
-##### MARAMURES: The wooden churches of Romanian peasants' faith
+##### MARAMUREȘ: The wooden churches of Romanian peasants' faith
 
 ](/blog/wooden-churches-maramures/)
 

@@ -1,13 +1,13 @@
 ---
-title: "The 140-year-old Bucovina steam train is attracting more tourists"
+title: "The 140-year-old Bukovina steam train is attracting more tourists"
 date: 2026-01-31
 categories: ["Moldova","Painted churches"]
 image: "/assets/img/blog/steam-train-bucovina.jpg"
 imageAlt: "steam train bucovina moldovita"
-excerpt: "Built to exploit the timberof the vast forests of Bucovina, Moldovita steam train is now a major tourist attraction."
+excerpt: "Built to exploit the timberof the vast forests of Bukovina, Moldovita steam train is now a major tourist attraction."
 wordpressId: 7756
 ---
-## Built to exploit timber from the vast forests of Bucovina, Mocanita Hutulca (Mocanita Moldovita) narrow-gauge railway is now a major tourist attraction in the area.
+## Built to exploit timber from the vast forests of Bukovina, Mocanita Hutulca (Mocanita Moldovita) narrow-gauge railway is now a major tourist attraction in the area.
 
 <iframe src="https://www.youtube.com/embed/qiGPw8lLBdI?wmode=opaque&rel=0&enablejsapi=1" loading="lazy" allowfullscreen></iframe>
 
@@ -33,7 +33,7 @@ The short route is 5 km long. Pulled by a small electric engine, the train stops
 
 ##### [VIDEO. Stephen the Great’s resounding 1475 victory over the Ottomans at Vaslui](/blog/stephen-the-great-battle-of-vaslui/)
 
-##### [A Jewish cemetery in Bucovina tells the “doctor of the poor” story of Isak Lehrer](/blog/jewish-cemetery-bucovina-doctor-of-the-poor/)
+##### [A Jewish cemetery in Bukovina tells the “doctor of the poor” story of Isak Lehrer](/blog/jewish-cemetery-bucovina-doctor-of-the-poor/)
 
 ##### [IASI city is a really nice place to start or finish!](/blog/why-not-choose-iasi-to-start-or-end-your-tour-with-us/)
 

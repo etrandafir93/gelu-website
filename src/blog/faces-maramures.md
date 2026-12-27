@@ -1,10 +1,10 @@
 ---
-title: "The beautiful faces of Maramures"
+title: "The beautiful faces of Maramureș"
 date: 2019-10-07
-categories: ["Maramures","People of Transylvania"]
+categories: ["Maramureș","People of Transylvania"]
 image: "/assets/img/blog/faces-maramures.jpg"
 imageAlt: "peasant maramures"
-excerpt: "If hard working is a common feature in Maramures, for Ileana and her family is almost a like a religion."
+excerpt: "If hard working is a common feature in Maramureș, for Ileana and her family is almost a like a religion."
 wordpressId: 5943
 ---
-If hard working is a common feature in Maramures, for Ileana and her family is almost a like a religion.
+If hard working is a common feature in Maramureș, for Ileana and her family is almost a like a religion.

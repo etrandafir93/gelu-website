@@ -3,7 +3,7 @@ title: "Voronet, a medieval witness of piety and glory"
 date: 2020-01-28
 categories: ["History and Religion","Moldova"]
 image: "/assets/img/blog/voronet.jpg"
-imageAlt: "voronet monastery painted church Bucovina"
+imageAlt: "voronet monastery painted church Bukovina"
 excerpt: ""
 wordpressId: 6167
 ---
@@ -25,7 +25,7 @@ Share
 
 [](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftransylvaniantours.com%2Fvoronet%2F)[](https://twitter.com/intent/tweet?text=Voronet%2C+a+medieval+witness+of+piety+and+glory+%26%238226%3B+transylvaniantours.com.+https%3A%2F%2Ftransylvaniantours.com%2Fvoronet%2F)[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ftransylvaniantours.com%2Fvoronet%2F)[](https://pinterest.com/pin/find/?url=https%3A%2F%2Ftransylvaniantours.com%2Fvoronet%2F)
 
-#### The pious monk Daniil the Hermit inspired the building of two famous Romanian monasteries of Bucovina (the north of Moldova region): the _monastery of Putna_ (1469), built after Stephen the Great's victory in the battle for _Chilia_ (an important port at the Black Sea coast), and the _monastery of Voronet_ (1488).  
+#### The pious monk Daniil the Hermit inspired the building of two famous Romanian monasteries of Bukovina (the north of Moldova region): the _monastery of Putna_ (1469), built after Stephen the Great's victory in the battle for _Chilia_ (an important port at the Black Sea coast), and the _monastery of Voronet_ (1488).  
 
 Daniil the Hermit was burried in the church of Voronet in 1496, while Stephen the Great was laid to rest at Putna in 1504, after 47 years of ruling Moldova. Both, Stephen and Daniil, were canonized by the Romanian Orthodox Church in 1992 .  
 
@@ -58,7 +58,7 @@ In 1488, in order to give thanks to the Lord, Stephen erected the monastery of V
 
   
 
-[![voronet last judgement painted church Bucovina](/assets/img/blog/voronet-9.jpg)](/assets/img/blog/voronet-10.jpg)
+[![voronet last judgement painted church Bukovina](/assets/img/blog/voronet-9.jpg)](/assets/img/blog/voronet-10.jpg)
 
   
 

@@ -1,7 +1,7 @@
 ---
 title: "The guardian angel guides man to the Day of Judgment"
 date: 2026-09-29
-categories: ["Maramures","Wooden Churches"]
+categories: ["Maramureș","Wooden Churches"]
 image: "/assets/img/blog/rogoz-wooden-church-painting-guardian-angel.jpg"
 imageAlt: "The guardian angel guides man to the Day of Judgment"
 excerpt: ""
@@ -9,7 +9,7 @@ wordpressId: 7805
 ---
 ## Painted with rustic simplicity and thus reduced to their essence, the paintings in wooden churches made the truths of the faith accessible to villagers who had no knowledge of reading or writing.
 
-#### At the [church of ![Rogoz wooden church Maramures](/assets/img/blog/rogoz-wooden-church-painting-guardian-angel-1.jpg)Rogoz, the oldest wooden church of Maramures Rogoz village](/blog/rogoz-wooden-church/) , for example, I particularly like this scene depicting the soul being born and taken under the care of a guardian angel. It grows, and throughout its life, it is accompanied—even led by the hand—by the guardian angel. In fact, it is guided all the way to the gates of Heaven, where Saint Peter stands with a key in his hand.
+#### At the [church of ![Rogoz wooden church Maramureș](/assets/img/blog/rogoz-wooden-church-painting-guardian-angel-1.jpg)Rogoz, the oldest wooden church of Maramureș Rogoz village](/blog/rogoz-wooden-church/) , for example, I particularly like this scene depicting the soul being born and taken under the care of a guardian angel. It grows, and throughout its life, it is accompanied—even led by the hand—by the guardian angel. In fact, it is guided all the way to the gates of Heaven, where Saint Peter stands with a key in his hand.
 
 [
 
@@ -63,36 +63,36 @@ Built of elm wood—which is particularly resistant to moisture—and equipped w
 
 ##### **You can also read:**
 
-##### [What makes the wooden church of Rogoz, Maramures, so special?](/blog/rogoz-wooden-church/)
+##### [What makes the wooden church of Rogoz, Maramureș, so special?](/blog/rogoz-wooden-church/)
 
 ##### [Surdesti wooden church: 300 years of carpentry craftsmanship](/blog/surdesti-wooden-church-maramures/)
 
-##### [Easter Sunday in Maramures](/blog/sunday-easter-in-maramures/)
+##### [Easter Sunday in Maramureș](/blog/sunday-easter-in-maramures/)
 
-##### [Breb village. Magical place to stay in Maramures](/blog/breb-village-maramures/)
+##### [Breb village. Magical place to stay in Maramureș](/blog/breb-village-maramures/)
 
 [
 
-##### Ieud – the Wooden Cathedral of Maramures
+##### Ieud – the Wooden Cathedral of Maramureș
 
 ](/blog/ieud-wooden-church/)
 
 [
 
-##### Visiting Maramures is like travelling in time...
+##### Visiting Maramureș is like travelling in time...
 
 ](/blog/rural-maramures/)
 
 [
 
-##### Rural Maramures & the Saxon heartland of Transylvania - 7-day tour
+##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour
 
 ](/tours/maramures-saxon-heartland-7-days/)
 
 [
 
-##### MARAMURES: The wooden churches of Romanian peasants' faith
+##### MARAMUREȘ: The wooden churches of Romanian peasants' faith
 
 ](/blog/wooden-churches-maramures/)
 
-![Rogoz wooden church - Maramures](/assets/img/blog/rogoz-wooden-church-painting-guardian-angel-15.jpg)
+![Rogoz wooden church - Maramureș](/assets/img/blog/rogoz-wooden-church-painting-guardian-angel-15.jpg)

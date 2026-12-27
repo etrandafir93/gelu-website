@@ -1,10 +1,10 @@
 ---
-title: "BREB Village is the perfect place to stay in Maramures!"
+title: "BREB Village is the perfect place to stay in Maramureș!"
 date: 2022-11-29
-categories: ["Magical Places","Maramures","Wooden Churches"]
+categories: ["Magical Places","Maramureș","Wooden Churches"]
 image: "/assets/img/blog/breb-village-maramures.jpg"
 imageAlt: "breb 9 maramures"
-excerpt: "Nestled in a valley and bypassed by any national or county road, amongst the villages of Maramures, the village of Breb has succeeded most in preserving the old traditional wooden houses."
+excerpt: "Nestled in a valley and bypassed by any national or county road, amongst the villages of Maramureș, the village of Breb has succeeded most in preserving the old traditional wooden houses."
 wordpressId: 7082
 ---
 
@@ -13,7 +13,7 @@ yours destinations](/#tours)
 
   
 
-##### [RURAL MARAMURES and the SAXON HEARTLAND of Transylvania - 7-day tour](/tours/maramures-saxon-heartland-7-days/)
+##### [RURAL MARAMUREȘ and the SAXON HEARTLAND of Transylvania - 7-day tour](/tours/maramures-saxon-heartland-7-days/)
 
 [ONE WEEK full of TRANSYLVANIA - 6-day tour](/tours/one-week-full-of-transylvania-6-days/)
 
@@ -24,21 +24,21 @@ yours destinations](/#tours)
 ### Magical places to stay in Transylvania
 
 BREB VILLAGE  
-Maramures
+Maramureș
 
-Nestled in a valley beneath the Gutâi Mountains and **bypassed** by any national or county road, amongst the villages of Maramures, the village of Breb has succeeded most in preserving the **old traditional wooden houses**.
+Nestled in a valley beneath the Gutâi Mountains and **bypassed** by any national or county road, amongst the villages of Maramureș, the village of Breb has succeeded most in preserving the **old traditional wooden houses**.
 
-A long time ago, when I first travelled to the region to explore Maramures in depth and search the best places to accommodate, **I didn't make it to Breb**. ...
+A long time ago, when I first travelled to the region to explore Maramureș in depth and search the best places to accommodate, **I didn't make it to Breb**. ...
 
 ![breb priest easter maramures](/assets/img/blog/breb-village-maramures-1.jpg)
 
-Easter in Breb, Maramures
+Easter in Breb, Maramureș
 
 #### I was with my brother. He had a posh, powerful but low-riding car. The roads were extremely bad. We didn't take the risk.
 
 A year or two later, he called me victoriously saying: Let me tell you something, I made it to **Breb**. It's just **fantastic**!
 
-Much has changed since then. Most of the small local roads in Maramures have either been repaired or paved and it is a pleasure to drive along. But Breb, thanks God, has not changed. It is still the same old beautiful village with many wooden houses rescued and conserved.
+Much has changed since then. Most of the small local roads in Maramureș have either been repaired or paved and it is a pleasure to drive along. But Breb, thanks God, has not changed. It is still the same old beautiful village with many wooden houses rescued and conserved.
 
 Poor infrastructure in the past kept the village in isolation, therefore sparing a good deal of what was most valuable.
 
@@ -79,9 +79,9 @@ No, I told her. We really did stray off the trail and we really had to cut throu
 **I would be happy to guide you and discover them together!**  
 Just leave me a MESSAGE at gelutrandafir \[at\] yahoo.com or WhattsApp me.
 
-#### [Time travel machine: 7-day tour to discover MARAMURES and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
+#### [Time travel machine: 7-day tour to discover MARAMUREȘ and the SAXON HEARTLAND of Transylvania](/tours/maramures-saxon-heartland-7-days/)
 
-[The beautiful faces of Maramures: Ileana, the hard working lady of Sârbi village](/blog/faces-maramures/)
+[The beautiful faces of Maramureș: Ileana, the hard working lady of Sârbi village](/blog/faces-maramures/)
 
 Share
 

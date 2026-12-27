@@ -1,5 +1,5 @@
 ---
-title: "Celebrate the hardest-working farmer – ”Udatoriul” from Surdesti (Maramures)"
+title: "Celebrate the hardest-working farmer – ”Udatoriul” from Surdesti (Maramureș)"
 date: 2023-05-22
 categories: []
 image: "/assets/img/blog/celebrate-the-hardest-working-farmer-udatoriul-from-surdesti-maramures.jpeg"
@@ -7,7 +7,7 @@ imageAlt: "udatoriu surdesti maramures wooden church"
 excerpt: ""
 wordpressId: 7189
 ---
-### In spring, the village of Surdesti in Maramures celebrates its most hard-working man with a ceremony called "Udatoriul".
+### In spring, the village of Surdesti in Maramureș celebrates its most hard-working man with a ceremony called "Udatoriul".
 
 #### It is an ancient, unique, agrarian ritual that honours the first family man who went out plowing in the spring. He is carefully chosen by the elders of the village two weeks before Easter. Called _Udatoriu_ (meaning the man who gets watered), the chosen farmer must be married with children so that the year may be fruitful.
 
@@ -19,31 +19,31 @@ They all go home where the most hard-working farmer of the village has to offer 
 
 ##### [Surdesti wooden church: 300 years of carpentry craftsmanship](/blog/surdesti-wooden-church-maramures/)
 
-##### [Easter Sunday in Maramures](/blog/sunday-easter-in-maramures/)
+##### [Easter Sunday in Maramureș](/blog/sunday-easter-in-maramures/)
 
-##### [Breb village. Magical place to stay in Maramures](/blog/breb-village-maramures/)
+##### [Breb village. Magical place to stay in Maramureș](/blog/breb-village-maramures/)
 
 [
 
-##### Ieud – the Wooden Cathedral of Maramures
+##### Ieud – the Wooden Cathedral of Maramureș
 
 ](/blog/ieud-wooden-church/)
 
 [
 
-##### Visiting Maramures is like travelling in time...
+##### Visiting Maramureș is like travelling in time...
 
 ](/blog/rural-maramures/)
 
 [
 
-##### Rural Maramures & the Saxon heartland of Transylvania - 7-day tour
+##### Rural Maramureș & the Saxon heartland of Transylvania - 7-day tour
 
 ](/tours/maramures-saxon-heartland-7-days/)
 
 [
 
-##### MARAMURES: The wooden churches of Romanian peasants' faith
+##### MARAMUREȘ: The wooden churches of Romanian peasants' faith
 
 ](/blog/wooden-churches-maramures/)
 
