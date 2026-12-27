@@ -196,3 +196,8 @@ a { color: #2A2724; } a:hover { color: #B01E14; }
 .lightbox__close { position: fixed; top: 14px; right: 18px; width: 44px; height: 44px; border: 0; border-radius: 999px; background: rgba(255,255,255,0.14); color: #fff; font-size: 30px; line-height: 1; cursor: pointer; }
 .lightbox__close:hover { background: rgba(255,255,255,0.28); }
 a[data-lightbox] { cursor: zoom-in; }
+/* Blog posts: small images keep their natural size instead of being stretched blurry; lists and links read cleanly */
+.prose img { width: auto; max-width: 100%; margin-left: auto; margin-right: auto; }
+.prose ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 8px; }
+.prose a { text-underline-offset: 3px; }
+.prose h2 + ul { margin-top: -6px; }

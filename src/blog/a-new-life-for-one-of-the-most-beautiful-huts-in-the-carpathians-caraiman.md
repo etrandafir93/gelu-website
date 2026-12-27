@@ -7,9 +7,7 @@ imageAlt: "caraiman hut"
 excerpt: "A renowned Romanian violinist, Alexandru Tomescu, bought the old Caraiman hut in the Bucegi massif (Carpathian Mountains), restored it, and reopened it to the public."
 wordpressId: 7224
 ---
-### A renowned Romanian violinist, Alexandru Tomescu, bought the old Caraiman hut in the Bucegi massif (Carpathian Mountains), restored it, and reopened it to the public.
-
-#### Caraiman is amongst the most favorite huts of my childhood. My father had first led me here, up to this alpine hut clinging to the edge of the cliff at 2,025 m of altitude. I think we reached Caraiman then on the easy, high plateau trail from the Babele cable car. The strenuous 3-4 hour climb of Jepii Mici valley, a technical but spectacular summer trail, I did later, in my late teens.
+Caraiman is amongst the most favorite huts of my childhood. My father had first led me here, up to this alpine hut clinging to the edge of the cliff at 2,025 m of altitude. I think we reached Caraiman then on the easy, high plateau trail from the Babele cable car. The strenuous 3-4 hour climb of Jepii Mici valley, a technical but spectacular summer trail, I did later, in my late teens.
 
 I kept coming back to Caraiman afterwards - with college classmates, with my fiancée and later my wife, with friends.
 
@@ -21,8 +19,9 @@ Just when everything looked lost, there was some good news. Renowned violinist A
 
 End of July 2023, just before he officially reopened it to the public, Alexandru Tomescu organized a concert of young gifted violinists and guitarists who gave a performance straight on the high-altitude plateau near the Caraiman hut.
 
-##### [Bucegi Mountains](/blog/bucegi-mountains/)
-
-##### [4-DAY PRIVATE TOUR: On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/tours/transfagarasan-transylvania-4-days/)
-
 <iframe src="https://www.youtube.com/embed/i_CzRfPO7-M?wmode=opaque&rel=0&enablejsapi=1" loading="lazy" allowfullscreen></iframe>
+
+## Read more
+
+- [Bucegi Mountains](/blog/bucegi-mountains/)
+- [4-DAY PRIVATE TOUR: On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/tours/transfagarasan-transylvania-4-days/)

@@ -7,9 +7,9 @@ imageAlt: "evangelical cathedral sibiu transylvania romania"
 excerpt: "The imposing Gothic church of Sibiu was built between 1371-1520 upon the site of a 12th-century Romanesque basilica."
 wordpressId: 7233
 ---
-### Remarkably restored in recent years, with a roof reminiscent of St Stephen's Cathedral of Vienna, St Mary's Evangelical Cathedral of Sibiu is one of Transylvania's tourist gems.
+Remarkably restored in recent years, with a roof reminiscent of St Stephen's Cathedral of Vienna, St Mary's Evangelical Cathedral of Sibiu is one of Transylvania's tourist gems.
 
-#### The imposing Gothic monument was built between 1371-1520 upon the site of a 12th-century Romanesque basilica.
+The imposing Gothic monument was built between 1371-1520 upon the site of a 12th-century Romanesque basilica.
 
 A climb into the church tower is a must, of course for those physically fit enough. Breathtaking views of Sibiu and the Făgăraș Mountains in the background from 55 metres up. The total height of the tower is 74 meters, only one meter less than the tallest church tower in Transylvania, that of the evangelical church in Bistrita.
 
@@ -19,14 +19,9 @@ Just in front of the altar, beneath a glass floor, you can now see the foundatio
 
 When you visit the evangelical cathedral, feel free to get in touch with Linus, an excellent guide of the site, who talks knowledgeably and passionately about this place of worship, the significance of its paintings and the alterations brought about by the passage from Catholicism to the Reformation and the life of the Transylvanian Saxons.
 
-> [
-> 
-> Vezi această postare pe Instagram
-> 
-> ](https://www.instagram.com/reel/CjbJJ9JjI1B/?utm_source=ig_embed&utm_campaign=loading)
-> 
-> [O postare distribuită de Transylvanian Private Tours (@transylvanian\_tours)](https://www.instagram.com/reel/CjbJJ9JjI1B/?utm_source=ig_embed&utm_campaign=loading)
+[Watch on Instagram](https://www.instagram.com/reel/CjbJJ9JjI1B/?utm_source=ig_embed&utm_campaign=loading)
 
-##### [4-DAY PRIVATE TOUR: On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/tours/transfagarasan-transylvania-4-days/)
+## Read more
 
-##### [SIBIU – Hermannstadt](/blog/sibiu/)
+- [4-DAY PRIVATE TOUR: On TRANSFAGARASAN Mountain Road to the HEART of TRANSYLVANIA](/tours/transfagarasan-transylvania-4-days/)
+- [SIBIU – Hermannstadt](/blog/sibiu/)
