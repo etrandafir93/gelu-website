@@ -204,7 +204,7 @@
       const label = city ? city.name : r.name;
       const chips = '<button type="button" class="chip" data-spot="" aria-pressed="' + String(!spot) + '">All ' + esc(r.name) + "</button>" +
         r.spots.map((c) => '<button type="button" class="chip" data-spot="' + esc(c.id) + '" aria-pressed="' + String(c.id === spot) + '">' + esc(c.name) + "</button>").join("");
-      const vids = clips.length ? '<div class="mp__block"><h3>Watch <span>' + clips.length + '</span></h3><div class="vstrip">' + clips.map(clipCard).join("") + "</div></div>" : "";
+      const vids = clips.length ? '<div class="mp__block"><h3>Watch <span>' + clips.length + '</span></h3><div class="vstrip hscroll">' + clips.map(clipCard).join("") + "</div></div>" : "";
       const LIM = 6;
       const sto = stories.length
         ? '<div class="mp__block"><h3>Stories <span>' + stories.length + '</span></h3><div class="sgrid">' + stories.map((l, i) => storyCard(l).replace("<a ", "<a " + (i >= LIM ? 'data-extra hidden ' : ""))).join("") + "</div>" +
@@ -301,4 +301,44 @@
   });
   box.addEventListener("click", function (e) { if (e.target !== img) close(); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !box.hidden) close(); });
+})();
+
+/* Horizontal scrollers: add prev/next arrows that show only when there is more to scroll */
+(function () {
+  var ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
+  function enhance(row) {
+    if (row.dataset.hs || !row.parentNode) return;
+    row.dataset.hs = "1";
+    var wrap = document.createElement("div");
+    wrap.className = "hs";
+    row.parentNode.insertBefore(wrap, row);
+    wrap.appendChild(row);
+    function btn(dir) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "hs__btn hs__btn--" + dir;
+      b.setAttribute("aria-label", dir === "next" ? "Scroll right" : "Scroll left");
+      b.innerHTML = ARROW;
+      if (dir === "prev") b.firstChild.style.transform = "scaleX(-1)";
+      b.addEventListener("click", function () {
+        row.scrollBy({ left: (dir === "next" ? 1 : -1) * Math.max(240, row.clientWidth * 0.8), behavior: "smooth" });
+      });
+      wrap.appendChild(b);
+      return b;
+    }
+    var prev = btn("prev"), next = btn("next");
+    function update() {
+      var max = row.scrollWidth - row.clientWidth;
+      prev.hidden = row.scrollLeft < 8;
+      next.hidden = max < 8 || row.scrollLeft > max - 8;
+    }
+    row.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    if (window.ResizeObserver) new ResizeObserver(update).observe(row);
+    row.querySelectorAll("img").forEach(function (i) { i.addEventListener("load", update); });
+    update();
+  }
+  function scan(root) { (root || document).querySelectorAll(".hscroll").forEach(enhance); }
+  scan();
+  new MutationObserver(function () { scan(); }).observe(document.body, { childList: true, subtree: true });
 })();

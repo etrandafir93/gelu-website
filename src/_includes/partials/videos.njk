@@ -13,7 +13,7 @@
 <button type="button" class="chip" data-filter="{{ r[0] }}" aria-pressed="false">{{ r[1] }}</button>
 {%- endfor %}
 </div>
-<div class="vstrip">
+<div class="vstrip hscroll">
 {%- for v in videos.items %}
 <article class="vcard" data-tags="{{ v.tag }}">
 <button type="button" class="vcard__play" data-yt="{{ v.id }}" aria-label="Play video: {{ v.title }}">
