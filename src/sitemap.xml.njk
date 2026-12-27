@@ -1,0 +1,27 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- for p in collections.all | sort(false, false, "url") %}
+{%- if p.url and p.data.sitemap !== false and not p.data.draft and not p.data.noindex and p.url.endsWith("/") %}
+{%- set plang = p.data.lang or "en" %}
+{%- set alt = p.url | altUrl(plang) %}
+{%- set enUrl = alt if plang == "fr" else p.url %}
+{%- set frUrl = p.url if plang == "fr" else alt %}
+<url>
+<loc>{{ site.url }}{{ p.url }}</loc>
+{%- if p.data.tags and "posts" in p.data.tags and p.date %}
+<lastmod>{{ p.date.toISOString().slice(0, 10) }}</lastmod>
+{%- endif %}
+{%- if alt %}
+<xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}{{ enUrl }}"/>
+<xhtml:link rel="alternate" hreflang="fr" href="{{ site.url }}{{ frUrl }}"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ enUrl }}"/>
+{%- endif %}
+</url>
+{%- endif %}
+{%- endfor %}
+</urlset>

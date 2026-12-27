@@ -1,0 +1,39 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+sitemap: false
+---
+# {{ site.name }}
+
+> Private tours of Romania — Transylvania, Maramureș, Bukovina and the Danube Delta — planned and guided personally by Gelu Trandafir, a licensed tour guide and former journalist (once one of the 11 members of Romania's Broadcasting Council). Small groups and families, custom routes, local friends and the stories behind the places. The site is available in English and French (French pages live under /fr/).
+
+Contact: [WhatsApp]({{ site.whatsapp }}) · {{ site.phone }} · {{ site.email }}
+Reviews: [Tripadvisor]({{ site.tripadvisor }})
+
+## Private tours
+- [Citadels of Transylvania, 3 days]({{ site.url }}/offer-citadels/): Sibiu, Sighișoara, Brașov, Biertan, Bran and Peleș, from Bucharest.
+- [Transfăgărășan and Transylvania, 4 days]({{ site.url }}/offer-transfagarasan-to-transylvania-4-days/): the Transfăgărășan road, Saxon villages and fortified churches.
+- [One week full of Transylvania, 6 days]({{ site.url }}/offer-one-week-transylvania-6-days/): castles, citadels, fortified churches and rural life.
+- [Rural Maramureș and the Saxon heartland, 7 days]({{ site.url }}/offer-maramures-transylvania-7-days/): wooden churches, Merry Cemetery, Breb, Saxon villages.
+- [Transylvania, Maramureș and Bukovina, 14 days]({{ site.url }}/14-days/): nearly all of Romania in one private tour.
+
+## Main pages
+- [Home]({{ site.url }}/): who guides the tours and what to expect.
+- [About Gelu]({{ site.url }}/who-we-are/): background, guiding style and family.
+- [Destinations — Romania explained]({{ site.url }}/destinations/): an interactive map of regions, places, stories and videos.
+- [Guest stories]({{ site.url }}/guest-stories/): reviews from past guests.
+- [Plan my trip]({{ site.url }}/contact/): send dates and interests to get a route and a price.
+- [Travel notebook]({{ site.url }}/blog/): all articles.
+
+## Français
+- [Accueil]({{ site.url }}/fr/) · [À propos]({{ site.url }}/fr/who-we-are/) · [Destinations]({{ site.url }}/fr/destinations/) · [Avis]({{ site.url }}/fr/guest-stories/) · [Organiser mon voyage]({{ site.url }}/fr/contact/) · [Carnet de voyage]({{ site.url }}/fr/blog/)
+
+## Articles (English)
+{%- for p in collections.postsEn %}
+- [{{ p.data.title | safe }}]({{ site.url }}{{ p.url }}): {{ p.data.description | safe }}
+{%- endfor %}
+
+## Articles (Français)
+{%- for p in collections.postsFr %}
+- [{{ p.data.title | safe }}]({{ site.url }}{{ p.url }}): {{ p.data.description | safe }}
+{%- endfor %}

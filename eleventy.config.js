@@ -8,6 +8,53 @@ export default function (eleventyConfig) {
   eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
 
+
+  // Structured data (JSON-LD) for search engines and AI agents: organisation on the home pages,
+  // breadcrumbs everywhere, Article for posts, TouristTrip for the tour pages.
+  eleventyConfig.addShortcode("schemaLd", function () {
+    const d = this.ctx || {};
+    const site = d.site || {};
+    const url = (p) => site.url + p;
+    const lang = d.lang || "en";
+    const pageUrl = this.page.url;
+    if (pageUrl === "/404.html") return "";
+    const isHome = pageUrl === "/" || pageUrl === "/fr/";
+    const fr = lang === "fr";
+    const abs = (p) => (p ? (/^https?:/.test(p) ? p : url(p)) : undefined);
+    const org = { "@type": "TravelAgency", "@id": url("/#organization"), name: site.name, url: url("/"),
+      logo: url("/assets/img/logo.png"), image: url("/assets/img/hero-transfagarasan-group.jpg"),
+      telephone: site.phone, email: site.email, areaServed: "Romania",
+      description: fr ? "Circuits privés en Roumanie (Transylvanie, Maramureș, Bucovine), conçus et guidés par Gelu Trandafir, guide agréé et ancien journaliste."
+        : "Private tours of Romania (Transylvania, Maramureș, Bukovina), planned and guided by Gelu Trandafir, a licensed guide and former journalist.",
+      founder: { "@type": "Person", name: "Gelu Trandafir", jobTitle: fr ? "Guide agréé" : "Licensed tour guide" },
+      sameAs: [site.facebook, site.instagram, site.youtube, site.tripadvisor].filter(Boolean) };
+    const graph = [];
+    if (isHome) {
+      graph.push(org, { "@type": "WebSite", "@id": url("/#website"), url: url("/"), name: site.name, inLanguage: ["en", "fr"], publisher: { "@id": url("/#organization") } });
+    }
+    const home = { name: fr ? "Accueil" : "Home", item: url(fr ? "/fr/" : "/") };
+    const crumbs = [home];
+    const isPost = (d.tags || []).includes("posts");
+    const isTour = /^(\/fr)?\/(offer-|14-days)/.test(pageUrl);
+    if (isPost) crumbs.push({ name: fr ? "Carnet" : "Blog", item: url(fr ? "/fr/blog/" : "/blog/") });
+    if (!isHome) crumbs.push({ name: d.title, item: url(pageUrl) });
+    if (!isHome) graph.push({ "@type": "BreadcrumbList", itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: c.item })) });
+    const author = { "@type": "Person", name: "Gelu Trandafir", url: url(fr ? "/fr/who-we-are/" : "/who-we-are/") };
+    if (isPost) {
+      const when = d.page.date ? new Date(d.page.date).toISOString() : undefined;
+      graph.push({ "@type": "BlogPosting", "@id": url(pageUrl) + "#article", headline: d.title, description: d.description,
+        image: abs(d.image), datePublished: when, dateModified: when, inLanguage: lang, mainEntityOfPage: url(pageUrl),
+        author, publisher: { "@type": "TravelAgency", name: site.name, logo: { "@type": "ImageObject", url: url("/assets/img/logo.png") } },
+        keywords: (d.categories || []).join(", ") || undefined });
+    } else if (isTour) {
+      graph.push({ "@type": "TouristTrip", "@id": url(pageUrl) + "#trip", name: d.title, description: d.description, url: url(pageUrl),
+        image: abs(d.ogImage), inLanguage: lang, provider: { "@type": "TravelAgency", name: site.name, url: url("/") }, touristType: fr ? "Circuit privé" : "Private tour" });
+    } else if (!isHome) {
+      graph.push({ "@type": "WebPage", "@id": url(pageUrl) + "#webpage", url: url(pageUrl), name: d.title, description: d.description, inLanguage: lang, isPartOf: { "@type": "WebSite", name: site.name, url: url("/") } });
+    }
+    return `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c")}</script>`;
+  });
+
   const isLive = (p) => !p.data.draft;
   const byDate = (a, b) => b.date - a.date;
   eleventyConfig.addCollection("postsEn", (api) =>

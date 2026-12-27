@@ -83,6 +83,13 @@ Two things GitHub Pages doesn't do, unlike Netlify (`netlify.toml` is still here
 - **Forms:** the trip-planning forms are marked up for Netlify Forms. On GitHub Pages, point their `action` at a form service such as Formspree.
 - **Addresses:** pages and posts use the same paths as the old WordPress site (`/<post-slug>/`, `/who-we-are/`, `/contact/`, `/destinations/`, `/offer-*/`, `/14-days/`, `/blog/`), French ones under `/fr/`. GitHub Pages can't send redirects, so old addresses with no counterpart (categories, tags, `/sitemap/`, `/private-tours-transylvania/`) will 404 unless handled in front of the site.
 
+## Search and AI discoverability
+
+- **Meta descriptions:** posts use their `excerpt`, or the first paragraph if it is missing (`scripts/seo.mjs`). Set `description:` in a post to override it.
+- **Structured data:** `base.njk` adds JSON-LD on every page (organisation on the home pages, breadcrumbs, `BlogPosting` for posts, `TouristTrip` for tours), via the `schemaLd` shortcode in `eleventy.config.js`.
+- **Social cards:** Open Graph and Twitter tags on every page; posts use their `image`.
+- **`/sitemap.xml`, `/robots.txt`, `/llms.txt`:** generated from `src/sitemap.xml.njk`, `src/robots.njk` and `src/llms.njk` (EN/FR hreflang pairs in the sitemap; AI crawlers allowed). Add `noindex: true` to a page to keep it out of search and the sitemap.
+
 ## Before going live
 
 Open questions are marked `[in brackets]` on the pages: price validity year, solo prices, whether the Viscri lunch is included, reply time, deposit terms, privacy-policy link, and which media outlets to name on the About page.
