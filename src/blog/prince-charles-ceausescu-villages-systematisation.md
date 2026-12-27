@@ -1,7 +1,7 @@
 ---
 title: "Romanian villages: Prince Charles stood up to comrade Ceausescu"
 date: 2024-10-23
-categories: ["Fortified churches","History and Religion","People of Transylvania"]
+categories: ["Fortified churches","History and Religion","People","Communism"]
 image: "/assets/img/blog/prince-charles-ceausescu-villages-systematisation.jpg"
 imageAlt: "Romanian villages: Prince Charles stood up to comrade Ceausescu"
 excerpt: ""

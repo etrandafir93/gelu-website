@@ -1,7 +1,7 @@
 ---
 title: "The beautiful faces of Maramureș"
 date: 2019-10-07
-categories: ["Maramureș","People of Transylvania"]
+categories: ["Maramureș","People"]
 image: "/assets/img/blog/faces-maramures.jpg"
 imageAlt: "peasant maramures"
 excerpt: "If hard working is a common feature in Maramureș, for Ileana and her family is almost a like a religion."

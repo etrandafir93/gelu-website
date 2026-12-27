@@ -1,7 +1,7 @@
 ---
 title: "Farewell, Herr Johann Schaas of Richis!"
 date: 2023-06-14
-categories: ["Fortified churches","People of Transylvania","Stories"]
+categories: ["Fortified churches","People","Stories"]
 image: "/assets/img/blog/farewell-herr-johann-schaas-of-richis.jpg"
 imageAlt: "johann schaas richis (1)"
 excerpt: "“Here I am for here I have to be!” used to say Johann Schaas, the last Saxon villager of Richiș."

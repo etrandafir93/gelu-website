@@ -1,7 +1,7 @@
 ---
 title: "Welcome to Romanian dreamland – the amazing views above Dracula Castle"
 date: 2026-03-10
-categories: []
+categories: ["Castles","Nature"]
 image: "/assets/img/blog/amazing-views-above-bran-dracula-castle.jpg"
 imageAlt: "fundata bran mountain village"
 excerpt: "Just half an hour after stepping out of Bran Castle, you an hike in a dreamlike landscape. This is the most picturesque place in Romania."

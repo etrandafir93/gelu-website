@@ -1,7 +1,7 @@
 ---
 title: "Come and discover the world of the Maramureș peasants!"
 date: 2019-07-18
-categories: ["Maramureș","People of Transylvania"]
+categories: ["Maramureș","People"]
 image: "/assets/img/blog/life-in-maramures.jpeg"
 imageAlt: "udatoriu surdesti maramures wooden church"
 excerpt: "Isolated by the mountains, Maramureș has better preserved old crafts, customs and traditions, and a strong religious devotion."

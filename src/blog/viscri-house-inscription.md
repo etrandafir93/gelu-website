@@ -1,7 +1,7 @@
 ---
 title: "A moving Viscri inscription reflects a life shaped by prayer"
 date: 2019-09-28
-categories: ["Fortified churches","History and Religion","People of Transylvania"]
+categories: ["Fortified churches","History and Religion","People"]
 image: "/assets/img/blog/viscri-house-inscription.jpg"
 imageAlt: "A moving Viscri inscription reflects a life shaped by prayer"
 excerpt: ""

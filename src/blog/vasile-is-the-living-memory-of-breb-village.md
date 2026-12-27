@@ -1,7 +1,7 @@
 ---
 title: "Vasile is the living memory of Breb village"
 date: 2026-10-08
-categories: ["People of Transylvania","Stories","Wooden Churches"]
+categories: ["People","Stories","Wooden Churches"]
 image: "/assets/img/blog/vasile-is-the-living-memory-of-breb-village.jpg"
 imageAlt: "Vasile is the living memory of Breb village"
 excerpt: "Vasile is at once a journalist, copy editor, graphic designer, and editor-in-chief of Breb’s local history."

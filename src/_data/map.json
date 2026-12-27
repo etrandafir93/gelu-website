@@ -1772,6 +1772,10 @@
     140,
     600,
     434
+   ],
+   "intro": [
+    "In Transylvania we enjoy the masterworks inherited from past generations of Romanians, Hungarians, Germans and Szeklers who lived this land for centuries.",
+    "A multireligious and multicultural region rich in history and cultural heritage, complemented by the exceptional, unspoiled natural environment. Bordered to the south by the Fagaras Mountains - the “Alps of Transylvania” crossed by the spectacular “Transfagarasan” alpine road, to the west - by the Apuseni Mountains, and to the east - by Harghita Mountains, Transylvania appears to us as a huge plateau dominated by large pastures, well defended by the mountains who stand guard."
    ]
   },
   {
@@ -1791,7 +1795,7 @@
    ],
    "lx": 120,
    "ly": 292,
-   "poly": "0,152 300,152 300,289.6 270,325.8 0,325.8",
+   "poly": "0,0 220,0 220,101.4 300,152 300,289.6 270,325.8 0,325.8",
    "view": [
     10,
     110,
@@ -1878,7 +1882,7 @@
    ],
    "lx": 680,
    "ly": 159.3,
-   "poly": "510,0 1000,0 1000,405.4 800,405.4 660,405.4 620,362 600,275.1 580,181 510,152",
+   "poly": "510,0 1000,0 1000,405.4 800,405.4 660,412.7 620,362 600,275.1 580,181 510,152",
    "view": [
     490,
     0,
@@ -1888,7 +1892,7 @@
   },
   {
    "id": "danube-delta",
-   "name": "Danube Delta",
+   "name": "Danube Delta & Dobrogea",
    "left": 85,
    "top": 64,
    "imgPin": "delta",
@@ -1903,17 +1907,20 @@
    "color": "#1F8A8A",
    "lines": [
     "Danube",
-    "Delta"
+    "Delta &",
+    "Dobrogea"
    ],
-   "lx": 885,
-   "ly": 535,
+   "lx": 868,
+   "ly": 512,
    "poly": "800,405.4 1000,405.4 1000,724 800,724",
    "view": [
     586,
     424,
     414,
     300
-   ]
+   ],
+   "img": "/assets/img/delta-photographers.jpg",
+   "alt": "Guests photographing birds with long lenses from a boat on a quiet channel of the Danube Delta"
   },
   {
    "id": "wallachia",
@@ -1942,7 +1949,9 @@
     190,
     760,
     550
-   ]
+   ],
+   "img": "/assets/img/wallachia-castle-bucegi.jpg",
+   "alt": "A stone castle with its gardens and terraces below the Bucegi mountains in the Prahova Valley"
   }
  ],
  "cities": [
@@ -2073,7 +2082,7 @@
    "x": 447.8,
    "y": 340.8,
    "anchor": "end",
-   "dy": 12,
+   "dy": 8,
    "pin": "biertan"
   },
   {
@@ -2096,16 +2105,6 @@
    "y": 326.4,
    "anchor": "end",
    "pin": "blaj"
-  },
-  {
-   "id": "cetatea-de-balta",
-   "name": "Cetatea de Baltă",
-   "level": 2,
-   "region": "transylvania",
-   "x": 430.6,
-   "y": 341.8,
-   "anchor": "middle",
-   "dy": 28
   },
   {
    "id": "iasi",
@@ -2186,15 +2185,6 @@
    "y": 105.1,
    "anchor": "start",
    "dy": -4
-  },
-  {
-   "id": "baia",
-   "name": "Baia",
-   "level": 2,
-   "region": "bucovina",
-   "x": 633,
-   "y": 101.7,
-   "anchor": "start"
   },
   {
    "id": "sighet",

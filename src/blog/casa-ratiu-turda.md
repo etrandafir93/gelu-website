@@ -1,7 +1,7 @@
 ---
 title: "CASA RAȚIU (Turda)"
 date: 2021-06-18
-categories: ["Magical Places","People of Transylvania"]
+categories: ["Magical Places","People","Communism"]
 image: "/assets/img/blog/casa-ratiu-turda.jpg"
 imageAlt: "Casa Ratiu turda"
 excerpt: "Over the last century, Casa Rațiu has become a symbol of resilience and service of a family which played a crucial role for Romanian nation in Transylvania."

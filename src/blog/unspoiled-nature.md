@@ -1,7 +1,7 @@
 ---
 title: "Unspoiled nature. The Carpathians"
 date: 2019-01-05
-categories: []
+categories: ["Nature"]
 image: "/assets/img/blog/unspoiled-nature.jpg"
 imageAlt: "nature bucegi cable-car winter carpathian"
 excerpt: "Transylvania appears to us as a huge plateau dominated by large pastures, well defended by the mountains who stand guard."

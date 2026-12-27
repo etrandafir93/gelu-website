@@ -1,7 +1,7 @@
 ---
 title: "Nov.1 All Saints’ Day in Orthodox communities from Transylvania"
 date: 2019-11-02
-categories: ["History and Religion"]
+categories: ["History and Religion","Traditions"]
 image: "/assets/img/blog/nov-1-all-saints-day-in-orthodox-communities-from-transylvania.jpg"
 imageAlt: "All Saints Sapanta Maramureș"
 excerpt: ""

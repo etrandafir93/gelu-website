@@ -1,7 +1,7 @@
 ---
 title: "What makes the wooden church of Rogoz, Maramureș, so special?"
 date: 2026-09-25
-categories: []
+categories: ["Maramureș","Wooden Churches"]
 image: "/assets/img/blog/rogoz-wooden-church.jpg"
 imageAlt: "Rogoz wooden church Maramureș"
 excerpt: ""

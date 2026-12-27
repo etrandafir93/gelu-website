@@ -1,7 +1,7 @@
 ---
 title: "The Sighet Memorial"
 date: 2018-10-28
-categories: ["Maramureș"]
+categories: ["Maramureș","Communism"]
 image: "/assets/img/blog/sighet-memorial.jpg"
 imageAlt: "Maramureș - sighet prison memorial"
 excerpt: "Sighet Memorial. The dreaded Communist prison has been converted in a Memorial to the victims and the resistance against dictatorship."

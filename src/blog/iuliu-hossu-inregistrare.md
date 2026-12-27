@@ -1,7 +1,7 @@
 ---
 title: "VIDEO. Blessed Iuliu Hossu – an exceptional secret recording"
 date: 2019-12-07
-categories: ["History and Religion","Stories"]
+categories: ["History and Religion","Stories","Communism"]
 image: "/assets/img/blog/iuliu-hossu-inregistrare.jpg"
 imageAlt: "VIDEO. Blessed Iuliu Hossu – an exceptional secret recording"
 excerpt: "In 1970, allthough surveilled and harassed by Securitate (the Communist secret police), Cardinal Iuliu Hossu secretly recorded an exceptional “reenactment” of the most important moment of …"

@@ -1,7 +1,7 @@
 ---
 title: "Prince Charles supports Romanian tourism in an powerful VIDEO"
 date: 2020-08-31
-categories: ["People of Transylvania","Stories"]
+categories: ["People","Stories"]
 image: "/assets/img/blog/prince-charles-supports-romanian-tourism-video.jpg"
 imageAlt: "prince charles viscri romania"
 excerpt: "”Romania holds a very special place in my heart”, Prince Charles of Wales said in his touching video."

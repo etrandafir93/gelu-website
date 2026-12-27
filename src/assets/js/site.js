@@ -44,17 +44,35 @@
     const chips = $$("[data-filter]", group);
     const items = $$("[data-tags]", group);
     const count = $("[data-filter-count]", group);
-    chips.forEach((chip) => chip.addEventListener("click", () => {
-      const key = chip.dataset.filter;
-      chips.forEach((c) => c.setAttribute("aria-pressed", String(c === chip)));
+    const featured = $$("[data-featured]"); // the newest story of every tag; one is shown
+    // keys: list of tag slugs; an item shows if it has any of them ("all" shows everything)
+    function apply(keys) {
+      chips.forEach((c) => c.setAttribute("aria-pressed", String(keys.includes(c.dataset.filter))));
+      const hasKey = (el) => keys.includes("all") || keys.some((k) => el.dataset.tags.split(" ").includes(k));
+      // the headline card is the newest story among the chosen tags
+      let top = null;
+      featured.forEach((f) => { f.hidden = true; if (hasKey(f) && (!top || +f.dataset.ts > +top.dataset.ts)) top = f; });
+      if (top) {
+        top.hidden = false;
+        const names = chips.filter((c) => keys.includes(c.dataset.filter) && c.dataset.filter !== "all").map((c) => c.textContent);
+        const label = $("[data-feat-label]", top);
+        if (label) label.textContent = names.length ? "Newest in " + names.join(" · ") : "Newest story";
+      }
       let shown = 0;
       items.forEach((item) => {
-        const match = key === "all" || item.dataset.tags.split(" ").includes(key);
+        const match = hasKey(item) && !(top && item.dataset.url === top.dataset.url);
         item.classList.toggle("is-hidden", !match);
         if (match) shown++;
       });
       if (count) count.textContent = shown;
-    }));
+    }
+    chips.forEach((chip) => chip.addEventListener("click", () => apply([chip.dataset.filter])));
+    // a link like /blog/?topic=nature,hiking opens the page already filtered
+    const topic = new URLSearchParams(location.search).get("topic");
+    if (topic) {
+      const keys = topic.split(",").filter((k) => chips.some((c) => c.dataset.filter === k));
+      if (keys.length) { apply(keys); group.scrollIntoView(); }
+    }
   });
 
   // --- Video strip: load the YouTube player only when a clip is tapped ---
@@ -173,7 +191,8 @@
 
       // short region card beside the map
       const rep = r.imgPin ? pinById[r.imgPin] : null;
-      const img = rep && rep.img ? '<img src="' + esc(url(rep.img)) + '" alt="' + esc(rep.alt) + '">' : "";
+      const photo = r.img ? { img: r.img, alt: r.alt } : rep;
+      const img = photo && photo.img ? '<img src="' + esc(url(photo.img)) + '" alt="' + esc(photo.alt) + '">' : "";
       const n = (k, one, many) => (k ? k + " " + (k === 1 ? one : many) : "");
       const counts = [n(r.places.length, "place", "places"), n(r.stories.length, "story", "stories"), n(r.videos.length, "video", "videos")].filter(Boolean).join(" · ") || "Stories and videos coming soon";
       card.innerHTML = img + '<div class="map-card__body"><span class="map-card__kind">' + esc(counts) + "</span><h2>" + esc(r.name) + "</h2><p>" + esc(r.text) + '</p><a class="map-card__cta" href="' + esc(url("/plan-my-trip/")) + '">Plan a trip here</a></div>';
@@ -192,7 +211,8 @@
           (stories.length > LIM ? '<button type="button" class="mp__more" data-more aria-expanded="false">Show all ' + stories.length + " stories</button>" : "") + "</div>"
         : "";
       const none = !vids && !sto ? '<p class="mp__empty">Nothing from here yet.</p>' : "";
-      panel.innerHTML = '<div class="mp__head"><h2>Stories and videos from ' + esc(label) + '</h2><div class="mp__chips" role="group" aria-label="Pick a place">' + chips + "</div></div>" + vids + sto + none;
+      const introHtml = r.intro && !spot ? '<div class="mp__intro"><p class="mp__lead">' + esc(r.intro[0]) + "</p>" + r.intro.slice(1).map((t) => "<p>" + esc(t) + "</p>").join("") + "</div>" : "";
+      panel.innerHTML = introHtml + '<div class="mp__head"><h2>Stories and videos from ' + esc(label) + '</h2><div class="mp__chips" role="group" aria-label="Pick a place">' + chips + "</div></div>" + vids + sto + none;
     }
 
     function selectRegion(id, pin) {
@@ -216,7 +236,7 @@
     };
 
     regionEls.forEach((el) => {
-      el.addEventListener("click", (e) => { if (e.detail) el.blur(); if (el.dataset.pin === region) { spot = null; render(); } else selectRegion(el.dataset.pin); });
+      el.addEventListener("click", (e) => { if (e.detail) el.blur(); if (el.dataset.pin === region) backToCountry(); else selectRegion(el.dataset.pin); });
       el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); el.dispatchEvent(new Event("click")); } });
     });
     cityEls.forEach((el) => {

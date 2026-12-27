@@ -1,7 +1,7 @@
 ---
 title: "Hiking on Via Transilvanica"
 date: 2020-08-27
-categories: ["Stories"]
+categories: ["Hiking","Nature","Stories"]
 image: "/assets/img/blog/three-days-on-tent-on-via-transilvanica.jpg"
 imageAlt: "Via Transilvanica Biertan"
 excerpt: "Three days on a tent on Via Transilvanica."

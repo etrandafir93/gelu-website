@@ -1,7 +1,7 @@
 ---
 title: "The Desesti wooden church’s paintings are joyful and simple"
 date: 2026-10-14
-categories: []
+categories: ["Maramureș","Wooden Churches"]
 image: "/assets/img/blog/desesti-wooden-church-painting-maramures.jpg"
 imageAlt: "desesti wooden church romania maramures"
 excerpt: ""

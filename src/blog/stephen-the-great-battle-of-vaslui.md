@@ -1,7 +1,7 @@
 ---
 title: "VIDEO. Stephen the Great’s resounding 1475 victory over the Ottomans at Vaslui"
 date: 2020-01-10
-categories: ["History and Religion"]
+categories: ["History and Religion","Moldova"]
 image: "/assets/img/blog/stephen-the-great-battle-of-vaslui.jpg"
 imageAlt: "voronet"
 excerpt: ""

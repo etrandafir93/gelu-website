@@ -31,6 +31,13 @@ export default function (eleventyConfig) {
     posts.forEach((p) => (p.data.categories || []).forEach((c) => { count[c] = (count[c] || 0) + 1; }));
     return Object.keys(count).sort((a, b) => count[b] - count[a]);
   });
+  // the newest post overall plus the newest post of every category (posts arrive newest first)
+  eleventyConfig.addFilter("featuredCandidates", (posts) => {
+    const out = new Set(posts.slice(0, 1));
+    const seen = new Set();
+    posts.forEach((p) => (p.data.categories || []).forEach((c) => { if (!seen.has(c)) { seen.add(c); out.add(p); } }));
+    return posts.filter((p) => out.has(p));
+  });
   eleventyConfig.addFilter("related", (posts, url, cats = []) =>
     posts.filter((p) => p.url !== url).map((p) => ({ p, score: (p.data.categories || []).filter((c) => cats.includes(c)).length }))
       .sort((a, b) => b.score - a.score || b.p.date - a.p.date).map((x) => x.p));

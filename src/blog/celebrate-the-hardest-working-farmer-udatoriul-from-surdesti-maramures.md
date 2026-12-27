@@ -1,7 +1,7 @@
 ---
 title: "Celebrate the hardest-working farmer – ”Udatoriul” from Surdesti (Maramureș)"
 date: 2023-05-22
-categories: []
+categories: ["Maramureș","Traditions"]
 image: "/assets/img/blog/celebrate-the-hardest-working-farmer-udatoriul-from-surdesti-maramures.jpeg"
 imageAlt: "udatoriu surdesti maramures wooden church"
 excerpt: ""

@@ -1,7 +1,7 @@
 ---
 title: "Wonderful Story! A Chamois Saved by Rescuers in Carpathian Mountains"
 date: 2019-07-16
-categories: ["Stories"]
+categories: ["Nature","Stories"]
 image: "/assets/img/blog/carpathian-chamois-saved-rescuers-bucegi.jpg"
 imageAlt: "chamois_Bucegi_Romania_Carpathian_1"
 excerpt: "With an open fracture, the Carpathian chamois had no chance to survive more than two days in that area packed with ours, rescuers feared."

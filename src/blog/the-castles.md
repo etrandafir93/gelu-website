@@ -1,7 +1,7 @@
 ---
 title: "Castles of Transylvania"
 date: 2019-01-05
-categories: []
+categories: ["Castles"]
 image: "/assets/img/blog/the-castles.jpg"
 imageAlt: "corvin castle"
 excerpt: "Transylvania is famous for its castles and fortresses: from the austere, legendary Bran Castle to the Gothic castle of John Hunyadi, a great army commander in the Middle Ages."

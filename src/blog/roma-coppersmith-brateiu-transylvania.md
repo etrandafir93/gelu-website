@@ -1,7 +1,7 @@
 ---
 title: "Talk to my son: he knows the craft, and he knows how to tell the story of our people"
 date: 2026-10-04
-categories: ["Fortified churches","People of Transylvania"]
+categories: ["Fortified churches","People"]
 image: "/assets/img/blog/roma-coppersmith-brateiu-transylvania.jpg"
 imageAlt: "coppermisth"
 excerpt: ""

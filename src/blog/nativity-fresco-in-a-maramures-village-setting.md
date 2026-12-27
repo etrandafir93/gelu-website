@@ -1,7 +1,7 @@
 ---
 title: "Nativity scene in a Maramureș village setting"
 date: 2020-12-27
-categories: ["History and Religion"]
+categories: ["History and Religion","Maramureș"]
 image: "/assets/img/blog/nativity-fresco-in-a-maramures-village-setting.jpg"
 imageAlt: "Nativity Scene Church Paint Maramureș Bucharest Romania"
 excerpt: "This Nativity scene surprises and delights us by its naturalness and simplicity, particularly with the image of the shepherds dressed as peasants of Maramureș."

@@ -16,28 +16,30 @@ ogImage: /assets/img/john-boat-guide.jpg
 <p style="margin: 0; font-size: clamp(17px, 1.4vw, 20px); color: #4A443E; max-width: 36em">Stories from the road: the people I travel with, the churches I can't stop writing about, and the history behind the places. Written between two trips.</p>
 </section>
 {% if featured %}
-<section style="max-width: 1200px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px) clamp(40px, 5vw, 72px)">
+{%- for fp in posts | featuredCandidates %}
+<section data-featured data-tags="{{ fp.data.categories | slugList }}" data-ts="{{ fp.date.getTime() }}" data-url="{{ fp.url }}"{% if fp.url != featured.url %} hidden{% endif %} style="max-width: 1200px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px) clamp(40px, 5vw, 72px)">
 <article style="display: flex; flex-wrap: wrap; align-items: center; gap: clamp(24px, 4vw, 56px); padding: clamp(20px, 3vw, 32px); background: #FFFDF8; border: 1px solid #E2D9CA; border-radius: 8px">
-{% if featured.data.image %}<img src="{{ featured.data.image }}" alt="{{ featured.data.imageAlt }}" style="flex: 1 1 360px; min-width: 0; width: 100%; max-width: 520px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block">{% endif %}
+{% if fp.data.image %}<img src="{{ fp.data.image }}" alt="{{ fp.data.imageAlt }}" style="flex: 1 1 360px; min-width: 0; width: 100%; max-width: 520px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block">{% endif %}
 <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.04em; color: #B01E14">Latest · {{ featured.data.categories | join(" · ") }}</span>
-<h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.12"><a href="{{ featured.url }}" style="color: #2A2724; text-decoration: none">{{ featured.data.title }}</a></h2>
-{% if featured.data.excerpt %}<p style="margin: 0; color: #4A443E">{{ featured.data.excerpt }}</p>{% endif %}
-<time datetime="{{ featured.date | isoDate }}" style="font-size: 14px; color: #6B645C">{{ featured.date | readableDate }}</time>
-<a href="{{ featured.url }}" style="align-self: flex-start; color: #B01E14; font-weight: 600; text-underline-offset: 4px">Read the story</a>
+<span data-feat-label style="font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #B01E14">Newest story</span>
+<h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.12"><a href="{{ fp.url }}" style="color: #2A2724; text-decoration: none">{{ fp.data.title }}</a></h2>
+{% if fp.data.excerpt %}<p style="margin: 0; color: #4A443E">{{ fp.data.excerpt }}</p>{% endif %}
+<time datetime="{{ fp.date | isoDate }}" style="font-size: 14px; color: #6B645C">{{ fp.date | readableDate }}</time>
+<a href="{{ fp.url }}" style="align-self: flex-start; color: #B01E14; font-weight: 600; text-underline-offset: 4px">Read the story</a>
 </div>
 </article>
 </section>
+{%- endfor %}
 {% endif %}
 <section data-filter-group style="max-width: 1200px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px) clamp(56px, 7vw, 104px); display: flex; flex-direction: column; gap: 28px">
 <div role="group" aria-label="Filter stories by topic" style="display: flex; flex-wrap: wrap; gap: 10px">
 <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
 {%- for cat in posts | allCategories %}
-<button type="button" class="chip" data-filter="{{ cat | catSlug }}" aria-pressed="false">{{ cat }}</button>
+{%- if cat | catSlug != "magical-places" %}<button type="button" class="chip" data-filter="{{ cat | catSlug }}" aria-pressed="false">{{ cat }}</button>{% endif %}
 {%- endfor %}
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 36px 24px; align-items: start">
-{%- for post in posts | skipFirst %}{% include "partials/post-card.njk" %}{%- endfor %}
+{%- set hideUrl = featured.url %}{%- for post in posts %}{% include "partials/post-card.njk" %}{%- endfor %}
 </div>
 {%- set fr = collections.postsFr %}
 {% if fr | length %}
